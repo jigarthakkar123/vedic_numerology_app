@@ -3843,6 +3843,170 @@ th {{ background: #f8f7ff; color: #4c1d95; font-weight: 700; font-size: 9.5px; t
 </html>"""
 
 
+def build_course_brochure_html(demo_url: str = "https://vedic-numerology-app-6fci.onrender.com/t/demo") -> str:
+    """Builds a conversion-focused 2-page A4 Vedic Numerology Course Brochure & Syllabus PDF for Instagram/WhatsApp."""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jigar Thakkar - Vedic Numerology Certification Course Brochure</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page {{ size: A4 portrait; margin: 11mm; }}
+* {{ box-sizing: border-box; }}
+body {{ margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; color: #0f172a; font-size: 10.5px; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
+.hero {{ background: linear-gradient(135deg, #1e1b4b, #4c1d95); color: #fff; border-radius: 14px; padding: 20px 24px; margin-bottom: 12px; border: 2px solid #d4af37; }}
+.hero-kicker {{ font-size: 9.5px; letter-spacing: 1.4px; text-transform: uppercase; color: #fde68a; font-weight: 800; }}
+.hero h1 {{ font-family: 'Cinzel', serif; font-size: 21px; margin: 5px 0 6px; color: #fff; line-height: 1.2; }}
+.hero p {{ margin: 0; font-size: 11px; color: #e2e8f0; }}
+.badge-row {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }}
+.pill {{ background: rgba(253, 230, 138, 0.16); border: 1px solid rgba(253, 230, 138, 0.55); color: #fde68a; font-size: 9.5px; font-weight: 700; padding: 3px 9px; border-radius: 20px; }}
+.grid-2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin-bottom: 11px; }}
+.card {{ border: 1px solid #cbd5e1; border-radius: 12px; padding: 12px 14px; background: #fff; break-inside: avoid; }}
+.card h2 {{ font-family: 'Cinzel', serif; font-size: 12.5px; color: #4c1d95; margin: 0 0 7px; border-bottom: 1.5px solid #ede9fe; padding-bottom: 4px; }}
+.gold-box {{ background: linear-gradient(135deg, #fffbeb, #fef3c7); border: 1.5px solid #d97706; border-radius: 12px; padding: 12px 14px; margin-bottom: 11px; break-inside: avoid; }}
+.gold-box h2 {{ font-family: 'Cinzel', serif; font-size: 12.5px; color: #92400e; margin: 0 0 6px; }}
+.mod-card {{ border: 1px solid #cbd5e1; border-left: 4px solid #7c3aed; border-radius: 8px; padding: 9px 12px; margin-bottom: 8px; background: #faf8ff; break-inside: avoid; }}
+.mod-title {{ font-size: 11.5px; font-weight: 800; color: #4c1d95; margin-bottom: 3px; }}
+ul {{ margin: 4px 0 0; padding-left: 16px; }}
+li {{ margin-bottom: 3px; }}
+.pb {{ page-break-before: always; }}
+.cta-bar {{ background: #0f172a; color: #fff; border-radius: 12px; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 1.5px solid #d4af37; }}
+.cta-bar a {{ color: #fde68a; font-weight: 700; text-decoration: none; }}
+.foot {{ text-align: center; font-size: 8.5px; color: #64748b; margin-top: 8px; }}
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: PROMO COVER & VALUE PROPOSITION -->
+<div class="hero">
+    <div class="hero-kicker">Professional Certification &amp; Practical Prediction Training</div>
+    <h1>Complete Vedic Numerology Mastery Course</h1>
+    <p>Learn authentic Vedic Numerology from scratch, master <strong>exact month/year timing predictions</strong>, and practice on live professional software so you can consult clients with 100% confidence.</p>
+    <div class="badge-row">
+        <span class="pill">✔ 5 Complete Modules</span>
+        <span class="pill">✔ Live Case Studies</span>
+        <span class="pill">✔ MD / AD / PD Timing Mastery</span>
+        <span class="pill">✔ Software Practice Access</span>
+        <span class="pill">✔ Completion Certificate</span>
+    </div>
+</div>
+
+<div class="grid-2">
+    <div class="card">
+        <h2>Why This Course Is Different</h2>
+        <ul>
+            <li><strong>Zero Theory Overload:</strong> Every formula is taught with real birth charts and practical interpretation.</li>
+            <li><strong>Predict First, Verify Live:</strong> Students calculate charts manually first, then verify against our Vedic Numerology Studio software.</li>
+            <li><strong>10-Chart Mastery Rule:</strong> Guided practice on 10 real charts so you never hesitate in front of a paying client.</li>
+            <li><strong>High-Income Services Covered:</strong> Learn Name Correction, Mobile Matching, Marriage Match Making, Business Partnership, Baby Names &amp; House/Vehicle Vastu.</li>
+        </ul>
+    </div>
+    <div class="card">
+        <h2>Who Should Join?</h2>
+        <ul>
+            <li><strong>Aspiring Numerologists:</strong> Start a respected, high-demand spiritual &amp; advisory career from home.</li>
+            <li><strong>Vastu, Tarot &amp; Astro Consultants:</strong> Add accurate Vedic Numerology &amp; date-timing to your existing practice.</li>
+            <li><strong>Business Owners &amp; HR Leaders:</strong> Understand team compatibility, partner roles, and lucky brand/mobile numbers.</li>
+            <li><strong>Seekers &amp; Learners:</strong> Decode your own Dasha cycles, family charts, property, and career timing.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="gold-box">
+    <h2>🎁 Exclusive Student Bonus: Professional Software Advantage</h2>
+    <p style="margin:0;">During the course, you get hands-on practice with our <strong>Automated Trilingual Vedic Numerology Studio</strong> (English, हिन्दी &amp; ગુજરાતી). After graduation, eligible students can also license their own <strong>White-Label Software</strong> carrying their own Name, Brand, Phone &amp; Copyright at a special graduate discount — turning what you learn into a ready-to-launch consultation business!</p>
+</div>
+
+<div class="card">
+    <h2>Your Mentor: Jigar Thakkar</h2>
+    <p style="margin:0;">Certified Vedic Numerologist &amp; Vastu Consultant with years of real-world consultation experience across personal blueprints, marriage compatibility, business partnerships, mobile/name corrections, and Vastu alignment. Known for clear, practical teaching focused on real predictions and ethical remedies.</p>
+</div>
+
+<div class="cta-bar" style="margin-top:10px;">
+    <div>
+        <div style="font-size:11px;font-weight:800;color:#fde68a;">SEE THE SOFTWARE YOU WILL PRACTICE ON</div>
+        <div style="font-size:10px;margin-top:2px;">Live Demo: <a href="{demo_url}">{demo_url}</a></div>
+    </div>
+    <div style="text-align:right;white-space:nowrap;">
+        <div style="font-size:10px;color:#cbd5e1;">Next Batch &amp; Seat Booking</div>
+        <div style="font-size:13px;font-weight:800;color:#fff;">📞 WhatsApp: +91 9377614772</div>
+    </div>
+</div>
+
+<!-- PAGE 2: COMPLETE 5-MODULE SYLLABUS -->
+<div class="pb"></div>
+<div class="hero" style="padding:14px 20px;margin-bottom:10px;">
+    <div class="hero-kicker">Course Curriculum</div>
+    <h1 style="font-size:17px;margin:2px 0;">Complete 5-Module Syllabus &amp; Prediction Framework</h1>
+</div>
+
+<div class="mod-card">
+    <div class="mod-title">Module 1: Foundation &amp; 3×3 Vedic Natal Grid</div>
+    <ul>
+        <li>Calculating Moolank (Basic Number), Bhagyank (Destiny Number) &amp; Namank (Name Number).</li>
+        <li>Building the authentic 3×3 Vedic Grid and understanding all 9 Planetary Natures (Sun to Mars).</li>
+        <li>Friendly, Neutral &amp; Enemy Planet Matrix and how repeated or missing digits shape personality.</li>
+    </ul>
+</div>
+
+<div class="mod-card">
+    <div class="mod-title">Module 2: Timing Predictions (MD / AD / PD Mastery)</div>
+    <ul>
+        <li>Calculating Mahadasha (MD), Antardasha (AD) &amp; Pratyantardasha (PD) periods step-by-step.</li>
+        <li>Mapping Dasha activations to exact <strong>months and years</strong> for Finance, Career, Property, Vehicle, Travel, Marriage &amp; Health.</li>
+        <li>Spotting caution windows (Litigation / Disputes / Health triggers) before they happen.</li>
+    </ul>
+</div>
+
+<div class="mod-card">
+    <div class="mod-title">Module 3: Yogas, Raj Yogs &amp; Authentic Vedic Remedies</div>
+    <ul>
+        <li>Identifying auspicious Raj Yogs, directional planes, and challenging number combinations.</li>
+        <li>Prescribing ethical, practical remedies: Rudraksha, Crystals, Mantras, Donations, Colors &amp; Lifestyle adjustments.</li>
+    </ul>
+</div>
+
+<div class="mod-card">
+    <div class="mod-title">Module 4: 6 High-Income Consultation Services</div>
+    <ul>
+        <li><strong>Name Correction:</strong> Chaldean letter values, compound numbers &amp; spelling adjustments aligned to DOB.</li>
+        <li><strong>Mobile Number &amp; DOB Matching:</strong> Identifying lucky totals, harmful digit pairs &amp; comparing numbers.</li>
+        <li><strong>Marriage Match Making:</strong> 5-Pillar compatibility (100 points), Basic Matching vs. Rejection Rules &amp; 5-Yr Litigation check.</li>
+        <li><strong>Business Partnership Matching:</strong> Evaluating 2, 3, or more partners, finding the Strongest Anchor Partner &amp; ideal business sectors.</li>
+        <li><strong>Baby Name Numerology:</strong> Selecting auspicious gender-matched names aligned to newborn DOB &amp; surname.</li>
+        <li><strong>House, Shop &amp; Vehicle Checker:</strong> Compatibility scoring (70+ Good), Vastu guidance &amp; corrective remedies.</li>
+    </ul>
+</div>
+
+<div class="mod-card">
+    <div class="mod-title">Module 5: Live Case Studies &amp; Client Consultation Launch</div>
+    <ul>
+        <li>The 5-Step Chart Reading Checklist to analyze any unknown client chart in under 10 minutes.</li>
+        <li>10 real case-study walkthroughs + guidance on pricing your consultations &amp; delivering professional PDF reports.</li>
+    </ul>
+</div>
+
+<div class="cta-bar" style="margin-top:10px;">
+    <div>
+        <div style="font-size:12px;font-weight:800;color:#fde68a;">READY TO ENROLL OR BOOK A FREE DEMO CALL?</div>
+        <div style="font-size:10px;margin-top:2px;">Message <strong>"COURSE"</strong> on WhatsApp to get batch dates, fees &amp; syllabus details.</div>
+        <div style="font-size:9.5px;color:#94a3b8;margin-top:2px;">Email: jigar93776@gmail.com &bull; Software Demo: {demo_url}</div>
+    </div>
+    <div style="text-align:right;white-space:nowrap;">
+        <div style="font-size:10px;color:#cbd5e1;">Call / WhatsApp Mentor</div>
+        <div style="font-size:14px;font-weight:800;color:#fff;">+91 9377614772</div>
+        <div style="font-size:9.5px;color:#fde68a;">Jigar Thakkar</div>
+    </div>
+</div>
+
+<div class="foot">
+    &copy; 2026 Jigar Thakkar &bull; Certified Vedic Numerologist &amp; Vastu Consultant &bull; +91 9377614772 &bull; jigar93776@gmail.com
+</div>
+</body>
+</html>"""
+
+
 def build_complete_manual_html(base_url: str = "https://vedic-numerology-app-6fci.onrender.com") -> str:
     """Builds a complete, multi-page A4 Operations & User Manual PDF covering every URL, PIN, tab, and SaaS workflow."""
     b = base_url.rstrip("/")
