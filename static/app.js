@@ -75,7 +75,7 @@ async function initTenantWorkspace(slug) {
         // Enforce plan / custom module permissions in UI
         const allowedMods = Array.isArray(t.allowed_modules) ? t.allowed_modules : ['grid','name','mobile','matchmaking','business','baby','propveh'];
         const tabToMod = {
-            'tab-grid': 'grid', 'tab-dasha': 'grid', 'tab-yogas': 'grid', 'tab-predictions': 'grid', 'tab-remedies': 'grid',
+            'tab-grid': 'grid', 'tab-dasha': 'grid', 'tab-yeargrids': 'grid', 'tab-yogas': 'grid', 'tab-predictions': 'grid', 'tab-remedies': 'grid',
             'tab-name': 'name', 'tab-mobile': 'mobile', 'tab-matchmaking': 'matchmaking',
             'tab-business': 'business', 'tab-baby': 'baby', 'tab-propveh': 'propveh'
         };
@@ -571,6 +571,51 @@ function renderDashboard(data) {
     // Life Predictions
     const predsContainer = document.getElementById('predictions-container');
     predsContainer.innerHTML = '';
+
+    // 9-Year Yearly Grids Tab
+    const ygContainer = document.getElementById('yeargrids-container');
+    if (ygContainer) {
+        const nineGrids = data.dasha?.nine_year_grids || [];
+        const planetMap = {1:'Sun', 2:'Moon', 3:'Jupiter', 4:'Rahu', 5:'Mercury', 6:'Venus', 7:'Ketu', 8:'Saturn', 9:'Mars'};
+        ygContainer.innerHTML = nineGrids.map(yg => {
+            const isRun = !!yg.is_active;
+            const borderCol = isRun ? '#a855f7' : 'rgba(212,175,55,0.28)';
+            const bgCol = isRun ? 'rgba(139,92,246,0.12)' : 'rgba(255,255,255,0.03)';
+            const badge = isRun ? `<span style="background:#7c3aed;color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:12px;">★ Active</span>` : '';
+            const cellsHtml = (yg.cells || []).map(c => `
+                <div style="border:1px solid rgba(212,175,55,0.35);padding:5px 4px;text-align:center;min-height:42px;display:flex;flex-direction:column;justify-content:center;background:rgba(15,23,42,0.45);">
+                    <div style="font-size:9px;color:#94a3b8;line-height:1;">${planetMap[c.num] || c.num}</div>
+                    <div style="font-size:14px;font-weight:800;letter-spacing:0.5px;margin-top:2px;">
+                        <span style="color:#f8fafc;">${escapeHtml(c.natal_str || '')}</span><span style="color:#f59e0b;">${escapeHtml(c.transit_str || '')}</span>
+                    </div>
+                </div>
+            `).join('');
+
+            const outlookTags = [
+                yg.money && yg.money[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(16,185,129,0.14);color:#6ee7b7;">💰 ${escapeHtml(yg.money[1])}</span>` : '',
+                yg.assets && yg.assets[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(245,158,11,0.16);color:#fde68a;">🏠 ${escapeHtml(yg.assets[1])}</span>` : '',
+                yg.travel && yg.travel[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(56,189,248,0.16);color:#7dd3fc;">✈ ${escapeHtml(yg.travel[1])}</span>` : '',
+                yg.disputes && yg.disputes[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(239,68,68,0.16);color:#fca5a5;">⚖ ${escapeHtml(yg.disputes[1])}</span>` : '',
+                yg.health && yg.health[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(244,114,182,0.16);color:#f9a8d4;">🩺 ${escapeHtml(yg.health[1])}</span>` : ''
+            ].filter(Boolean).join(' ');
+
+            return `
+            <div style="background:${bgCol};border:1.5px solid ${borderCol};border-radius:12px;padding:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                    <strong style="font-size:17px;color:#fde68a;font-family:'Cinzel',serif;">${yg.year}</strong>
+                    ${badge}
+                </div>
+                <div style="font-size:11px;color:#94a3b8;margin-bottom:4px;">${escapeHtml(yg.from_str)} – ${escapeHtml(yg.to_str)}</div>
+                <div style="font-size:11.5px;font-weight:700;margin-bottom:8px;">
+                    <span style="color:#4ade80;">MD ${yg.md}</span> &nbsp;·&nbsp; <span style="color:#fbbf24;">AD ${yg.ad}</span>
+                </div>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(212,175,55,0.55);border-radius:6px;overflow:hidden;margin-bottom:8px;">
+                    ${cellsHtml}
+                </div>
+                ${outlookTags ? `<div style="display:flex;flex-wrap:wrap;gap:4px;">${outlookTags}</div>` : ''}
+            </div>`;
+        }).join('');
+    }
     for (let key in data.predictions) {
         const p = data.predictions[key];
         const pCard = document.createElement('div');
