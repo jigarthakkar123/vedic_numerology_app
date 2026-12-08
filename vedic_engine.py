@@ -576,6 +576,11 @@ def calculate_nine_year_grids_and_outlook(
         "gu": {"mixed": "મિશ્ર", "tight": "કઠિન", "up": "ઉત્તમ", "likely": "સંભવિત", "friction": "મતભેદ", "body_mind": "તન, મન", "mind": "મન", "body": "શરીર"},
     }[lang]
 
+    natal_vibes = evaluate_vibrations(natal_counts, dn)
+    natal_yogas = detect_active_yogas(natal_counts, natal_vibes, lang)
+    natal_aus_titles = {y.get("name", "") for y in natal_yogas.get("auspicious", [])}
+    natal_inaus_titles = {y.get("name", "") for y in natal_yogas.get("inauspicious", [])}
+
     result = []
     for row in window:
         md = row["md"]
@@ -625,21 +630,36 @@ def calculate_nine_year_grids_and_outlook(
         else:
             health = ("none", "–")
 
+        year_yogas = detect_active_yogas(comb_counts, vibes, lang)
+        new_aus_yogas = [y for y in year_yogas.get("auspicious", []) if y.get("name", "") not in natal_aus_titles]
+        new_inaus_yogas = [y for y in year_yogas.get("inauspicious", []) if y.get("name", "") not in natal_inaus_titles]
+
+        # Prioritize MD & AD active transit numbers first so each year's Good & Caution reflect THAT year's MD+AD impact
+        transit_order = []
+        for n in (md, ad):
+            if n not in transit_order:
+                transit_order.append(n)
+        for n in range(1, 10):
+            if n not in transit_order:
+                transit_order.append(n)
+
         good_items = [
             {
                 "num": n,
                 "planet": PLANET_INFO[n][lang]["planet"],
                 "desc": VIBRATION_DETAILS[n]["pos"][lang],
+                "is_transit": n in (md, ad),
             }
-            for n in sorted(pos_nums)
+            for n in transit_order if n in pos_nums
         ]
         bad_items = [
             {
                 "num": n,
                 "planet": PLANET_INFO[n][lang]["planet"],
                 "desc": VIBRATION_DETAILS[n]["neg"][lang],
+                "is_transit": n in (md, ad),
             }
-            for n in sorted(neg_nums)
+            for n in transit_order if n in neg_nums
         ]
 
         GOOD_HINTS = {
@@ -665,19 +685,31 @@ def calculate_nine_year_grids_and_outlook(
             9: {"en": "Anger/Disputes", "hi": "क्रोध/विवाद", "gu": "ગુસ્સો/વિવાદ"},
         }
 
-        good_tags = [f"+{n} {GOOD_HINTS[n][lang]}" for n in sorted(pos_nums)[:3]]
+        good_tags = [f"★ {y['name'].split('(')[0].strip()}" for y in new_aus_yogas[:1]]
+        transit_pos = [n for n in (md, ad) if n in pos_nums]
+        for n in dict.fromkeys(transit_pos):
+            good_tags.append(f"+{n} {GOOD_HINTS[n][lang]}")
+        if not good_tags:
+            for n in sorted(pos_nums)[:2]:
+                good_tags.append(f"+{n} {GOOD_HINTS[n][lang]}")
         if assets[0] != "none":
             good_tags.append({"en": "Property", "hi": "संपत्ति", "gu": "મિલકત"}[lang])
         if travel[0] != "none":
             good_tags.append({"en": "Travel", "hi": "यात्रा", "gu": "પ્રવાસ"}[lang])
-        good_summary = ", ".join(good_tags) if good_tags else {"en": "Steady routine", "hi": "सामान्य वर्ष", "gu": "સામાન્ય વર્ષ"}[lang]
+        good_summary = ", ".join(good_tags[:3]) if good_tags else {"en": "Steady routine", "hi": "सामान्य वर्ष", "gu": "સામાન્ય વર્ષ"}[lang]
 
-        bad_tags = [f"-{n} {BAD_HINTS[n][lang]}" for n in sorted(neg_nums)[:3]]
+        bad_tags = [f"⚠ {y['name'].split('(')[0].strip()}" for y in new_inaus_yogas[:1]]
+        transit_neg = [n for n in (md, ad) if n in neg_nums]
+        for n in dict.fromkeys(transit_neg):
+            bad_tags.append(f"-{n} {BAD_HINTS[n][lang]}")
         if disputes[0] != "none":
             bad_tags.append({"en": "Disputes", "hi": "विवाद", "gu": "વિવાદ"}[lang])
         if health[0] != "none":
-            bad_tags.append({"en": "Health", "hi": "स्वास्थ्य", "gu": "સ્વાસ્થ્ય"}[lang])
-        bad_summary = ", ".join(bad_tags) if bad_tags else {"en": "Minimal caution", "hi": "कोई बड़ा जोखिम नहीं", "gu": "મોટું જોખમ નથી"}[lang]
+            bad_tags.append({"en": f"Health ({health[1]})", "hi": f"स्वास्थ्य ({health[1]})", "gu": f"સ્વાસ્થ્ય ({health[1]})"}[lang])
+        if not bad_tags:
+            for n in sorted(neg_nums)[:1]:
+                bad_tags.append(f"-{n} {BAD_HINTS[n][lang]}")
+        bad_summary = ", ".join(bad_tags[:3]) if bad_tags else {"en": "Smooth & balanced year", "hi": "संतुलित एवं शांत वर्ष", "gu": "સંતુલિત અને શાંત વર્ષ"}[lang]
 
         result.append({
             **row,
@@ -691,6 +723,8 @@ def calculate_nine_year_grids_and_outlook(
             "bad_summary": bad_summary,
             "good_items": good_items,
             "bad_items": bad_items,
+            "new_aus_yogas": [{"title": y.get("name", ""), "desc": y.get("desc", "")} for y in new_aus_yogas],
+            "new_inaus_yogas": [{"title": y.get("name", ""), "desc": y.get("desc", ""), "remedy": y.get("remedy", "")} for y in new_inaus_yogas],
         })
     return result
 

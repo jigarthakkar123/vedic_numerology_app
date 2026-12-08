@@ -1959,19 +1959,34 @@ function openYearGridModal(idx) {
         </div>
     `).join('');
 
-    const goodHtml = (yg.good_items || []).map(it => `
-        <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
-            <div style="font-weight:700;color:#4ade80;font-size:13px;">+${it.num} · ${escapeHtml(it.planet)}</div>
-            <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
+    const newAusHtml = (yg.new_aus_yogas || []).map(y => `
+        <div style="background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.5);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#6ee7b7;font-size:13px;">★ New Yoga Activated: ${escapeHtml(y.title)}</div>
+            <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(y.desc)}</div>
         </div>
-    `).join('') || '<div style="font-size:12.5px;color:#94a3b8;">Steady neutral year — focus on consistent routine.</div>';
+    `).join('');
 
-    const badHtml = (yg.bad_items || []).map(it => `
-        <div style="background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
-            <div style="font-weight:700;color:#f87171;font-size:13px;">-${it.num} · ${escapeHtml(it.planet)}</div>
+    const newInausHtml = (yg.new_inaus_yogas || []).map(y => `
+        <div style="background:rgba(239,68,68,0.14);border:1px solid rgba(239,68,68,0.5);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#fca5a5;font-size:13px;">⚠ New Combination / Dosha: ${escapeHtml(y.title)}</div>
+            <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(y.desc)}</div>
+            ${y.remedy ? `<div style="font-size:12px;color:#fde68a;margin-top:4px;"><strong>Remedy:</strong> ${escapeHtml(y.remedy)}</div>` : ''}
+        </div>
+    `).join('');
+
+    const goodHtml = newAusHtml + ((yg.good_items || []).map(it => `
+        <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#4ade80;font-size:13px;">+${it.num} · ${escapeHtml(it.planet)}${it.is_transit ? ' (Active MD/AD)' : ''}</div>
             <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
         </div>
-    `).join('') || '<div style="font-size:12.5px;color:#86efac;">No major challenging vibrations detected for this year.</div>';
+    `).join('') || '<div style="font-size:12.5px;color:#94a3b8;">Steady neutral year — focus on consistent routine.</div>');
+
+    const badHtml = newInausHtml + ((yg.bad_items || []).map(it => `
+        <div style="background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#f87171;font-size:13px;">-${it.num} · ${escapeHtml(it.planet)}${it.is_transit ? ' (Active MD/AD)' : ''}</div>
+            <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
+        </div>
+    `).join('') || '<div style="font-size:12.5px;color:#86efac;">No major challenging vibrations detected for this year.</div>');
 
     const modal = document.createElement('div');
     modal.id = 'yg-detail-modal';
