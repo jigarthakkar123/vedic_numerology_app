@@ -344,9 +344,23 @@ function renderDashboard(data) {
 
     // 3x3 Vedic Natal Grid Cells (Inborn Matrix)
     const natalGrid = data.natal_grid || grid;
+    const npWeights = (data.number_power && data.number_power.weights) || {};
+    const npDn = data.number_power ? data.number_power.dn : null;
+    const npBn = data.number_power ? data.number_power.bn : null;
+    const renderPowerPill = (num) => {
+        const pwr = npWeights[num];
+        if (!pwr) return '';
+        const col = num === npDn ? '#fde68a' : (num === npBn ? '#c4b5fd' : '#94a3b8');
+        const bg = num === npDn ? 'rgba(217,119,6,0.28)' : (num === npBn ? 'rgba(139,92,246,0.28)' : 'rgba(255,255,255,0.08)');
+        return `<span class="cell-pwr-badge" style="position:absolute;top:4px;right:5px;font-size:9.5px;font-weight:700;padding:1px 5px;border-radius:8px;background:${bg};color:${col};">${pwr}%</span>`;
+    };
+
     for (let cell of natalGrid.cells) {
         const el = document.getElementById(`gc-${cell.num}`);
         if (el) {
+            el.style.position = 'relative';
+            const oldP = el.querySelector('.cell-pwr-badge');
+            if (oldP) oldP.remove();
             const valSpan = el.querySelector('.c-val');
             if (cell.count > 0) {
                 el.classList.add('active');
@@ -355,6 +369,7 @@ function renderDashboard(data) {
                 el.classList.remove('active');
                 valSpan.textContent = '-';
             }
+            if (npWeights[cell.num]) el.insertAdjacentHTML('beforeend', renderPowerPill(cell.num));
         }
     }
 
@@ -363,6 +378,9 @@ function renderDashboard(data) {
     for (let cell of dashaGrid.cells) {
         const el = document.getElementById(`gdc-${cell.num}`);
         if (el) {
+            el.style.position = 'relative';
+            const oldP = el.querySelector('.cell-pwr-badge');
+            if (oldP) oldP.remove();
             const wrap = el.querySelector('.chips-wrap');
             if (cell.items && cell.items.length > 0) {
                 el.classList.add('active');
@@ -371,6 +389,7 @@ function renderDashboard(data) {
                 el.classList.remove('active');
                 wrap.textContent = '-';
             }
+            if (npWeights[cell.num]) el.insertAdjacentHTML('beforeend', renderPowerPill(cell.num));
         }
     }
 
@@ -584,13 +603,20 @@ function renderDashboard(data) {
             const bgCol = isRun ? 'rgba(139,92,246,0.12)' : 'rgba(255,255,255,0.03)';
             const badge = isRun ? `<span style="background:#7c3aed;color:#fff;font-size:10px;font-weight:700;padding:2px 8px;border-radius:12px;">★ Active</span>` : '';
             const cellsHtml = (yg.cells || []).map(c => `
-                <div style="border:1px solid rgba(212,175,55,0.35);padding:5px 4px;text-align:center;min-height:42px;display:flex;flex-direction:column;justify-content:center;background:rgba(15,23,42,0.45);">
+                <div style="border:1px solid rgba(212,175,55,0.35);padding:5px 4px;text-align:center;min-height:46px;display:flex;flex-direction:column;justify-content:center;background:rgba(15,23,42,0.45);position:relative;">
                     <div style="font-size:9px;color:#94a3b8;line-height:1;">${planetMap[c.num] || c.num}</div>
+                    ${c.power ? `<span style="position:absolute;top:2px;right:3px;font-size:8.5px;font-weight:700;color:#fde68a;opacity:0.9;">${c.power}%</span>` : ''}
                     <div style="font-size:14px;font-weight:800;letter-spacing:0.5px;margin-top:2px;">
                         <span style="color:#f8fafc;">${escapeHtml(c.natal_str || '')}</span><span style="color:#f59e0b;">${escapeHtml(c.transit_str || '')}</span>
                     </div>
                 </div>
             `).join('');
+            const pwr = yg.number_power;
+            const pwrBar = pwr ? `<div style="font-size:10.5px;background:rgba(15,23,42,0.55);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:4px 7px;margin-bottom:6px;display:flex;justify-content:space-between;gap:6px;">
+                <span style="color:#4ade80;font-weight:700;">⚡ Good: ${pwr.pos_power}%</span>
+                <span style="color:#f87171;font-weight:700;">Caution: ${pwr.neg_power}%</span>
+                <span style="color:#fde68a;font-weight:700;">Career: ${pwr.career_finance_pos_power}%</span>
+            </div>` : '';
 
             return `
             <div class="yg-clickable-card" data-yg-idx="${idx}" style="background:${bgCol};border:1.5px solid ${borderCol};border-radius:12px;padding:12px;cursor:pointer;transition:transform 0.15s,border-color 0.15s;" onmouseover="this.style.borderColor='#fde68a'" onmouseout="this.style.borderColor='${borderCol}'">
@@ -605,6 +631,7 @@ function renderDashboard(data) {
                 <div style="display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(212,175,55,0.55);border-radius:6px;overflow:hidden;margin-bottom:8px;">
                     ${cellsHtml}
                 </div>
+                ${pwrBar}
                 <div style="font-size:11px;line-height:1.45;margin-bottom:4px;color:#86efac;"><strong>✔ Good:</strong> ${escapeHtml(yg.good_summary || '')}</div>
                 <div style="font-size:11px;line-height:1.45;margin-bottom:6px;color:#fca5a5;"><strong>⚠ Caution:</strong> ${escapeHtml(yg.bad_summary || '')}</div>
                 <div style="font-size:10.5px;color:#fde68a;text-align:right;font-weight:600;">Click for full year report ↗</div>
@@ -1951,13 +1978,23 @@ function openYearGridModal(idx) {
 
     const planetMap = {1:'Sun', 2:'Moon', 3:'Jupiter', 4:'Rahu', 5:'Mercury', 6:'Venus', 7:'Ketu', 8:'Saturn', 9:'Mars'};
     const cellsHtml = (yg.cells || []).map(c => `
-        <div style="border:1px solid rgba(212,175,55,0.45);padding:8px 6px;text-align:center;min-height:54px;display:flex;flex-direction:column;justify-content:center;background:rgba(15,23,42,0.55);">
+        <div style="border:1px solid rgba(212,175,55,0.45);padding:8px 6px;text-align:center;min-height:56px;display:flex;flex-direction:column;justify-content:center;background:rgba(15,23,42,0.55);position:relative;">
             <div style="font-size:10px;color:#94a3b8;">${planetMap[c.num] || c.num}</div>
+            ${c.power ? `<span style="position:absolute;top:3px;right:4px;font-size:9.5px;font-weight:700;color:#fde68a;">${c.power}%</span>` : ''}
             <div style="font-size:18px;font-weight:800;margin-top:2px;">
                 <span style="color:#f8fafc;">${escapeHtml(c.natal_str || '')}</span><span style="color:#f59e0b;">${escapeHtml(c.transit_str || '')}</span>
             </div>
         </div>
     `).join('');
+
+    const pwr = yg.number_power || {};
+    const pwrSummaryHtml = pwr.weights ? `
+        <div style="margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,0.1);font-size:12px;">
+            <div style="font-weight:700;color:#fde68a;margin-bottom:4px;">⚡ Number Power (Natal + MD + AD, excl. PD)</div>
+            <div><span style="color:#4ade80;">Positive Power: <strong>${pwr.pos_power}%</strong></span> &nbsp;|&nbsp; <span style="color:#f87171;">Caution Power: <strong>${pwr.neg_power}%</strong></span></div>
+            <div style="color:#93c5fd;margin-top:3px;">Career &amp; Finance Power: <strong>${pwr.career_finance_pos_power}% Positive</strong> (Destiny No. ${pwr.dn} [${pwr.dn_power}%] is never negative for Career &amp; Finance)</div>
+        </div>
+    ` : '';
 
     const newAusHtml = (yg.new_aus_yogas || []).map(y => `
         <div style="background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.5);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
@@ -1976,14 +2013,20 @@ function openYearGridModal(idx) {
 
     const goodHtml = newAusHtml + ((yg.good_items || []).map(it => `
         <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
-            <div style="font-weight:700;color:#4ade80;font-size:13px;">+${it.num} · ${escapeHtml(it.planet)}${it.is_transit ? ' (Active MD/AD)' : ''}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-weight:700;color:#4ade80;font-size:13px;">+${it.num} · ${escapeHtml(it.planet)}${it.is_transit ? ' (Active MD/AD)' : ''}</span>
+                ${it.power ? `<span style="font-size:11px;font-weight:700;background:rgba(16,185,129,0.2);color:#86efac;padding:2px 7px;border-radius:10px;">Power ${it.power}%</span>` : ''}
+            </div>
             <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
         </div>
     `).join('') || '<div style="font-size:12.5px;color:#94a3b8;">Steady neutral year — focus on consistent routine.</div>');
 
     const badHtml = newInausHtml + ((yg.bad_items || []).map(it => `
         <div style="background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
-            <div style="font-weight:700;color:#f87171;font-size:13px;">-${it.num} · ${escapeHtml(it.planet)}${it.is_transit ? ' (Active MD/AD)' : ''}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="font-weight:700;color:#f87171;font-size:13px;">-${it.num} · ${escapeHtml(it.planet)}${it.is_transit ? ' (Active MD/AD)' : ''}</span>
+                ${it.power ? `<span style="font-size:11px;font-weight:700;background:rgba(239,68,68,0.2);color:#fca5a5;padding:2px 7px;border-radius:10px;">Power ${it.power}%</span>` : ''}
+            </div>
             <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
         </div>
     `).join('') || '<div style="font-size:12.5px;color:#86efac;">No major challenging vibrations detected for this year.</div>');
@@ -2016,6 +2059,7 @@ function openYearGridModal(idx) {
                     <div style="margin-bottom:5px;">✈ <strong>Travel:</strong> ${escapeHtml(yg.travel ? yg.travel[1] : '–')}</div>
                     <div style="margin-bottom:5px;">⚖ <strong>Disputes:</strong> ${escapeHtml(yg.disputes ? yg.disputes[1] : '–')}</div>
                     <div>🩺 <strong>Health Focus:</strong> ${escapeHtml(yg.health ? yg.health[1] : '–')}</div>
+                    ${pwrSummaryHtml}
                 </div>
             </div>
 

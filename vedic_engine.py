@@ -554,6 +554,61 @@ def calculate_lifetime_antardasha(dob: date, target_date: date, md_all_periods: 
     return rows
 
 
+def calculate_number_power(
+    counts_no_pd: Dict[int, int],
+    bn: int,
+    dn: int,
+    vibes: Dict[int, str],
+) -> Dict[str, Any]:
+    """
+    Computes exact Number Power % (total 100%) from Natal + MD + AD (excluding PD):
+    - Destiny Number (DN) = 40%
+    - Root / Basic Number (BN) = 30% (if BN == DN, combined = 70%)
+    - Remaining 30% divided equally among all other distinct numbers present.
+    - Destiny Number is NEVER negative for Career & Finance.
+    """
+    present = sorted([n for n, c in counts_no_pd.items() if c > 0])
+    others = [n for n in present if n not in (bn, dn)]
+    weights: Dict[int, float] = {}
+
+    if bn == dn:
+        if others:
+            weights[dn] = 70.0
+            each = round(30.0 / len(others), 1)
+            for n in others:
+                weights[n] = each
+        else:
+            weights[dn] = 100.0
+    else:
+        if others:
+            weights[dn] = 40.0
+            weights[bn] = 30.0
+            each = round(30.0 / len(others), 1)
+            for n in others:
+                weights[n] = each
+        else:
+            # Only BN & DN present: 40/70 and 30/70 normalized to 100%
+            weights[dn] = round(40.0 * 100.0 / 70.0, 1)
+            weights[bn] = round(30.0 * 100.0 / 70.0, 1)
+
+    pos_power = round(sum(w for n, w in weights.items() if vibes.get(n) == "+"), 1)
+    neg_power = round(sum(w for n, w in weights.items() if vibes.get(n) == "-"), 1)
+    # Destiny number is NEVER negative for Career & Finance
+    career_pos_power = round(sum(w for n, w in weights.items() if (vibes.get(n) == "+" or n == dn)), 1)
+
+    return {
+        "weights": weights,
+        "dn": dn,
+        "bn": bn,
+        "dn_power": weights.get(dn, 40.0),
+        "bn_power": weights.get(bn, 30.0),
+        "other_count": len(others),
+        "pos_power": pos_power,
+        "neg_power": neg_power,
+        "career_finance_pos_power": min(100.0, career_pos_power),
+    }
+
+
 def calculate_nine_year_grids_and_outlook(
     natal_counts: Dict[int, int], bn: int, dn: int, lifetime_ad: list, lang: str, forward_only: bool = False
 ) -> list:
@@ -600,12 +655,20 @@ def calculate_nine_year_grids_and_outlook(
             })
 
         vibes = evaluate_vibrations(comb_counts, dn)
+        yr_power = calculate_number_power(comb_counts, bn, dn, vibes)
+        for cell in cells:
+            cell["power"] = yr_power["weights"].get(cell["num"], 0)
         pos_nums = {n for n, v in vibes.items() if v == "+"}
         neg_nums = {n for n, v in vibes.items() if v == "-"}
 
-        # Outlook heuristics aligned with Vedic grid vibrations
-        has_money_pos = any(n in pos_nums for n in (1, 5, 6, 8)) or (md in (1, 5, 6) and md in pos_nums) or (ad in (1, 5, 6) and ad in pos_nums)
-        has_money_neg = any(n in (md, ad) and n in neg_nums for n in (1, 5, 8, 9))
+        # Outlook heuristics aligned with Vedic grid vibrations (DN is never negative for Career & Finance)
+        has_money_pos = (
+            any(n in pos_nums for n in (1, 5, 6, 8))
+            or (md in (1, 5, 6, dn))
+            or (ad in (1, 5, 6, dn))
+            or yr_power["career_finance_pos_power"] >= 55
+        )
+        has_money_neg = any(n in (md, ad) and n in neg_nums and n != dn for n in (1, 5, 8, 9))
         if has_money_pos and has_money_neg:
             money = ("mixed", labels["mixed"])
         elif has_money_pos and not has_money_neg:
@@ -642,6 +705,7 @@ def calculate_nine_year_grids_and_outlook(
                 "planet": PLANET_INFO[n][lang]["planet"],
                 "desc": VIBRATION_DETAILS[n]["pos"][lang],
                 "is_transit": True,
+                "power": yr_power["weights"].get(n, 0),
             }
             for n in md_ad_unique if n in pos_nums
         ]
@@ -651,6 +715,7 @@ def calculate_nine_year_grids_and_outlook(
                 "planet": PLANET_INFO[n][lang]["planet"],
                 "desc": VIBRATION_DETAILS[n]["neg"][lang],
                 "is_transit": True,
+                "power": yr_power["weights"].get(n, 0),
             }
             for n in md_ad_unique if n in neg_nums
         ]
@@ -820,6 +885,7 @@ def calculate_nine_year_grids_and_outlook(
             "bad_items": bad_items,
             "new_aus_yogas": new_aus_yogas,
             "new_inaus_yogas": new_inaus_yogas,
+            "number_power": yr_power,
         })
     return result
 
@@ -2021,6 +2087,15 @@ def compile_full_numerology_profile(
     }
     weekday_name = weekdays_map[birth_date.weekday()][lang]
     
+    # Number Power (Natal + Active MD + Active AD, excluding PD)
+    no_pd_counts = dict(grid_info["counts"])
+    act_md_n = md_info["active_md"]["number"]
+    act_ad_n = ad_info["ad_number"]
+    no_pd_counts[act_md_n] = no_pd_counts.get(act_md_n, 0) + 1
+    no_pd_counts[act_ad_n] = no_pd_counts.get(act_ad_n, 0) + 1
+    no_pd_vibes = evaluate_vibrations(no_pd_counts, dn)
+    profile_number_power = calculate_number_power(no_pd_counts, bn, dn, no_pd_vibes)
+
     # Build Dynamic Vibrations Analysis (Period vs Natal Shifts)
     vibrations_data = build_vibrations_analysis(
         grid_info["counts"], dasha_grid_info["total_counts"], dn, lang
@@ -2103,6 +2178,7 @@ def compile_full_numerology_profile(
         "grid": grid_info,
         "natal_grid": grid_info,
         "dasha_grid": dasha_grid_info,
+        "number_power": profile_number_power,
         "three_tier_forecast": three_tier,
         "color_legend": {
             "natal": {"name": UI_TEXT[lang]["legend_natal"], "code": "NAT", "color": "#d4af37"},
