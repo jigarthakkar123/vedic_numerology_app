@@ -625,6 +625,60 @@ def calculate_nine_year_grids_and_outlook(
         else:
             health = ("none", "–")
 
+        good_items = [
+            {
+                "num": n,
+                "planet": PLANET_INFO[n][lang]["planet"],
+                "desc": VIBRATION_DETAILS[n]["pos"][lang],
+            }
+            for n in sorted(pos_nums)
+        ]
+        bad_items = [
+            {
+                "num": n,
+                "planet": PLANET_INFO[n][lang]["planet"],
+                "desc": VIBRATION_DETAILS[n]["neg"][lang],
+            }
+            for n in sorted(neg_nums)
+        ]
+
+        GOOD_HINTS = {
+            1: {"en": "Leadership/Career", "hi": "नेतृत्व/करियर", "gu": "નેતૃત્વ/કરિયર"},
+            2: {"en": "Peace/Intuition", "hi": "शांति/संबंध", "gu": "શાંતિ/સંબંધ"},
+            3: {"en": "Wisdom/Growth", "hi": "ज्ञान/वृद्धि", "gu": "જ્ઞાન/વૃદ્ધિ"},
+            4: {"en": "Hard Work/Tech", "hi": "मेहनत/तकनीक", "gu": "મહેનત/ટેકનિક"},
+            5: {"en": "Business/Cashflow", "hi": "व्यापार/धन", "gu": "વેપાર/ધન"},
+            6: {"en": "Luxury/Family", "hi": "सुख/परिवार", "gu": "સુખ/પરિવાર"},
+            7: {"en": "Spiritual/Research", "hi": "अध्यात्म/शोध", "gu": "અધ્યાત્મ/સંશોધન"},
+            8: {"en": "Assets/Authority", "hi": "संपत्ति/अधिकार", "gu": "મિલકત/સત્તા"},
+            9: {"en": "Courage/Action", "hi": "साहस/ऊर्जा", "gu": "સાહસ/ઊર્જા"},
+        }
+        BAD_HINTS = {
+            1: {"en": "Ego/Overwork", "hi": "अहंकार/तनाव", "gu": "અહંકાર/તણાવ"},
+            2: {"en": "Mood/Overthinking", "hi": "भावनात्मक उतार", "gu": "ભાવનાત્મક તણાવ"},
+            3: {"en": "Overspending/Ego", "hi": "अतिव्यय/दिखावा", "gu": "વધુ ખર્ચ"},
+            4: {"en": "Sudden Hurdles", "hi": "अचानक बाधा", "gu": "અચાનક અવરોધ"},
+            5: {"en": "Restlessness", "hi": "अस्थिरता", "gu": "અસ્થિરતા"},
+            6: {"en": "Domestic Friction", "hi": "घरेलू मतभेद", "gu": "ઘરેલું મતભેદ"},
+            7: {"en": "Isolation/Doubt", "hi": "भ्रम/एकांत", "gu": "ભ્રમ/ચિંતા"},
+            8: {"en": "Delays/Pressure", "hi": "देरी/दबाव", "gu": "વિલંબ/દબાણ"},
+            9: {"en": "Anger/Disputes", "hi": "क्रोध/विवाद", "gu": "ગુસ્સો/વિવાદ"},
+        }
+
+        good_tags = [f"+{n} {GOOD_HINTS[n][lang]}" for n in sorted(pos_nums)[:3]]
+        if assets[0] != "none":
+            good_tags.append({"en": "Property", "hi": "संपत्ति", "gu": "મિલકત"}[lang])
+        if travel[0] != "none":
+            good_tags.append({"en": "Travel", "hi": "यात्रा", "gu": "પ્રવાસ"}[lang])
+        good_summary = ", ".join(good_tags) if good_tags else {"en": "Steady routine", "hi": "सामान्य वर्ष", "gu": "સામાન્ય વર્ષ"}[lang]
+
+        bad_tags = [f"-{n} {BAD_HINTS[n][lang]}" for n in sorted(neg_nums)[:3]]
+        if disputes[0] != "none":
+            bad_tags.append({"en": "Disputes", "hi": "विवाद", "gu": "વિવાદ"}[lang])
+        if health[0] != "none":
+            bad_tags.append({"en": "Health", "hi": "स्वास्थ्य", "gu": "સ્વાસ્થ્ય"}[lang])
+        bad_summary = ", ".join(bad_tags) if bad_tags else {"en": "Minimal caution", "hi": "कोई बड़ा जोखिम नहीं", "gu": "મોટું જોખમ નથી"}[lang]
+
         result.append({
             **row,
             "cells": cells,
@@ -633,6 +687,10 @@ def calculate_nine_year_grids_and_outlook(
             "travel": travel,
             "disputes": disputes,
             "health": health,
+            "good_summary": good_summary,
+            "bad_summary": bad_summary,
+            "good_items": good_items,
+            "bad_items": bad_items,
         })
     return result
 

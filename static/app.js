@@ -576,8 +576,9 @@ function renderDashboard(data) {
     const ygContainer = document.getElementById('yeargrids-container');
     if (ygContainer) {
         const nineGrids = data.dasha?.nine_year_grids || [];
+        window._latestNineYearGrids = nineGrids;
         const planetMap = {1:'Sun', 2:'Moon', 3:'Jupiter', 4:'Rahu', 5:'Mercury', 6:'Venus', 7:'Ketu', 8:'Saturn', 9:'Mars'};
-        ygContainer.innerHTML = nineGrids.map(yg => {
+        ygContainer.innerHTML = nineGrids.map((yg, idx) => {
             const isRun = !!yg.is_active;
             const borderCol = isRun ? '#a855f7' : 'rgba(212,175,55,0.28)';
             const bgCol = isRun ? 'rgba(139,92,246,0.12)' : 'rgba(255,255,255,0.03)';
@@ -591,16 +592,8 @@ function renderDashboard(data) {
                 </div>
             `).join('');
 
-            const outlookTags = [
-                yg.money && yg.money[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(16,185,129,0.14);color:#6ee7b7;">💰 ${escapeHtml(yg.money[1])}</span>` : '',
-                yg.assets && yg.assets[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(245,158,11,0.16);color:#fde68a;">🏠 ${escapeHtml(yg.assets[1])}</span>` : '',
-                yg.travel && yg.travel[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(56,189,248,0.16);color:#7dd3fc;">✈ ${escapeHtml(yg.travel[1])}</span>` : '',
-                yg.disputes && yg.disputes[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(239,68,68,0.16);color:#fca5a5;">⚖ ${escapeHtml(yg.disputes[1])}</span>` : '',
-                yg.health && yg.health[0] !== 'none' ? `<span style="font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(244,114,182,0.16);color:#f9a8d4;">🩺 ${escapeHtml(yg.health[1])}</span>` : ''
-            ].filter(Boolean).join(' ');
-
             return `
-            <div style="background:${bgCol};border:1.5px solid ${borderCol};border-radius:12px;padding:12px;">
+            <div class="yg-clickable-card" data-yg-idx="${idx}" style="background:${bgCol};border:1.5px solid ${borderCol};border-radius:12px;padding:12px;cursor:pointer;transition:transform 0.15s,border-color 0.15s;" onmouseover="this.style.borderColor='#fde68a'" onmouseout="this.style.borderColor='${borderCol}'">
                 <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
                     <strong style="font-size:17px;color:#fde68a;font-family:'Cinzel',serif;">${yg.year}</strong>
                     ${badge}
@@ -612,9 +605,18 @@ function renderDashboard(data) {
                 <div style="display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(212,175,55,0.55);border-radius:6px;overflow:hidden;margin-bottom:8px;">
                     ${cellsHtml}
                 </div>
-                ${outlookTags ? `<div style="display:flex;flex-wrap:wrap;gap:4px;">${outlookTags}</div>` : ''}
+                <div style="font-size:11px;line-height:1.45;margin-bottom:4px;color:#86efac;"><strong>✔ Good:</strong> ${escapeHtml(yg.good_summary || '')}</div>
+                <div style="font-size:11px;line-height:1.45;margin-bottom:6px;color:#fca5a5;"><strong>⚠ Caution:</strong> ${escapeHtml(yg.bad_summary || '')}</div>
+                <div style="font-size:10.5px;color:#fde68a;text-align:right;font-weight:600;">Click for full year report ↗</div>
             </div>`;
         }).join('');
+
+        ygContainer.querySelectorAll('.yg-clickable-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const idx = Number(card.getAttribute('data-yg-idx'));
+                openYearGridModal(idx);
+            });
+        });
     }
     for (let key in data.predictions) {
         const p = data.predictions[key];
@@ -1936,4 +1938,111 @@ function renderPropertyVehicleResults(d) {
             ${renderPropertyVehicleCard(d.vehicle, 'Vehicle')}
         </div>
     `;
+}
+
+// ==========================================
+// 9. YEAR GRID DETAIL MODAL & SEPARATE WINDOW
+// ==========================================
+function openYearGridModal(idx) {
+    const yg = (window._latestNineYearGrids || [])[idx];
+    if (!yg) return;
+    const old = document.getElementById('yg-detail-modal');
+    if (old) old.remove();
+
+    const planetMap = {1:'Sun', 2:'Moon', 3:'Jupiter', 4:'Rahu', 5:'Mercury', 6:'Venus', 7:'Ketu', 8:'Saturn', 9:'Mars'};
+    const cellsHtml = (yg.cells || []).map(c => `
+        <div style="border:1px solid rgba(212,175,55,0.45);padding:8px 6px;text-align:center;min-height:54px;display:flex;flex-direction:column;justify-content:center;background:rgba(15,23,42,0.55);">
+            <div style="font-size:10px;color:#94a3b8;">${planetMap[c.num] || c.num}</div>
+            <div style="font-size:18px;font-weight:800;margin-top:2px;">
+                <span style="color:#f8fafc;">${escapeHtml(c.natal_str || '')}</span><span style="color:#f59e0b;">${escapeHtml(c.transit_str || '')}</span>
+            </div>
+        </div>
+    `).join('');
+
+    const goodHtml = (yg.good_items || []).map(it => `
+        <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#4ade80;font-size:13px;">+${it.num} · ${escapeHtml(it.planet)}</div>
+            <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
+        </div>
+    `).join('') || '<div style="font-size:12.5px;color:#94a3b8;">Steady neutral year — focus on consistent routine.</div>';
+
+    const badHtml = (yg.bad_items || []).map(it => `
+        <div style="background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.35);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
+            <div style="font-weight:700;color:#f87171;font-size:13px;">-${it.num} · ${escapeHtml(it.planet)}</div>
+            <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(it.desc)}</div>
+        </div>
+    `).join('') || '<div style="font-size:12.5px;color:#86efac;">No major challenging vibrations detected for this year.</div>';
+
+    const modal = document.createElement('div');
+    modal.id = 'yg-detail-modal';
+    modal.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(6,9,19,0.88);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto;';
+    modal.innerHTML = `
+        <div style="width:100%;max-width:780px;max-height:90vh;overflow-y:auto;background:#0f172a;border:1.5px solid rgba(212,175,55,0.55);border-radius:16px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,0.75);">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:12px;margin-bottom:14px;">
+                <div>
+                    <h3 style="margin:0;color:#fde68a;font-family:'Cinzel',serif;font-size:20px;">📅 Year ${yg.year} Complete Consultation Report</h3>
+                    <div style="font-size:12.5px;color:#94a3b8;margin-top:3px;">${escapeHtml(yg.from_str)} – ${escapeHtml(yg.to_str)} &nbsp;|&nbsp; <strong style="color:#4ade80;">MD ${yg.md}</strong> · <strong style="color:#fbbf24;">AD ${yg.ad}</strong></div>
+                </div>
+                <div style="display:flex;gap:8px;align-items:center;">
+                    <button type="button" id="yg-open-win-btn" class="btn-secondary" style="padding:6px 12px;font-size:12px;">🗗 Open in Separate Window</button>
+                    <button type="button" id="yg-close-btn" class="btn-secondary" style="padding:6px 10px;font-size:13px;">✕</button>
+                </div>
+            </div>
+
+            <div class="resp-grid-2" style="gap:16px;align-items:start;margin-bottom:14px;">
+                <div>
+                    <div style="font-size:12px;font-weight:700;color:#fde68a;margin-bottom:6px;">Yearly 3×3 Grid (White = Natal, Gold = MD/AD Transit)</div>
+                    <div style="display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid rgba(212,175,55,0.6);border-radius:8px;overflow:hidden;">${cellsHtml}</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px;font-size:12.5px;">
+                    <div style="font-weight:700;color:#fde68a;margin-bottom:8px;">Quick Domain Outlook</div>
+                    <div style="margin-bottom:5px;">💰 <strong>Money:</strong> ${escapeHtml(yg.money ? yg.money[1] : '–')}</div>
+                    <div style="margin-bottom:5px;">🏠 <strong>Property / Assets:</strong> ${escapeHtml(yg.assets ? yg.assets[1] : '–')}</div>
+                    <div style="margin-bottom:5px;">✈ <strong>Travel:</strong> ${escapeHtml(yg.travel ? yg.travel[1] : '–')}</div>
+                    <div style="margin-bottom:5px;">⚖ <strong>Disputes:</strong> ${escapeHtml(yg.disputes ? yg.disputes[1] : '–')}</div>
+                    <div>🩺 <strong>Health Focus:</strong> ${escapeHtml(yg.health ? yg.health[1] : '–')}</div>
+                </div>
+            </div>
+
+            <div class="resp-grid-2" style="gap:14px;">
+                <div>
+                    <h4 style="margin:0 0 8px 0;color:#4ade80;font-size:14px;">✔ Good For (Positive Vibrations)</h4>
+                    ${goodHtml}
+                </div>
+                <div>
+                    <h4 style="margin:0 0 8px 0;color:#f87171;font-size:14px;">⚠ Caution / Bad For (Challenging Vibrations)</h4>
+                    ${badHtml}
+                </div>
+            </div>
+        </div>
+    `;
+    document.body.appendChild(modal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+    document.getElementById('yg-close-btn').addEventListener('click', () => modal.remove());
+    document.getElementById('yg-open-win-btn').addEventListener('click', () => openYearGridSeparateWindow(yg));
+}
+
+function openYearGridSeparateWindow(yg) {
+    const clientName = document.getElementById('client-name')?.value || 'Client';
+    const w = window.open('', '_blank', 'width=860,height=780');
+    if (!w) return;
+    const planetMap = {1:'Sun', 2:'Moon', 3:'Jupiter', 4:'Rahu', 5:'Mercury', 6:'Venus', 7:'Ketu', 8:'Saturn', 9:'Mars'};
+    const cells = (yg.cells || []).map(c => `
+        <div style="border:1px solid #cbd5e1;padding:10px;text-align:center;">
+            <div style="font-size:10px;color:#64748b;">${planetMap[c.num] || c.num}</div>
+            <div style="font-size:18px;font-weight:800;"><span>${escapeHtml(c.natal_str || '')}</span><span style="color:#d97706;">${escapeHtml(c.transit_str || '')}</span></div>
+        </div>
+    `).join('');
+    const goods = (yg.good_items || []).map(it => `<div style="background:#f0fdf4;border-left:4px solid #15803d;padding:8px 10px;margin-bottom:8px;"><strong>+${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
+    const bads = (yg.bad_items || []).map(it => `<div style="background:#fef2f2;border-left:4px solid #b91c1c;padding:8px 10px;margin-bottom:8px;"><strong>-${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
+    w.document.write(`<!DOCTYPE html><html><head><title>Year ${yg.year} Report - ${escapeHtml(clientName)}</title></head><body style="font-family:sans-serif;padding:24px;color:#0f172a;max-width:800px;margin:0 auto;">
+        <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #7c3aed;padding-bottom:10px;margin-bottom:16px;">
+            <div><h2 style="margin:0;color:#4c1d95;">Year ${yg.year} Vedic Grid Report — ${escapeHtml(clientName)}</h2><div style="font-size:13px;color:#475569;">${escapeHtml(yg.from_str)} – ${escapeHtml(yg.to_str)} | MD ${yg.md} · AD ${yg.ad}</div></div>
+            <button onclick="window.print()" style="padding:8px 14px;background:#7c3aed;color:#fff;border:none;border-radius:6px;cursor:pointer;font-weight:700;">🖨️ Print</button>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);border:2px solid #7c3aed;width:260px;margin-bottom:18px;">${cells}</div>
+        <h3 style="color:#15803d;">✔ Good For (Positive Vibrations)</h3>${goods || '<p>Steady neutral year.</p>'}
+        <h3 style="color:#b91c1c;">⚠ Caution / Bad For (Challenging Vibrations)</h3>${bads || '<p>No major challenging vibrations.</p>'}
+    </body></html>`);
+    w.document.close();
 }
