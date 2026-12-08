@@ -2048,8 +2048,10 @@ function openYearGridSeparateWindow(yg) {
             <div style="font-size:18px;font-weight:800;"><span>${escapeHtml(c.natal_str || '')}</span><span style="color:#d97706;">${escapeHtml(c.transit_str || '')}</span></div>
         </div>
     `).join('');
-    const goods = (yg.good_items || []).map(it => `<div style="background:#f0fdf4;border-left:4px solid #15803d;padding:8px 10px;margin-bottom:8px;"><strong>+${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
-    const bads = (yg.bad_items || []).map(it => `<div style="background:#fef2f2;border-left:4px solid #b91c1c;padding:8px 10px;margin-bottom:8px;"><strong>-${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
+    const newAus = (yg.new_aus_yogas || []).map(y => `<div style="background:#ecfdf5;border-left:4px solid #059669;padding:8px 10px;margin-bottom:8px;"><strong>★ ${escapeHtml(y.title)}:</strong> ${escapeHtml(y.desc)}</div>`).join('');
+    const newInaus = (yg.new_inaus_yogas || []).map(y => `<div style="background:#fef2f2;border-left:4px solid #dc2626;padding:8px 10px;margin-bottom:8px;"><strong>⚠ ${escapeHtml(y.title)}:</strong> ${escapeHtml(y.desc)}</div>`).join('');
+    const goods = newAus + (yg.good_items || []).map(it => `<div style="background:#f0fdf4;border-left:4px solid #15803d;padding:8px 10px;margin-bottom:8px;"><strong>+${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
+    const bads = newInaus + (yg.bad_items || []).map(it => `<div style="background:#fef2f2;border-left:4px solid #b91c1c;padding:8px 10px;margin-bottom:8px;"><strong>-${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
     w.document.write(`<!DOCTYPE html><html><head><title>Year ${yg.year} Report - ${escapeHtml(clientName)}</title></head><body style="font-family:sans-serif;padding:24px;color:#0f172a;max-width:800px;margin:0 auto;">
         <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #7c3aed;padding-bottom:10px;margin-bottom:16px;">
             <div><h2 style="margin:0;color:#4c1d95;">Year ${yg.year} Vedic Grid Report — ${escapeHtml(clientName)}</h2><div style="font-size:13px;color:#475569;">${escapeHtml(yg.from_str)} – ${escapeHtml(yg.to_str)} | MD ${yg.md} · AD ${yg.ad}</div></div>

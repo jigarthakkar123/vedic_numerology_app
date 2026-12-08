@@ -630,37 +630,138 @@ def calculate_nine_year_grids_and_outlook(
         else:
             health = ("none", "–")
 
-        year_yogas = detect_active_yogas(comb_counts, vibes, lang)
-        new_aus_yogas = [y for y in year_yogas.get("auspicious", []) if y.get("name", "") not in natal_aus_titles]
-        new_inaus_yogas = [y for y in year_yogas.get("inauspicious", []) if y.get("name", "") not in natal_inaus_titles]
-
-        # Prioritize MD & AD active transit numbers first so each year's Good & Caution reflect THAT year's MD+AD impact
-        transit_order = []
+        # Filter Good & Bad items strictly to THIS year's active MD and AD numbers
+        md_ad_unique = []
         for n in (md, ad):
-            if n not in transit_order:
-                transit_order.append(n)
-        for n in range(1, 10):
-            if n not in transit_order:
-                transit_order.append(n)
+            if n not in md_ad_unique:
+                md_ad_unique.append(n)
 
         good_items = [
             {
                 "num": n,
                 "planet": PLANET_INFO[n][lang]["planet"],
                 "desc": VIBRATION_DETAILS[n]["pos"][lang],
-                "is_transit": n in (md, ad),
+                "is_transit": True,
             }
-            for n in transit_order if n in pos_nums
+            for n in md_ad_unique if n in pos_nums
         ]
         bad_items = [
             {
                 "num": n,
                 "planet": PLANET_INFO[n][lang]["planet"],
                 "desc": VIBRATION_DETAILS[n]["neg"][lang],
-                "is_transit": n in (md, ad),
+                "is_transit": True,
             }
-            for n in transit_order if n in neg_nums
+            for n in md_ad_unique if n in neg_nums
         ]
+
+        # Check ALL 2-digit / 3-digit Yogas & Combinations activated specifically by MD or AD in this year's grid
+        def _has(*nums: int) -> bool:
+            return all(comb_counts.get(x, 0) > 0 for x in nums) and any(x in (md, ad) for x in nums)
+
+        COMBO_DEFS = [
+            ("3-1-9", (3, 1, 9), True, {
+                "en": "3-1-9 Imperial Raj Yog", "hi": "3-1-9 राजयोग", "gu": "3-1-9 રાજયોગ"}, {
+                "en": "MD/AD activates Jupiter-Sun-Mars alignment for leadership, recognition & big breakthroughs.",
+                "hi": "MD/AD से गुरु-सूर्य-मंगल का राजयोग सक्रिय — नेतृत्व, मान-सम्मान और बड़ी सफलता।",
+                "gu": "MD/AD થી ગુરુ-સૂર્ય-મંગળનો રાજયોગ સક્રિય — નેતૃત્વ, માન-સન્માન અને મોટી સફળતા."}),
+            ("6-5", (6, 5), True, {
+                "en": "6-5 Laxmi & Business Yoga", "hi": "6-5 लक्ष्मी व व्यापार योग", "gu": "6-5 લક્ષ્મી અને વ્યાપાર યોગ"}, {
+                "en": "Venus-Mercury activation boosts cash flow, luxury, branding, and client growth.",
+                "hi": "शुक्र-बुध योग से धन प्रवाह, सुख-सुविधा और व्यापारिक विस्तार मिलता है।",
+                "gu": "શુક્ર-બુધ યોગથી ધન પ્રવાહ, સુખ-સુવિધા અને વ્યાપારિક વૃદ્ધિ મળે છે."}),
+            ("1-5", (1, 5), True, {
+                "en": "1-5 Budh-Aditya Yoga", "hi": "1-5 बुधादित्य योग", "gu": "1-5 બુધાદિત્ય યોગ"}, {
+                "en": "Sun-Mercury activation sharpens intellect, authority, communication & career rise.",
+                "hi": "सूर्य-बुध योग से बुद्धि, संवाद कौशल, पदोन्नति और प्रतिष्ठा बढ़ती है।",
+                "gu": "સૂર્ય-બુધ યોગથી બુદ્ધિ, સંવાદ કુશળતા, પ્રમોશન અને પ્રતિષ્ઠા વધે છે."}),
+            ("3-5", (3, 5), True, {
+                "en": "3-5 Wisdom & Wealth Yoga", "hi": "3-5 ज्ञान व धन योग", "gu": "3-5 જ્ઞાન અને ધન યોગ"}, {
+                "en": "Jupiter-Mercury activation favors consulting, education, finance & expansion.",
+                "hi": "गुरु-बुध योग शिक्षा, सलाहकार कार्य, वित्त और विस्तार के लिए उत्तम है।",
+                "gu": "ગુરુ-બુધ યોગ શિક્ષણ, સલાહકાર કાર્ય, નાણાં અને વિસ્તાર માટે ઉત્તમ છે."}),
+            ("1-6", (1, 6), True, {
+                "en": "1-6 Status & Comfort Yoga", "hi": "1-6 प्रतिष्ठा व सुख योग", "gu": "1-6 પ્રતિષ્ઠા અને સુખ યોગ"}, {
+                "en": "Sun-Venus activation brings lifestyle upgrades, charisma & creative leadership.",
+                "hi": "सूर्य-शुक्र योग से जीवनशैली में उन्नति, आकर्षण और नेतृत्व क्षमता बढ़ती है।",
+                "gu": "સૂર્ય-શુક્ર યોગથી જીવનશૈલીમાં પ્રગતિ, આકર્ષણ અને નેતૃત્વ વધે છે."}),
+            ("5-9", (5, 9), True, {
+                "en": "5-9 Sharp Execution Yoga", "hi": "5-9 तेज कार्यक्षमता योग", "gu": "5-9 ઝડપી સફળતા યોગ"}, {
+                "en": "Mercury-Mars activation drives bold commercial action, sales & quick results.",
+                "hi": "बुध-मंगल योग से साहसिक व्यापारिक निर्णय और तेज़ परिणाम मिलते हैं।",
+                "gu": "બુધ-મંગળ યોગથી સાહસિક વ્યાપારિક નિર્ણયો અને ઝડપી પરિણામો મળે છે."}),
+            ("2-6", (2, 6), True, {
+                "en": "6-2 Harmony & Luxury Yoga", "hi": "6-2 सुख व सौंदर्य योग", "gu": "6-2 સુખ અને સૌંદર્ય યોગ"}, {
+                "en": "Moon-Venus activation enhances artistic sense, hospitality, comfort & family warmth (keep emotions balanced).",
+                "hi": "चंद्र-शुक्र योग कला, सुख-सुविधा और पारिवारिक स्नेह बढ़ाता है (भावनात्मक संतुलन रखें)।",
+                "gu": "ચંદ્ર-શુક્ર યોગ કલા, સુખ-સુવિધા અને પારિવારિક સ્નેહ વધારે છે (ભાવનાત્મક સંતુલન રાખવું)."}),
+            ("9-4", (9, 4), False, {
+                "en": "9-4 Bandhan / Risk Yoga", "hi": "9-4 बंधन / जोखिम योग", "gu": "9-4 બંધન / જોખમ યોગ"}, {
+                "en": "Mars-Rahu activation warns against impulsive anger, accidents, legal disputes & hasty deals.",
+                "hi": "मंगल-राहु योग से क्रोध, दुर्घटना, कानूनी विवाद और जल्दबाज़ी से बचना आवश्यक है।",
+                "gu": "મંગળ-રાહુ યોગથી ગુસ્સો, અકસ્માત, કોર્ટ-કચેરી અને ઉતાવળિયા સોદાથી બચવું જરૂરી છે."}),
+            ("2-8", (2, 8), False, {
+                "en": "2-8 Vish (Stress) Yoga", "hi": "2-8 विष (मानसिक तनाव) योग", "gu": "2-8 વિષ (માનસિક તણાવ) યોગ"}, {
+                "en": "Moon-Saturn activation can trigger overthinking, emotional heaviness, and slow progress — practice patience.",
+                "hi": "चंद्र-शनि योग से मानसिक चिंता, भावनात्मक दबाव और काम में देरी हो सकती है — धैर्य रखें।",
+                "gu": "ચંદ્ર-શનિ યોગથી માનસિક ચિંતા, ભાવનાત્મક દબાણ અને વિલંબ થઈ શકે — ધીરજ રાખવી."}),
+            ("8-9", (8, 9), False, {
+                "en": "8-9 Saturn-Mars Friction", "hi": "8-9 शनि-मंगल संघर्ष योग", "gu": "8-9 શનિ-મંગળ સંઘર્ષ યોગ"}, {
+                "en": "Saturn-Mars activation warns of workplace friction, legal/property stress, and physical strain.",
+                "hi": "शनि-मंगल योग कार्यक्षेत्र में तनाव, संपत्ति/कानूनी विवाद और शारीरिक थकान दे सकता है।",
+                "gu": "શનિ-મંગળ યોગ કાર્યક્ષેત્રમાં તણાવ, મિલકત/કાનૂની વિવાદ અને શારીરિક થાક આપી શકે છે."}),
+            ("1-9", (1, 9), False, {
+                "en": "1-9 Agni / Ego Clash Yoga", "hi": "1-9 अग्नि / अहंकार योग", "gu": "1-9 અગ્નિ / અહંકાર યોગ"}, {
+                "en": "Sun-Mars activation raises heat, ego clashes with seniors/family, and blood-pressure stress — stay calm.",
+                "hi": "सूर्य-मंगल योग से क्रोध, उच्चाधिकारियों/परिवार से अहंकार टकराव और तनाव बढ़ सकता है।",
+                "gu": "સૂર્ય-મંગળ યોગથી ગુસ્સો, ઉપરી/પરિવાર સાથે અહંકારનો ટકરાવ અને તણાવ વધી શકે છે."}),
+            ("2-9", (2, 9), False, {
+                "en": "2-9 Emotional Volatility Yoga", "hi": "2-9 भावनात्मक आवेश योग", "gu": "2-9 ભાવનાત્મક આવેશ યોગ"}, {
+                "en": "Moon-Mars activation creates mood swings, impulsive speech, and restless sleep — think before reacting.",
+                "hi": "चंद्र-मंगल योग से आवेश, तीखी वाणी और बेचैनी हो सकती है — सोच-समझकर बोलें।",
+                "gu": "ચંદ્ર-મંગળ યોગથી આવેશ, ઉગ્ર વાણી અને બેચેની થઈ શકે — વિચારીને બોલવું."}),
+            ("1-8", (1, 8), False, {
+                "en": "1-8 Authority Clash Yoga", "hi": "1-8 सूर्य-शनि विरोध योग", "gu": "1-8 સૂર્ય-શનિ વિરોધ યોગ"}, {
+                "en": "Sun-Saturn activation warns against ego friction with authorities, father, or government compliance.",
+                "hi": "सूर्य-शनि योग से अधिकारियों/पिता से मतभेद और सरकारी नियमों में सावधानी आवश्यक है।",
+                "gu": "સૂર્ય-શનિ યોગથી ઉપરી/પિતા સાથે મતભેદ અને સરકારી નિયમોમાં સાવચેતી જરૂરી છે."}),
+            ("5-4", (5, 4), False, {
+                "en": "5-4 Contract / Illusion Yoga", "hi": "5-4 बुध-राहु भ्रम योग", "gu": "5-4 બુધ-રાહુ ભ્રમ યોગ"}, {
+                "en": "Mercury-Rahu activation requires double-checking contracts, digital security, and avoiding get-rich-quick traps.",
+                "hi": "बुध-राहु योग में अनुबंधों को ध्यान से पढ़ें और शॉर्टकट निवेश से बचें।",
+                "gu": "બુધ-રાહુ યોગમાં કરારો ધ્યાનથી વાંચવા અને શોર્ટકટ રોકાણથી બચવું."}),
+        ]
+
+        new_aus_yogas = []
+        new_inaus_yogas = []
+        for cid, nums_req, is_good, title_map, desc_map in COMBO_DEFS:
+            if not _has(*nums_req):
+                continue
+            # 1-9 / 2-9 / 6-2 depend on whether the active MD/AD numbers carry negative vibration
+            if cid in ("1-9", "2-9") and not any(x in neg_nums for x in nums_req):
+                continue
+            if cid == "2-6" and (2 in neg_nums and comb_counts.get(2, 0) >= 3):
+                # 6-2 turns challenging when Moon (2) is overloaded (222+) & negative
+                new_inaus_yogas.append({
+                    "title": {"en": "6-2 Emotional Sensitivity (222+)", "hi": "6-2 भावनात्मक संवेदनशीलता", "gu": "6-2 ભાવનાત્મક સંવેદનશીલતા"}[lang],
+                    "desc": {"en": "Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.", "hi": "शुक्र + अधिक चंद्र (222+) से भावनात्मक अस्थिरता और घरेलू संवेदनशीलता बढ़ सकती है।", "gu": "શુક્ર + વધુ ચંદ્ર (222+) થી ભાવનાત્મક અસ્થિરતા અને ઘરેલું સંવેદનશીલતા વધી શકે છે."}[lang],
+                    "remedy": "",
+                })
+                continue
+            entry = {"title": title_map[lang], "desc": desc_map[lang], "remedy": ""}
+            if is_good:
+                new_aus_yogas.append(entry)
+            else:
+                new_inaus_yogas.append(entry)
+
+        # Also flag extreme transit amplification (e.g., 222+ or 1111+) caused by MD/AD
+        for n in md_ad_unique:
+            if comb_counts.get(n, 0) >= 3:
+                new_inaus_yogas.append({
+                    "title": {"en": f"Amplified {str(n)*comb_counts[n]} Energy", "hi": f"तीव्र {str(n)*comb_counts[n]} प्रभाव", "gu": f"તીવ્ર {str(n)*comb_counts[n]} પ્રભાવ"}[lang],
+                    "desc": {"en": f"MD/AD pushes Number {n} ({PLANET_INFO[n][lang]['planet']}) to {comb_counts[n]}x repetition — avoid excess of this planet's traits.", "hi": f"MD/AD से अंक {n} की {comb_counts[n]} बार आवृत्ति — संतुलन बनाए रखें।", "gu": f"MD/AD થી અંક {n} ની {comb_counts[n]} વખત આવૃત્તિ — સંતુલન જાળવવું."}[lang],
+                    "remedy": "",
+                })
 
         GOOD_HINTS = {
             1: {"en": "Leadership/Career", "hi": "नेतृत्व/करियर", "gu": "નેતૃત્વ/કરિયર"},
@@ -685,31 +786,25 @@ def calculate_nine_year_grids_and_outlook(
             9: {"en": "Anger/Disputes", "hi": "क्रोध/विवाद", "gu": "ગુસ્સો/વિવાદ"},
         }
 
-        good_tags = [f"★ {y['name'].split('(')[0].strip()}" for y in new_aus_yogas[:1]]
-        transit_pos = [n for n in (md, ad) if n in pos_nums]
-        for n in dict.fromkeys(transit_pos):
-            good_tags.append(f"+{n} {GOOD_HINTS[n][lang]}")
-        if not good_tags:
-            for n in sorted(pos_nums)[:2]:
+        good_tags = [f"★ {y['title']}" for y in new_aus_yogas[:2]]
+        for n in md_ad_unique:
+            if n in pos_nums:
                 good_tags.append(f"+{n} {GOOD_HINTS[n][lang]}")
         if assets[0] != "none":
             good_tags.append({"en": "Property", "hi": "संपत्ति", "gu": "મિલકત"}[lang])
         if travel[0] != "none":
             good_tags.append({"en": "Travel", "hi": "यात्रा", "gu": "પ્રવાસ"}[lang])
-        good_summary = ", ".join(good_tags[:3]) if good_tags else {"en": "Steady routine", "hi": "सामान्य वर्ष", "gu": "સામાન્ય વર્ષ"}[lang]
+        good_summary = ", ".join(good_tags[:3]) if good_tags else {"en": "Neutral transit — focus on routine", "hi": "सामान्य गोचर वर्ष", "gu": "સામાન્ય ગોચર વર્ષ"}[lang]
 
-        bad_tags = [f"⚠ {y['name'].split('(')[0].strip()}" for y in new_inaus_yogas[:1]]
-        transit_neg = [n for n in (md, ad) if n in neg_nums]
-        for n in dict.fromkeys(transit_neg):
-            bad_tags.append(f"-{n} {BAD_HINTS[n][lang]}")
+        bad_tags = [f"⚠ {y['title']}" for y in new_inaus_yogas[:2]]
+        for n in md_ad_unique:
+            if n in neg_nums:
+                bad_tags.append(f"-{n} {BAD_HINTS[n][lang]}")
         if disputes[0] != "none":
             bad_tags.append({"en": "Disputes", "hi": "विवाद", "gu": "વિવાદ"}[lang])
         if health[0] != "none":
             bad_tags.append({"en": f"Health ({health[1]})", "hi": f"स्वास्थ्य ({health[1]})", "gu": f"સ્વાસ્થ્ય ({health[1]})"}[lang])
-        if not bad_tags:
-            for n in sorted(neg_nums)[:1]:
-                bad_tags.append(f"-{n} {BAD_HINTS[n][lang]}")
-        bad_summary = ", ".join(bad_tags[:3]) if bad_tags else {"en": "Smooth & balanced year", "hi": "संतुलित एवं शांत वर्ष", "gu": "સંતુલિત અને શાંત વર્ષ"}[lang]
+        bad_summary = ", ".join(bad_tags[:3]) if bad_tags else {"en": "Smooth & balanced MD/AD", "hi": "संतुलित एवं शांत MD/AD", "gu": "સંતુલિત અને શાંત MD/AD"}[lang]
 
         result.append({
             **row,
@@ -723,8 +818,8 @@ def calculate_nine_year_grids_and_outlook(
             "bad_summary": bad_summary,
             "good_items": good_items,
             "bad_items": bad_items,
-            "new_aus_yogas": [{"title": y.get("name", ""), "desc": y.get("desc", "")} for y in new_aus_yogas],
-            "new_inaus_yogas": [{"title": y.get("name", ""), "desc": y.get("desc", ""), "remedy": y.get("remedy", "")} for y in new_inaus_yogas],
+            "new_aus_yogas": new_aus_yogas,
+            "new_inaus_yogas": new_inaus_yogas,
         })
     return result
 
