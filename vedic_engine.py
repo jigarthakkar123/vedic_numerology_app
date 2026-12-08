@@ -609,6 +609,72 @@ def calculate_number_power(
     }
 
 
+def build_md_ad_power_impact(
+    md: int,
+    ad: int,
+    vibes: Dict[int, str],
+    power_info: Dict[str, Any],
+    lang: str = "en",
+) -> List[Dict[str, Any]]:
+    """
+    Explains the real-life impact of active MD & AD based on their Polarity (+/-)
+    and their exact Grid Power % (Major 30-70%, Moderate 15-29%, Mild <15%).
+    """
+    from vedic_translations import PLANET_INFO, VIBRATION_DETAILS
+    dn = power_info["dn"]
+    weights = power_info["weights"]
+    out = []
+    seen = []
+    for role_lbl, num in (("MD", md), ("AD", ad)):
+        if num in seen:
+            # If MD == AD, merge label as MD & AD
+            if out:
+                out[0]["role"] = "MD & AD"
+            continue
+        seen.append(num)
+        pol = vibes.get(num, "neutral")
+        pwr = weights.get(num, 10.0)
+        planet = PLANET_INFO[num][lang]["planet"]
+        if pwr >= 30:
+            lvl = {"en": "Major Impact", "hi": "प्रमुख प्रभाव", "gu": "મોટો પ્રભાવ"}[lang]
+        elif pwr >= 15:
+            lvl = {"en": "Moderate Impact", "hi": "मध्यम प्रभाव", "gu": "મધ્યમ પ્રભાવ"}[lang]
+        else:
+            lvl = {"en": "Mild / Supporting Impact", "hi": "हल्का / सहायक प्रभाव", "gu": "હળવો / સહાયક પ્રભાવ"}[lang]
+
+        is_pos = (pol == "+")
+        vib_txt = VIBRATION_DETAILS[num]["pos" if is_pos else "neg"][lang]
+        if num == dn and not is_pos:
+            career_note = {
+                "en": f" (Career & Finance remain protected because Destiny No. {dn} [{pwr}%] is never negative for Career & Finance.)",
+                "hi": f" (करियर व वित्त सुरक्षित हैं क्योंकि भाग्यांक {dn} [{pwr}%] करियर/धन के लिए कभी नकारात्मक नहीं होता।)",
+                "gu": f" (કરિયર અને નાણાં સુરક્ષિત છે કારણ કે ભાગ્યાંક {dn} [{pwr}%] કરિયર/ધન માટે ક્યારેય નકારાત્મક નથી.)",
+            }[lang]
+        elif is_pos:
+            career_note = {
+                "en": f" With {pwr}% grid power, this brings {lvl.lower()} positive results in daily life, opportunities & progress.",
+                "hi": f" {pwr}% शक्ति के साथ यह जीवन व कार्यों में {lvl.lower()} शुभ परिणाम देता है।",
+                "gu": f" {pwr}% પાવર સાથે આ જીવન અને કાર્યોમાં {lvl.lower()} શુભ પરિણામ આપે છે.",
+            }[lang]
+        else:
+            career_note = {
+                "en": f" Because its power is {pwr}% ({lvl.lower()}), its challenges are felt at {pwr}% intensity — stay mindful in this planet's areas.",
+                "hi": f" इसकी शक्ति {pwr}% ({lvl.lower()}) होने से इसकी चुनौतियाँ {pwr}% तीव्रता से अनुभव होंगी — सावधानी रखें।",
+                "gu": f" તેનો પાવર {pwr}% ({lvl.lower()}) હોવાથી તેના પડકારો {pwr}% અસરથી અનુભવાશે — સાવચેતી રાખવી.",
+            }[lang]
+
+        out.append({
+            "role": role_lbl,
+            "num": num,
+            "planet": planet,
+            "power": pwr,
+            "level": lvl,
+            "is_positive": is_pos,
+            "summary": vib_txt + career_note,
+        })
+    return out
+
+
 def calculate_nine_year_grids_and_outlook(
     natal_counts: Dict[int, int], bn: int, dn: int, lifetime_ad: list, lang: str, forward_only: bool = False
 ) -> list:
@@ -656,6 +722,7 @@ def calculate_nine_year_grids_and_outlook(
 
         vibes = evaluate_vibrations(comb_counts, dn)
         yr_power = calculate_number_power(comb_counts, bn, dn, vibes)
+        yr_md_ad_impact = build_md_ad_power_impact(md, ad, vibes, yr_power, lang)
         for cell in cells:
             cell["power"] = yr_power["weights"].get(cell["num"], 0)
         pos_nums = {n for n, v in vibes.items() if v == "+"}
@@ -886,6 +953,7 @@ def calculate_nine_year_grids_and_outlook(
             "new_aus_yogas": new_aus_yogas,
             "new_inaus_yogas": new_inaus_yogas,
             "number_power": yr_power,
+            "md_ad_impact": yr_md_ad_impact,
         })
     return result
 
@@ -2095,6 +2163,7 @@ def compile_full_numerology_profile(
     no_pd_counts[act_ad_n] = no_pd_counts.get(act_ad_n, 0) + 1
     no_pd_vibes = evaluate_vibrations(no_pd_counts, dn)
     profile_number_power = calculate_number_power(no_pd_counts, bn, dn, no_pd_vibes)
+    profile_md_ad_impact = build_md_ad_power_impact(act_md_n, act_ad_n, no_pd_vibes, profile_number_power, lang)
 
     # Build Dynamic Vibrations Analysis (Period vs Natal Shifts)
     vibrations_data = build_vibrations_analysis(
@@ -2179,6 +2248,7 @@ def compile_full_numerology_profile(
         "natal_grid": grid_info,
         "dasha_grid": dasha_grid_info,
         "number_power": profile_number_power,
+        "md_ad_impact": profile_md_ad_impact,
         "three_tier_forecast": three_tier,
         "color_legend": {
             "natal": {"name": UI_TEXT[lang]["legend_natal"], "code": "NAT", "color": "#d4af37"},

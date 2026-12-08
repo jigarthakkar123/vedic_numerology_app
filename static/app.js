@@ -350,9 +350,10 @@ function renderDashboard(data) {
     const renderPowerPill = (num) => {
         const pwr = npWeights[num];
         if (!pwr) return '';
-        const col = num === npDn ? '#fde68a' : (num === npBn ? '#c4b5fd' : '#94a3b8');
-        const bg = num === npDn ? 'rgba(217,119,6,0.28)' : (num === npBn ? 'rgba(139,92,246,0.28)' : 'rgba(255,255,255,0.08)');
-        return `<span class="cell-pwr-badge" style="position:absolute;top:4px;right:5px;font-size:9.5px;font-weight:700;padding:1px 5px;border-radius:8px;background:${bg};color:${col};">${pwr}%</span>`;
+        const col = num === npDn ? '#fef3c7' : (num === npBn ? '#f5f3ff' : '#f8fafc');
+        const bg = num === npDn ? '#92400e' : (num === npBn ? '#4c1d95' : '#1e293b');
+        const brd = num === npDn ? '#d97706' : (num === npBn ? '#8b5cf6' : '#475569');
+        return `<span class="cell-pwr-badge" style="position:absolute;top:3px;right:4px;font-size:9.5px;font-weight:800;padding:1px 6px;border-radius:8px;background:${bg};color:${col};border:1px solid ${brd};box-shadow:0 1px 3px rgba(0,0,0,0.4);">${pwr}%</span>`;
     };
 
     for (let cell of natalGrid.cells) {
@@ -405,6 +406,38 @@ function renderDashboard(data) {
         if (document.getElementById('web-natal-grid-sub')) document.getElementById('web-natal-grid-sub').textContent = data.ui.natal_grid_sub;
         if (document.getElementById('web-dasha-grid-title')) document.getElementById('web-dasha-grid-title').textContent = data.ui.dasha_grid_title;
         if (document.getElementById('web-dasha-grid-sub')) document.getElementById('web-dasha-grid-sub').textContent = data.ui.dasha_grid_sub;
+    }
+
+    // Power-Weighted MD & AD Life Impact Box
+    const impBox = document.getElementById('md-ad-power-impact-box');
+    if (impBox) {
+        const impacts = data.md_ad_impact || [];
+        const pInfo = data.number_power || {};
+        if (impacts.length) {
+            const cards = impacts.map(im => {
+                const col = im.is_positive ? '#4ade80' : '#f87171';
+                const bg = im.is_positive ? 'rgba(16,185,129,0.08)' : 'rgba(239,68,68,0.08)';
+                const brd = im.is_positive ? 'rgba(16,185,129,0.4)' : 'rgba(239,68,68,0.4)';
+                return `
+                <div style="background:${bg};border:1px solid ${brd};border-radius:10px;padding:10px 12px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+                        <strong style="color:${col};font-size:13px;">${escapeHtml(im.role)} ${im.num} · ${escapeHtml(im.planet)} (${im.is_positive ? 'Positive +' : 'Caution -'})</strong>
+                        <span style="font-size:11px;font-weight:800;padding:2px 8px;border-radius:10px;background:rgba(15,23,42,0.75);color:#fde68a;">${im.power}% · ${escapeHtml(im.level)}</span>
+                    </div>
+                    <div style="font-size:12px;color:#e2e8f0;line-height:1.5;">${escapeHtml(im.summary)}</div>
+                </div>`;
+            }).join('');
+            impBox.innerHTML = `
+                <div style="background:rgba(15,23,42,0.55);border:1px solid rgba(212,175,55,0.35);border-radius:12px;padding:12px 14px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+                        <strong style="color:#fde68a;font-size:13.5px;">⚡ Power-Weighted MD &amp; AD Life Impact (Excl. PD)</strong>
+                        <span style="font-size:11.5px;color:#cbd5e1;">Good: <strong style="color:#4ade80;">${pInfo.pos_power}%</strong> · Caution: <strong style="color:#f87171;">${pInfo.neg_power}%</strong> · Career/Fin: <strong style="color:#fde68a;">${pInfo.career_finance_pos_power}% Good</strong></span>
+                    </div>
+                    <div class="resp-grid-2" style="gap:10px;">${cards}</div>
+                </div>`;
+        } else {
+            impBox.innerHTML = '';
+        }
     }
 
     // Vibrations Breakdown (Active Dasha vs Lifetime Natal Baseline)
@@ -2073,6 +2106,18 @@ function openYearGridModal(idx) {
                     ${badHtml}
                 </div>
             </div>
+            ${(yg.md_ad_impact || []).length ? `
+            <div style="margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.1);">
+                <h4 style="margin:0 0 8px 0;color:#fde68a;font-size:13.5px;">⚡ Power-Based MD &amp; AD Impact on Life</h4>
+                <div class="resp-grid-2" style="gap:10px;">
+                    ${yg.md_ad_impact.map(im => `
+                        <div style="background:rgba(255,255,255,0.03);border:1px solid ${im.is_positive ? 'rgba(16,185,129,0.4)' : 'rgba(239,68,68,0.4)'};border-radius:8px;padding:10px;">
+                            <div style="font-weight:700;color:${im.is_positive ? '#4ade80' : '#f87171'};font-size:12.5px;margin-bottom:3px;">${escapeHtml(im.role)} ${im.num} · ${escapeHtml(im.planet)} — ${im.power}% (${escapeHtml(im.level)})</div>
+                            <div style="font-size:12px;color:#e2e8f0;line-height:1.45;">${escapeHtml(im.summary)}</div>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>` : ''}
         </div>
     `;
     document.body.appendChild(modal);
