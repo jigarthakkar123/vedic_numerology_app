@@ -1685,17 +1685,61 @@ def attach_domain_timing_windows(
             if upcoming_mds else ""
         )
 
-        prefix = f"[{lbls['lit_note']}] " if key == "litigation" else (f"[{lbls['hlth_note']}] " if key == "health" else "")
-        pdata["timing"] = f"{prefix}{lbls['pd']}: {pd_str} | {lbls['ad']}: {ad_str} | {lbls['md']}: {md_str}"
-        pdata["timing_windows"] = {
-            "note": lbls["lit_note"] if key == "litigation" else (lbls["hlth_note"] if key == "health" else ""),
-            "pd_label": lbls["pd"],
-            "ad_label": lbls["ad"],
-            "md_label": lbls["md"],
-            "pratyantar": pd_hits[:3] if pd_hits else [lbls["none_pd"]],
-            "antardasha_years": ad_hits[:3] if ad_hits else [lbls["none_ad"]],
-            "mahadasha": md_hits[:2] if md_hits else ([md_str] if md_str else []),
+        act_md = md_info.get("active", {}).get("number", dn)
+        act_ad = upcoming_ads[0]["ad"] if upcoming_ads else dn
+        act_pd = pd_info.get("active_pd", {}).get("number", dn)
+        top_pd = pd_hits[0] if pd_hits else ""
+        top_ad = ad_hits[0] if ad_hits else ""
+        top_md = md_hits[0] if md_hits else (md_str or "")
+
+        DETAIL_ADVICE = {
+            "finance": {
+                "en": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "hi": f" वर्तमान महादशा {act_md}, अंतर्दशा {act_ad} और प्रत्यंतर दशा {act_pd} में अनुशासित बचत, अनावश्यक जोखिम से बचाव और नियमित निवेश से आर्थिक स्थिरता मजबूत होगी।" + (f" प्रमुख उन्नति समय: {top_pd or top_ad}।" if (top_pd or top_ad) else ""),
+                "gu": f" હાલની મહાદશા {act_md}, અંતર્દશા {act_ad} અને પ્રત્યંતર દશા {act_pd} દરમિયાન શિસ્તબદ્ધ બચત, જોખમી રોકાણથી બચાવ અને નિયમિત નાણાકીય આયોજનથી સ્થિર સમૃદ્ધિ મળશે." + (f" મુખ્ય શુભ સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+            },
+            "property": {
+                "en": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "hi": f" वर्तमान MD {act_md} / AD {act_ad} चक्र में संपत्ति के कागजात की पूरी जांच, वास्तु दिशा का ध्यान और जल्दबाज़ी से बचाव लाभकारी रहेगा।" + (f" अनुकूल संपत्ति योग: {top_ad or top_pd}।" if (top_ad or top_pd) else ""),
+                "gu": f" હાલના MD {act_md} / AD {act_ad} ચક્રમાં મિલકતના દસ્તાવેજોની પૂરી ચકાસણી, વાસ્તુ દિશાનું ધ્યાન અને ઉતાવળિયા નિર્ણયોથી બચવું લાભદાયી રહેશે." + (f" અનુકૂળ મિલકત યોગ: {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+            },
+            "vehicle": {
+                "en": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "hi": f" सक्रिय PD {act_pd} में अपने मित्र अंक के योग वाला वाहन नंबर चुनें, नियमित सर्विस कराएं और शांत ड्राइविंग अपनाएं।" + (f" वाहन क्रय हेतु शुभ समय: {top_pd or top_ad}।" if (top_pd or top_ad) else ""),
+                "gu": f" સક્રિય PD {act_pd} માં તમારા મિત્ર અંકના સરવાળા વાળો વાહન નંબર પસંદ કરવો, નિયમિત સર્વિસ કરાવવી અને શાંત ડ્રાઇવિંગ જાળવવું." + (f" વાહન ખરીદી માટે શુભ સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+            },
+            "education": {
+                "en": f" Your current MD {act_md} / AD {act_ad} / PD {act_pd} phase supports structured skill-building, certifications, and analytical mastery when paired with consistent daily study routines.",
+                "hi": f" वर्तमान MD {act_md} / AD {act_ad} / PD {act_pd} चरण नियमित अभ्यास, नई कौशल-वृद्धि और तकनीकी/विश्लेषणात्मक विषयों में सफलता के लिए अनुकूल है।",
+                "gu": f" હાલનો MD {act_md} / AD {act_ad} / PD {act_pd} તબક્કો નિયમિત અભ્યાસ, નવી કુશળતા વિકાસ અને વિશ્લેષણાત્મક વિષયોમાં પ્રગતિ માટે અનુકૂળ છે.",
+            },
+            "travel": {
+                "en": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "hi": f" MD {act_md} / AD {act_ad} में व्यापारिक या आध्यात्मिक यात्राओं की पूर्व-योजना और दस्तावेजों की सुरक्षा पर ध्यान दें।" + (f" प्रमुख यात्रा संकेत: {top_pd or top_ad}।" if (top_pd or top_ad) else ""),
+                "gu": f" MD {act_md} / AD {act_ad} દરમિયાન વ્યાપારિક કે આધ્યાત્મિક મુસાફરીનું અગાઉથી આયોજન અને દસ્તાવેજોની સુરક્ષા રાખવી." + (f" મુખ્ય મુસાફરી સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+            },
+            "litigation": {
+                "en": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "hi": f" MD {act_md} / AD {act_ad} / PD {act_pd} में सभी समझौतों को लिखित व स्पष्ट रखें, किसी की गारंटी लेने से बचें और विवादों को संवाद से सुलझाएं।" + (f" विशेष सावधानी अवधि: {top_ad or top_pd}।" if (top_ad or top_pd) else ""),
+                "gu": f" MD {act_md} / AD {act_ad} / PD {act_pd} માં તમામ કરારો લેખિત અને સ્પષ્ટ રાખવા, ત્રાહિત વ્યક્તિની જામીનગીરી ટાળવી અને વિવાદો શાંતિથી ઉકેલવા." + (f" ખાસ સાવચેતીનો સમય: {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+            },
+            "relationship": {
+                "en": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "hi": f" MD {act_md} / AD {act_ad} में धैर्य, खुला संवाद और अहंकार से दूरी पारिवारिक प्रेम व दांपत्य सामंजस्य को गहरा बनाती है।" + (f" शुभ संबंध अवधि: {top_pd or top_ad}।" if (top_pd or top_ad) else ""),
+                "gu": f" MD {act_md} / AD {act_ad} માં ધીરજ, ખુલ્લો સંવાદ અને અહંકારથી દૂરી પારિવારિક પ્રેમ તથા દાંપત્ય સુમેળને મજબૂત બનાવે છે." + (f" શુભ સંબંધ સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+            },
+            "health": {
+                "en": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "hi": f" MD {act_md} / AD {act_ad} / PD {act_pd} में नियमित नींद, सुबह जल सेवन, संतुलित आहार और प्राणायाम से स्वास्थ्य व ऊर्जा उत्तम बनी रहेगी।" + (f" स्वास्थ्य सावधानी अवधि: {top_pd or top_ad}।" if (top_pd or top_ad) else ""),
+                "gu": f" MD {act_md} / AD {act_ad} / PD {act_pd} દરમિયાન નિયમિત ઊંઘ, સવારે પૂરતું પાણી, સંતુલિત આહાર અને પ્રાણાયામથી સ્વાસ્થ્ય અને ઊર્જા ઉત્તમ રહેશે." + (f" ખાસ સ્વાસ્થ્ય કાળજી સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+            },
         }
+        base_desc = pdata.get("desc", "")
+        extra = DETAIL_ADVICE.get(key, {}).get(lang, "")
+        if extra and extra.strip() not in base_desc:
+            pdata["desc"] = (base_desc + extra).strip()
+        pdata.pop("timing_windows", None)
+        pdata.pop("timing", None)
 
 
 def compile_full_numerology_profile(
