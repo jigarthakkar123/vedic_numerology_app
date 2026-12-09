@@ -1376,14 +1376,14 @@ def generate_life_predictions(
         "desc": veh_desc
     }
     
-    # ---------------- 4. Education & Intellect ----------------
-    edu_prof = PROFESSIONS_INFO[bn][lang]
+    # ---------------- 4. Education, Career & Profession (Always guided by Destiny Number) ----------------
+    edu_prof = PROFESSIONS_INFO[dn][lang]
     if lang == "hi":
-        edu_desc = f"आपकी बौद्धिक संरचना में मूलांक {bn} का गहरा प्रभाव है। आप गहन चिंतन, तकनीकी विश्लेषण और रणनीतिक कार्यों में असाधारण दक्षता रखते हैं। आपके लिए सर्वाधिक अनुकूल शैक्षणिक एवं व्यावसायिक क्षेत्र हैं: {edu_prof}"
+        edu_desc = f"करियर और व्यवसाय का मार्गदर्शन सदैव भाग्यांक {dn} (Destiny Number) पर आधारित होता है, क्योंकि भाग्यांक करियर व वित्त के लिए कभी नकारात्मक नहीं होता। आपकी बौद्धिक क्षमता में मूलांक {bn} की ऊर्जा भी सहायक है। सर्वाधिक अनुकूल करियर व व्यावसायिक क्षेत्र: {edu_prof}"
     elif lang == "gu":
-        edu_desc = f"આપની બૌદ્ધિક ક્ષમતા પર મૂળાંક {bn} નો વિશેષ પ્રભાવ છે. આપ ઊંડું ચિંતન, ટેકનિકલ વિશ્લેષણ અને આયોજનબદ્ધ કાર્યોમાં કુદરતી નિપુણતા ધરાવો છો. આપના માટે સૌથી યોગ્ય અભ્યાસ અને કાર્યક્ષેત્રો: {edu_prof}"
+        edu_desc = f"કરિયર અને વ્યવસાયનું માર્ગદર્શન હંમેશા ભાગ્યાંક {dn} (Destiny Number) પર આધારિત હોય છે, કારણ કે ભાગ્યાંક કરિયર અને નાણાં માટે ક્યારેય નકારાત્મક નથી. મૂળાંક {bn} તમારી વિચારશક્તિને ટેકો આપે છે. સૌથી યોગ્ય કરિયર અને વ્યવસાય ક્ષેત્રો: {edu_prof}"
     else:
-        edu_desc = f"Your intellectual framework is strongly shaped by Root Number {bn}. You possess a sharp analytical mindset suited for structured, deep problem solving. Best aligned fields of study and profession: {edu_prof}"
+        edu_desc = f"Career & professional direction is always guided by Destiny Number {dn} (as Destiny Number is never negative for Career & Finance), supported by your Root Number {bn} mindset. Best aligned career & business fields: {edu_prof}"
 
     preds["education"] = {
         "title": UI_TEXT[lang]["pred_education"],
@@ -1940,6 +1940,8 @@ def attach_domain_timing_windows(
     pd_info: Dict[str, Any],
     md_info: Dict[str, Any],
     lang: str,
+    power_info: Optional[Dict[str, Any]] = None,
+    no_pd_vibes: Optional[Dict[int, str]] = None,
 ) -> None:
     """
     Enriches all 8 domain predictions with exact upcoming Mahadasha, Antardasha (year/date),
@@ -2047,6 +2049,42 @@ def attach_domain_timing_windows(
         top_ad = ad_hits[0] if ad_hits else ""
         top_md = md_hits[0] if md_hits else (md_str or "")
 
+        def _pwr_tag(num: int, for_career_fin: bool = False) -> str:
+            if not power_info:
+                return ""
+            w = power_info.get("weights", {}).get(num, 10.0)
+            tier = (
+                {"en": "High", "hi": "प्रबल", "gu": "પ્રબળ"}[lang]
+                if w >= 30 else
+                ({"en": "Moderate", "hi": "मध्यम", "gu": "મધ્યમ"}[lang] if w >= 15 else {"en": "Mild", "hi": "हल्का", "gu": "હળવો"}[lang])
+            )
+            pol = "+" if (for_career_fin and num == dn) else ((no_pd_vibes or {}).get(num, "+"))
+            pol_lbl = (
+                {"en": "Positive", "hi": "शुभ", "gu": "શુભ"}[lang]
+                if pol == "+" else
+                {"en": "Caution", "hi": "सावधानी", "gu": "સાવચેતી"}[lang]
+            )
+            return f"{w}% · {tier} {pol_lbl}"
+
+        md_tag = _pwr_tag(act_md, key in ("finance", "education"))
+        ad_tag = _pwr_tag(act_ad, key in ("finance", "education"))
+        pwr_ctx = ""
+        if md_tag and ad_tag:
+            dn_p = (power_info or {}).get("dn_power", 40.0)
+            cf_p = (power_info or {}).get("career_finance_pos_power", 50.0)
+            if key in ("finance", "education"):
+                pwr_ctx = {
+                    "en": f" [Power Impact: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) · Destiny No. {dn} ({dn_p}%) is always positive for Career & Finance — overall {cf_p}% supportive.]",
+                    "hi": f" [शक्ति प्रभाव: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) · भाग्यांक {dn} ({dn_p}%) करियर व वित्त के लिए सदैव शुभ (कुल {cf_p}% अनुकूल)।]",
+                    "gu": f" [પાવર પ્રભાવ: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) · ભાગ્યાંક {dn} ({dn_p}%) કરિયર અને નાણાં માટે હંમેશા શુભ (કુલ {cf_p}% અનુકૂળ).]",
+                }[lang]
+            else:
+                pwr_ctx = {
+                    "en": f" [Power Impact: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) — lower power means milder effect, higher power means stronger effect.]",
+                    "hi": f" [शक्ति प्रभाव: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) — कम शक्ति का प्रभाव हल्का और अधिक शक्ति का प्रभाव प्रबल रहता है।]",
+                    "gu": f" [પાવર પ્રભાવ: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) — ઓછા પાવરની અસર હળવી અને વધુ પાવરની અસર પ્રબળ રહે છે.]",
+                }[lang]
+
         DETAIL_ADVICE = {
             "finance": {
                 "en": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
@@ -2090,7 +2128,7 @@ def attach_domain_timing_windows(
             },
         }
         base_desc = pdata.get("desc", "")
-        extra = DETAIL_ADVICE.get(key, {}).get(lang, "")
+        extra = DETAIL_ADVICE.get(key, {}).get(lang, "") + pwr_ctx
         if extra and extra.strip() not in base_desc:
             pdata["desc"] = (base_desc + extra).strip()
         pdata.pop("timing_windows", None)
@@ -2169,8 +2207,19 @@ def compile_full_numerology_profile(
         bn, dn, grid_info["counts"], vibrations, active_yogas,
         md_info["active_md"]["number"], ad_info["ad_number"], lang
     )
+    # Number Power (Natal + Active MD + Active AD, excluding PD)
+    no_pd_counts = dict(grid_info["counts"])
+    act_md_n = md_info["active_md"]["number"]
+    act_ad_n = ad_info["ad_number"]
+    no_pd_counts[act_md_n] = no_pd_counts.get(act_md_n, 0) + 1
+    no_pd_counts[act_ad_n] = no_pd_counts.get(act_ad_n, 0) + 1
+    no_pd_vibes = evaluate_vibrations(no_pd_counts, dn)
+    profile_number_power = calculate_number_power(no_pd_counts, bn, dn, no_pd_vibes)
+    profile_md_ad_impact = build_md_ad_power_impact(act_md_n, act_ad_n, no_pd_vibes, profile_number_power, lang)
+
     attach_domain_timing_windows(
-        predictions, grid_info["counts"], dn, lifetime_ad, pd_info, md_info, lang
+        predictions, grid_info["counts"], dn, lifetime_ad, pd_info, md_info, lang,
+        power_info=profile_number_power, no_pd_vibes=no_pd_vibes,
     )
     
     # Remedies Assembly
@@ -2189,16 +2238,6 @@ def compile_full_numerology_profile(
     }
     weekday_name = weekdays_map[birth_date.weekday()][lang]
     
-    # Number Power (Natal + Active MD + Active AD, excluding PD)
-    no_pd_counts = dict(grid_info["counts"])
-    act_md_n = md_info["active_md"]["number"]
-    act_ad_n = ad_info["ad_number"]
-    no_pd_counts[act_md_n] = no_pd_counts.get(act_md_n, 0) + 1
-    no_pd_counts[act_ad_n] = no_pd_counts.get(act_ad_n, 0) + 1
-    no_pd_vibes = evaluate_vibrations(no_pd_counts, dn)
-    profile_number_power = calculate_number_power(no_pd_counts, bn, dn, no_pd_vibes)
-    profile_md_ad_impact = build_md_ad_power_impact(act_md_n, act_ad_n, no_pd_vibes, profile_number_power, lang)
-
     # Build Dynamic Vibrations Analysis (Period vs Natal Shifts)
     vibrations_data = build_vibrations_analysis(
         grid_info["counts"], dasha_grid_info["total_counts"], dn, lang
@@ -2218,7 +2257,7 @@ def compile_full_numerology_profile(
         "metal": PLANET_INFO[bn][lang]["metal"],
     }
 
-    # Per-number remedies for all afflicted / negative numbers in natal or active period
+    # Per-number remedies for all afflicted / negative numbers sorted by HIGHEST Negative Power % first
     remedies_by_number = []
     seen_rem_nums = set()
     for vib in vibrations_data["active_period"]:
@@ -2228,12 +2267,14 @@ def compile_full_numerology_profile(
             rem_obj = NUMBER_REMEDIES[num]
             p_obj = PLANET_INFO[num][lang]
             natal_cnt = grid_info["counts"].get(num, 0)
+            np_w = profile_number_power["weights"].get(num, 0.0)
             remedies_by_number.append({
                 "number": num,
                 "planet": p_obj["planet"],
                 "natal_count": natal_cnt,
                 "total_count": vib["count"],
                 "type": vib["type"],
+                "power": np_w,
                 "mantra": rem_obj["mantra"][lang],
                 "seva": rem_obj["seva"][lang],
                 "donation": rem_obj["donation"][lang],
@@ -2242,6 +2283,28 @@ def compile_full_numerology_profile(
                 "crystal": rem_obj["crystal"][lang],
                 "gem": rem_obj["gem"][lang],
             })
+    remedies_by_number.sort(key=lambda r: (0 if r["type"] == "-" else 1, -r["power"], -r["total_count"]))
+
+    # Priority Remedies: Highest Negative Power Number(s) + Highest Power Challenging Yogas/Doshas
+    priority_remedies = []
+    for r in remedies_by_number:
+        if r["type"] == "-":
+            priority_remedies.append({
+                "kind": "number",
+                "title": f"Number {r['number']} ({r['planet']})",
+                "power": r["power"],
+                "remedy": f"Mantra: {r['mantra']} | Donation: {r['donation']} | Crystal: {r['crystal']}",
+            })
+    for y in inauspicious_yogas:
+        y_nums = [int(d) for d in str(y.get("tag", "")) if d.isdigit()]
+        y_pwr = round(sum(profile_number_power["weights"].get(x, 0) for x in set(y_nums)), 1)
+        priority_remedies.append({
+            "kind": "yoga",
+            "title": y.get("name", "Dosha"),
+            "power": y_pwr,
+            "remedy": y.get("remedy", ""),
+        })
+    priority_remedies.sort(key=lambda x: -x["power"])
 
     # Consolidated Result Payload
     return {
@@ -2309,6 +2372,7 @@ def compile_full_numerology_profile(
             "pratyantar_full": pd_info.get("full_periods", pd_info["periods"])
         },
         "remedies_by_number": remedies_by_number,
+        "priority_remedies": priority_remedies[:5],
         "yogas": active_yogas,
         "auspicious_yogas": auspicious_yogas,
         "inauspicious_yogas": inauspicious_yogas,

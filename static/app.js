@@ -692,9 +692,29 @@ function renderDashboard(data) {
         predsContainer.appendChild(pCard);
     }
 
-    // Remedies
+    // Remedies (Prioritized by Highest Negative Power Number, Yoga, or Dosha)
     const remContainer = document.getElementById('remedies-container');
     remContainer.innerHTML = '';
+    const prio = data.priority_remedies || [];
+    if (prio.length) {
+        const prioWrap = document.createElement('div');
+        prioWrap.style.cssText = 'grid-column:1 / -1;background:rgba(239,68,68,0.08);border:1.5px solid rgba(239,68,68,0.45);border-radius:12px;padding:14px 16px;margin-bottom:8px;';
+        prioWrap.innerHTML = `
+            <div style="font-weight:800;color:#fca5a5;font-size:14px;margin-bottom:8px;">🎯 Priority Remedies (Highest Negative Power Numbers, Yogas &amp; Doshas)</div>
+            <div class="resp-grid-2" style="gap:10px;">
+                ${prio.map((pr, idx) => `
+                    <div style="background:rgba(15,23,42,0.65);border:1px solid rgba(255,255,255,0.12);border-radius:8px;padding:10px 12px;">
+                        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
+                            <strong style="color:#fde68a;font-size:13px;">#${idx + 1} ${escapeHtml(pr.title)}</strong>
+                            ${pr.power ? `<span style="font-size:11px;font-weight:800;background:rgba(239,68,68,0.25);color:#fecaca;padding:2px 8px;border-radius:10px;">${pr.power}% Power</span>` : ''}
+                        </div>
+                        <div style="font-size:12px;color:#e2e8f0;line-height:1.5;">${escapeHtml(pr.remedy)}</div>
+                    </div>
+                `).join('')}
+            </div>
+        `;
+        remContainer.appendChild(prioWrap);
+    }
     const remList = [
         { num: 1, label: data.ui.gemstone_remedy, text: `${data.remedies.moolank_gem} (Crystal: ${data.remedies.moolank_crystal})` },
         { num: 2, label: data.ui.mantra_remedy, text: data.remedies.moolank_mantra },
