@@ -864,6 +864,31 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "બુધ-રાહુ યોગમાં કરારો ધ્યાનથી વાંચવા અને શોર્ટકટ રોકાણથી બચવું."}),
         ]
 
+        def _yoga_power_meta(nums_list) -> Tuple[float, str, str]:
+            tot_p = round(sum(yr_power["weights"].get(x, 0) for x in set(nums_list)), 1)
+            if tot_p >= 50:
+                lvl = {"en": "Strong Impact", "hi": "प्रबल प्रभाव", "gu": "પ્રબળ પ્રભાવ"}[lang]
+                note = {
+                    "en": f" (Combined Power: {tot_p}% — Strong Impact on life this year.)",
+                    "hi": f" (कुल शक्ति: {tot_p}% — इस वर्ष जीवन पर प्रबल प्रभाव।)",
+                    "gu": f" (કુલ પાવર: {tot_p}% — આ વર્ષે જીવન પર પ્રબળ અસર.)",
+                }[lang]
+            elif tot_p >= 25:
+                lvl = {"en": "Moderate Impact", "hi": "मध्यम प्रभाव", "gu": "મધ્યમ પ્રભાવ"}[lang]
+                note = {
+                    "en": f" (Combined Power: {tot_p}% — Moderate Impact this year.)",
+                    "hi": f" (कुल शक्ति: {tot_p}% — इस वर्ष मध्यम प्रभाव।)",
+                    "gu": f" (કુલ પાવર: {tot_p}% — આ વર્ષે મધ્યમ અસર.)",
+                }[lang]
+            else:
+                lvl = {"en": "Mild / Low Impact", "hi": "हल्का प्रभाव", "gu": "હળવો પ્રભાવ"}[lang]
+                note = {
+                    "en": f" (Combined Power: {tot_p}% — Mild / Low Impact because neither number is Root/Destiny.)",
+                    "hi": f" (कुल शक्ति: {tot_p}% — हल्का प्रभाव क्योंकि इसमें मूलांक/भाग्यांक नहीं हैं।)",
+                    "gu": f" (કુલ પાવર: {tot_p}% — હળવી અસર કારણ કે તેમાં મૂળાંક/ભાગ્યાંક નથી.)",
+                }[lang]
+            return tot_p, lvl, note
+
         new_aus_yogas = []
         new_inaus_yogas = []
         for cid, nums_req, is_good, title_map, desc_map in COMBO_DEFS:
@@ -872,15 +897,18 @@ def calculate_nine_year_grids_and_outlook(
             # 1-9 / 2-9 / 6-2 depend on whether the active MD/AD numbers carry negative vibration
             if cid in ("1-9", "2-9") and not any(x in neg_nums for x in nums_req):
                 continue
+            yp, ylvl, ynote = _yoga_power_meta(nums_req)
             if cid == "2-6" and (2 in neg_nums and comb_counts.get(2, 0) >= 3):
                 # 6-2 turns challenging when Moon (2) is overloaded (222+) & negative
                 new_inaus_yogas.append({
                     "title": {"en": "6-2 Emotional Sensitivity (222+)", "hi": "6-2 भावनात्मक संवेदनशीलता", "gu": "6-2 ભાવનાત્મક સંવેદનશીલતા"}[lang],
-                    "desc": {"en": "Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.", "hi": "शुक्र + अधिक चंद्र (222+) से भावनात्मक अस्थिरता और घरेलू संवेदनशीलता बढ़ सकती है।", "gu": "શુક્ર + વધુ ચંદ્ર (222+) થી ભાવનાત્મક અસ્થિરતા અને ઘરેલું સંવેદનશીલતા વધી શકે છે."}[lang],
+                    "desc": {"en": "Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.", "hi": "शुक्र + अधिक चंद्र (222+) से भावनात्मक अस्थिरता और घरेलू संवेदनशीलता बढ़ सकती है।", "gu": "શુક્ર + વધુ ચંદ્ર (222+) થી ભાવનાત્મક અસ્થિરતા અને ઘરેલું સંવેદનશીલતા વધી શકે છે."}[lang] + ynote,
                     "remedy": "",
+                    "power": yp,
+                    "level": ylvl,
                 })
                 continue
-            entry = {"title": title_map[lang], "desc": desc_map[lang], "remedy": ""}
+            entry = {"title": title_map[lang], "desc": desc_map[lang] + ynote, "remedy": "", "power": yp, "level": ylvl}
             if is_good:
                 new_aus_yogas.append(entry)
             else:
@@ -889,11 +917,17 @@ def calculate_nine_year_grids_and_outlook(
         # Also flag extreme transit amplification (e.g., 222+ or 1111+) caused by MD/AD
         for n in md_ad_unique:
             if comb_counts.get(n, 0) >= 3:
+                yp, ylvl, ynote = _yoga_power_meta([n])
                 new_inaus_yogas.append({
                     "title": {"en": f"Amplified {str(n)*comb_counts[n]} Energy", "hi": f"तीव्र {str(n)*comb_counts[n]} प्रभाव", "gu": f"તીવ્ર {str(n)*comb_counts[n]} પ્રભાવ"}[lang],
-                    "desc": {"en": f"MD/AD pushes Number {n} ({PLANET_INFO[n][lang]['planet']}) to {comb_counts[n]}x repetition — avoid excess of this planet's traits.", "hi": f"MD/AD से अंक {n} की {comb_counts[n]} बार आवृत्ति — संतुलन बनाए रखें।", "gu": f"MD/AD થી અંક {n} ની {comb_counts[n]} વખત આવૃત્તિ — સંતુલન જાળવવું."}[lang],
+                    "desc": {"en": f"MD/AD pushes Number {n} ({PLANET_INFO[n][lang]['planet']}) to {comb_counts[n]}x repetition — avoid excess of this planet's traits.", "hi": f"MD/AD से अंक {n} की {comb_counts[n]} बार आवृत्ति — संतुलन बनाए रखें।", "gu": f"MD/AD થી અંક {n} ની {comb_counts[n]} વખત આવૃત્તિ — સંતુલન જાળવવું."}[lang] + ynote,
                     "remedy": "",
+                    "power": yp,
+                    "level": ylvl,
                 })
+
+        new_aus_yogas.sort(key=lambda y: -y["power"])
+        new_inaus_yogas.sort(key=lambda y: -y["power"])
 
         GOOD_HINTS = {
             1: {"en": "Leadership/Career", "hi": "नेतृत्व/करियर", "gu": "નેતૃત્વ/કરિયર"},
@@ -918,20 +952,20 @@ def calculate_nine_year_grids_and_outlook(
             9: {"en": "Anger/Disputes", "hi": "क्रोध/विवाद", "gu": "ગુસ્સો/વિવાદ"},
         }
 
-        good_tags = [f"★ {y['title']}" for y in new_aus_yogas[:2]]
+        good_tags = [f"★ {y['title']} ({y['power']}%)" for y in new_aus_yogas[:2]]
         for n in md_ad_unique:
             if n in pos_nums:
-                good_tags.append(f"+{n} {GOOD_HINTS[n][lang]}")
+                good_tags.append(f"+{n} {GOOD_HINTS[n][lang]} ({yr_power['weights'].get(n, 0)}%)")
         if assets[0] != "none":
             good_tags.append({"en": "Property", "hi": "संपत्ति", "gu": "મિલકત"}[lang])
         if travel[0] != "none":
             good_tags.append({"en": "Travel", "hi": "यात्रा", "gu": "પ્રવાસ"}[lang])
         good_summary = ", ".join(good_tags[:3]) if good_tags else {"en": "Neutral transit — focus on routine", "hi": "सामान्य गोचर वर्ष", "gu": "સામાન્ય ગોચર વર્ષ"}[lang]
 
-        bad_tags = [f"⚠ {y['title']}" for y in new_inaus_yogas[:2]]
+        bad_tags = [f"⚠ {y['title']} ({y['power']}%)" for y in new_inaus_yogas[:2]]
         for n in md_ad_unique:
             if n in neg_nums:
-                bad_tags.append(f"-{n} {BAD_HINTS[n][lang]}")
+                bad_tags.append(f"-{n} {BAD_HINTS[n][lang]} ({yr_power['weights'].get(n, 0)}%)")
         if disputes[0] != "none":
             bad_tags.append({"en": "Disputes", "hi": "विवाद", "gu": "વિવાદ"}[lang])
         if health[0] != "none":

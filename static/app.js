@@ -2031,14 +2031,20 @@ function openYearGridModal(idx) {
 
     const newAusHtml = (yg.new_aus_yogas || []).map(y => `
         <div style="background:rgba(16,185,129,0.14);border:1px solid rgba(16,185,129,0.5);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
-            <div style="font-weight:700;color:#6ee7b7;font-size:13px;">★ New Yoga Activated: ${escapeHtml(y.title)}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                <span style="font-weight:700;color:#6ee7b7;font-size:13px;">★ ${escapeHtml(y.title)}</span>
+                ${y.power ? `<span style="font-size:10.5px;font-weight:700;background:rgba(16,185,129,0.22);color:#a7f3d0;padding:2px 7px;border-radius:10px;white-space:nowrap;">${y.power}% · ${escapeHtml(y.level || '')}</span>` : ''}
+            </div>
             <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(y.desc)}</div>
         </div>
     `).join('');
 
     const newInausHtml = (yg.new_inaus_yogas || []).map(y => `
         <div style="background:rgba(239,68,68,0.14);border:1px solid rgba(239,68,68,0.5);border-radius:8px;padding:10px 12px;margin-bottom:8px;">
-            <div style="font-weight:700;color:#fca5a5;font-size:13px;">⚠ New Combination / Dosha: ${escapeHtml(y.title)}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                <span style="font-weight:700;color:#fca5a5;font-size:13px;">⚠ ${escapeHtml(y.title)}</span>
+                ${y.power ? `<span style="font-size:10.5px;font-weight:700;background:rgba(239,68,68,0.22);color:#fecaca;padding:2px 7px;border-radius:10px;white-space:nowrap;">${y.power}% · ${escapeHtml(y.level || '')}</span>` : ''}
+            </div>
             <div style="font-size:12.5px;color:#e2e8f0;margin-top:3px;line-height:1.5;">${escapeHtml(y.desc)}</div>
             ${y.remedy ? `<div style="font-size:12px;color:#fde68a;margin-top:4px;"><strong>Remedy:</strong> ${escapeHtml(y.remedy)}</div>` : ''}
         </div>
@@ -2137,8 +2143,8 @@ function openYearGridSeparateWindow(yg) {
             <div style="font-size:18px;font-weight:800;"><span>${escapeHtml(c.natal_str || '')}</span><span style="color:#d97706;">${escapeHtml(c.transit_str || '')}</span></div>
         </div>
     `).join('');
-    const newAus = (yg.new_aus_yogas || []).map(y => `<div style="background:#ecfdf5;border-left:4px solid #059669;padding:8px 10px;margin-bottom:8px;"><strong>★ ${escapeHtml(y.title)}:</strong> ${escapeHtml(y.desc)}</div>`).join('');
-    const newInaus = (yg.new_inaus_yogas || []).map(y => `<div style="background:#fef2f2;border-left:4px solid #dc2626;padding:8px 10px;margin-bottom:8px;"><strong>⚠ ${escapeHtml(y.title)}:</strong> ${escapeHtml(y.desc)}</div>`).join('');
+    const newAus = (yg.new_aus_yogas || []).map(y => `<div style="background:#ecfdf5;border-left:4px solid #059669;padding:8px 10px;margin-bottom:8px;"><strong>★ ${escapeHtml(y.title)}${y.power ? ` (${y.power}% · ${escapeHtml(y.level || '')})` : ''}:</strong> ${escapeHtml(y.desc)}</div>`).join('');
+    const newInaus = (yg.new_inaus_yogas || []).map(y => `<div style="background:#fef2f2;border-left:4px solid #dc2626;padding:8px 10px;margin-bottom:8px;"><strong>⚠ ${escapeHtml(y.title)}${y.power ? ` (${y.power}% · ${escapeHtml(y.level || '')})` : ''}:</strong> ${escapeHtml(y.desc)}</div>`).join('');
     const goods = newAus + (yg.good_items || []).map(it => `<div style="background:#f0fdf4;border-left:4px solid #15803d;padding:8px 10px;margin-bottom:8px;"><strong>+${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
     const bads = newInaus + (yg.bad_items || []).map(it => `<div style="background:#fef2f2;border-left:4px solid #b91c1c;padding:8px 10px;margin-bottom:8px;"><strong>-${it.num} (${escapeHtml(it.planet)}):</strong> ${escapeHtml(it.desc)}</div>`).join('');
     w.document.write(`<!DOCTYPE html><html><head><title>Year ${yg.year} Report - ${escapeHtml(clientName)}</title></head><body style="font-family:sans-serif;padding:24px;color:#0f172a;max-width:800px;margin:0 auto;">
