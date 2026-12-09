@@ -678,12 +678,27 @@ def build_report_html(data: Dict[str, Any]) -> str:
         card_cls = "yg-card yg-running" if is_run else "yg-card"
         badge_html = f'<span class="running-badge">{L["running"]}</span>' if is_run else ""
         grid_inner = render_birth_grid_html(yg["cells"], mini=True)
+        yg_pwr = yg.get("number_power") or {}
+        pwr_line = (
+            f'<div style="font-size:7.5px;margin-top:3px;color:#334155;">'
+            f'<strong style="color:#15803d;">Good {yg_pwr.get("pos_power", "")}%</strong> · '
+            f'<strong style="color:#b91c1c;">Caution {yg_pwr.get("neg_power", "")}%</strong></div>'
+            if yg_pwr else ""
+        )
+        gs = yg.get("good_summary", "")
+        bs = yg.get("bad_summary", "")
+        sum_lines = (
+            (f'<div style="font-size:7.2px;color:#15803d;margin-top:2px;line-height:1.25;">✔ {gs}</div>' if gs else "")
+            + (f'<div style="font-size:7.2px;color:#b91c1c;margin-top:1px;line-height:1.25;">⚠ {bs}</div>' if bs else "")
+        )
         year_grids_html += f"""
         <div class="{card_cls}">
             <div class="yg-year">{yg["year"]} {badge_html}</div>
             <div class="yg-dates">{yg["from_str"]} – {yg["to_str"]}</div>
             <div class="yg-dasha"><span class="md-txt">{L["md"]} {yg["md"]}</span> <span class="ad-txt">{L["ad"]} {yg["ad"]}</span></div>
             {grid_inner}
+            {pwr_line}
+            {sum_lines}
         </div>"""
 
     # ---------------- PAGE 3: Mahadasha 90-Year Bar & 2 Cycles ----------------
@@ -1742,6 +1757,17 @@ body {{
     <h2 class="sec-h2">{L["predictions"]}</h2>
     <h3 class="sec-h3">{L["this_year"]} · {L["md"]} {md_num} · {L["ad"]} {ad_num} · {_fmt_dash(active_ad.get("start_str", ""))} – {_fmt_dash(active_ad.get("end_str", ""))}</h3>
     {render_pred_rows(pred_rows_year)}
+    {"".join([
+        '<div style="margin-top:10px;padding:10px 12px;border:1px solid #cbd5e1;border-left:4px solid #7c3aed;border-radius:8px;background:#faf8ff;break-inside:avoid;">',
+        '<div style="font-weight:700;color:#4c1d95;font-size:10.5px;margin-bottom:5px;">⚡ Power-Weighted MD &amp; AD Life Impact (Excl. PD)</div>',
+        f'<div style="font-size:9.5px;color:#334155;margin-bottom:6px;">Good Power: <strong style="color:#15803d;">{(data.get("number_power") or {}).get("pos_power", 0)}%</strong> · Caution Power: <strong style="color:#b91c1c;">{(data.get("number_power") or {}).get("neg_power", 0)}%</strong> · Career &amp; Finance: <strong style="color:#b45309;">{(data.get("number_power") or {}).get("career_finance_pos_power", 0)}% Positive</strong></div>' if data.get("number_power") else "",
+        "".join(
+            f'<div style="font-size:9.5px;margin-bottom:4px;padding:5px 7px;background:#fff;border:1px solid #e2e8f0;border-radius:5px;">'
+            f'<strong style="color:{"#15803d" if im.get("is_positive") else "#b91c1c"};">{im["role"]} {im["num"]} · {im["planet"]} ({im["power"]}% · {im["level"]}):</strong> {im["summary"]}</div>'
+            for im in (data.get("md_ad_impact") or [])
+        ),
+        '</div>'
+    ]) if (data.get("md_ad_impact") or []) else ""}
 </div>
 
 <!-- PAGE 11: NINE-YEAR OUTLOOK -->
@@ -1759,6 +1785,18 @@ body {{
         <tbody>{outlook_rows_html}</tbody>
     </table>
 </div>
+
+{"".join([
+    '<div class="page-break"></div><div class="sheet"><div class="kicker">' + L["prof_report"] + '</div>',
+    '<h2 class="sec-h2">🎯 Priority Remedies (Highest Negative Power Numbers, Yogas &amp; Doshas)</h2>',
+    "".join(
+        f'<div style="margin-bottom:7px;padding:8px 10px;background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #b91c1c;border-radius:6px;break-inside:avoid;">'
+        f'<div style="font-weight:700;color:#991b1b;font-size:10.5px;">#{i+1} {pr["title"]} <span style="float:right;">{pr["power"]}% Power</span></div>'
+        f'<div style="font-size:9.5px;color:#1e293b;margin-top:3px;">{pr["remedy"]}</div></div>'
+        for i, pr in enumerate(data.get("priority_remedies") or [])
+    ),
+    '</div>'
+]) if (data.get("priority_remedies") or []) else ""}
 
 {remedies_section_html}
 
