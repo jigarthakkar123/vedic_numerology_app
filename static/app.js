@@ -35,6 +35,7 @@ async function initTenantWorkspace(slug) {
             return;
         }
         const t = json.tenant;
+        window._activeTenantInfo = t;
         document.title = `${t.consultant_name} - Vedic Numerology Studio`;
         const titleEl = document.querySelector('.brand-title');
         if (titleEl) titleEl.textContent = (t.brand_name || `${t.consultant_name}'s Vedic Numerology Studio`).toUpperCase();
@@ -93,9 +94,11 @@ async function initTenantWorkspace(slug) {
             const pdfStack = document.querySelector('.pdf-actions-header');
             const pdfGrid = document.querySelector('.pdf-btn-grid');
             const pdfAll = document.getElementById('btn-pdf-all');
+            const waBtnHide = document.getElementById('btn-send-whatsapp');
             if (pdfStack) pdfStack.style.display = 'none';
             if (pdfGrid) pdfGrid.style.display = 'none';
             if (pdfAll) pdfAll.style.display = 'none';
+            if (waBtnHide) waBtnHide.style.display = 'none';
             if (firstAllowedBtn) firstAllowedBtn.click();
         }
 
@@ -201,6 +204,10 @@ function initEventListeners() {
 
     // Batch PDF Generation (All 3)
     document.getElementById('btn-pdf-all').addEventListener('click', triggerBatchPdfGeneration);
+
+    // 1-Click Send Current Language Report on WhatsApp
+    const waSendBtn = document.getElementById('btn-send-whatsapp');
+    if (waSendBtn) waSendBtn.addEventListener('click', sendCurrentReportOnWhatsApp);
 
     // Refresh history
     document.getElementById('btn-refresh-history').addEventListener('click', refreshHistory);
@@ -759,13 +766,10 @@ async function triggerPdfGeneration(lang) {
         }
 
         const sizeKb = Math.round(json.size / 1024);
-        
-        // Build WhatsApp Share Link
-        const clientPhone = payload.phone.replace(/[^0-9]/g, '');
-        const waMsg = `Namaste ${payload.name}, your personalized Vedic Numerology Report is prepared and certified by Jigar Thakkar (Certified Numerologist). You can download your report directly: ${window.location.origin}${json.download_url} \n\nFor consultations, contact Jigar Thakkar at +91 9377614772 / jigar93776@gmail.com.`;
-        const waUrl = clientPhone 
-            ? `https://api.whatsapp.com/send?phone=91${clientPhone.slice(-10)}&text=${encodeURIComponent(waMsg)}`
-            : `https://api.whatsapp.com/send?text=${encodeURIComponent(waMsg)}`;
+        window._latestGeneratedPdfs = window._latestGeneratedPdfs || {};
+        window._latestGeneratedPdfs[`${payload.name}|${payload.dob}|${lang}`] = json.download_url;
+
+        const waUrl = buildWhatsAppShareUrl(payload.phone, payload.name, json.download_url, lang);
 
         showStatus(`
             <span>✔ ${json.lang_name} PDF Generated (${sizeKb} KB)!</span>
@@ -780,6 +784,62 @@ async function triggerPdfGeneration(lang) {
     } catch (err) {
         showStatus(`PDF Generation Error: ${err.message}`, 'error');
     }
+}
+
+function buildWhatsAppShareUrl(phoneRaw, clientName, downloadUrl, lang) {
+    const digits = (phoneRaw || '').replace(/[^0-9]/g, '');
+    const t = window._activeTenantInfo;
+    const cName = (t && t.consultant_name) ? t.consultant_name : 'Jigar Thakkar';
+    const cPhone = (t && t.phone) ? t.phone : '+91 9377614772';
+    const cEmail = (t && t.email) ? t.email : 'jigar93776@gmail.com';
+    const fullLink = downloadUrl.startsWith('http') ? downloadUrl : `${window.location.origin}${downloadUrl}`;
+    const langLabels = { en: 'English', hi: 'Hindi (हिन्दी)', gu: 'Gujarati (ગુજરાતી)' };
+    const lgName = langLabels[lang] || 'English';
+    const waMsg = `Namaste ${clientName}, your personalized ${lgName} Vedic Numerology Report is prepared by ${cName} (Certified Numerologist).\n\nDownload your PDF report here:\n${fullLink}\n\nFor consultations, contact ${cName} at ${cPhone} / ${cEmail}.`;
+    if (digits.length >= 10) {
+        const formatted = digits.length === 10 ? `91${digits}` : digits;
+        return `https://api.whatsapp.com/send?phone=${formatted}&text=${encodeURIComponent(waMsg)}`;
+    }
+    return `https://api.whatsapp.com/send?text=${encodeURIComponent(waMsg)}`;
+}
+
+async function sendCurrentReportOnWhatsApp() {
+    const payload = getFormData();
+    const lang = currentLang || 'en';
+    const langNames = { en: 'English', hi: 'हिन्दी', gu: 'ગુજરાતી' };
+    if (!payload.name || !payload.dob) {
+        showStatus('Please enter Client Name and Date of Birth first.', 'error');
+        return;
+    }
+    const cacheKey = `${payload.name}|${payload.dob}|${lang}`;
+    window._latestGeneratedPdfs = window._latestGeneratedPdfs || {};
+    let downloadUrl = window._latestGeneratedPdfs[cacheKey];
+
+    if (!downloadUrl) {
+        showStatus(`Preparing ${langNames[lang] || lang} PDF to send on WhatsApp...`, 'loading');
+        try {
+            const res = await fetch('/api/generate-pdf', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...payload, lang })
+            });
+            const json = await res.json();
+            if (!res.ok || !json.success) throw new Error(json.detail || 'PDF generation failed.');
+            downloadUrl = json.download_url;
+            window._latestGeneratedPdfs[cacheKey] = downloadUrl;
+            refreshHistory();
+        } catch (err) {
+            showStatus(`WhatsApp Send Error: ${err.message}`, 'error');
+            return;
+        }
+    }
+
+    const waUrl = buildWhatsAppShareUrl(payload.phone, payload.name, downloadUrl, lang);
+    showStatus(`
+        <span>📲 Opening WhatsApp with ${langNames[lang] || lang} Report for <strong>${escapeHtml(payload.name)}</strong>!</span>
+        <a href="${waUrl}" target="_blank" class="btn btn-accent" style="padding:4px 10px;background:#25d366;color:#000;margin-left:8px;">Open WhatsApp ↗</a>
+    `, 'success');
+    window.open(waUrl, '_blank');
 }
 
 // Trigger Batch PDF Generation (All 3)
