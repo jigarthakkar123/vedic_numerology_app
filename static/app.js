@@ -360,7 +360,7 @@ function renderDashboard(data) {
         const col = num === npDn ? '#fef3c7' : (num === npBn ? '#f5f3ff' : '#f8fafc');
         const bg = num === npDn ? '#92400e' : (num === npBn ? '#4c1d95' : '#1e293b');
         const brd = num === npDn ? '#d97706' : (num === npBn ? '#8b5cf6' : '#475569');
-        return `<span class="cell-pwr-badge" style="position:absolute;top:3px;right:4px;font-size:9.5px;font-weight:800;padding:1px 6px;border-radius:8px;background:${bg};color:${col};border:1px solid ${brd};box-shadow:0 1px 3px rgba(0,0,0,0.4);">${pwr}%</span>`;
+        return `<span class="cell-pwr-badge" style="position:absolute;top:2px;right:2px;font-size:8.5px;font-weight:800;padding:1px 4px;border-radius:6px;background:${bg};color:${col};border:1px solid ${brd};line-height:1.1;pointer-events:none;">${pwr}%</span>`;
     };
 
     for (let cell of natalGrid.cells) {
@@ -373,11 +373,13 @@ function renderDashboard(data) {
             if (cell.count > 0) {
                 el.classList.add('active');
                 valSpan.textContent = cell.str;
+                valSpan.style.paddingTop = '8px';
+                if (npWeights[cell.num]) el.insertAdjacentHTML('beforeend', renderPowerPill(cell.num));
             } else {
                 el.classList.remove('active');
                 valSpan.textContent = '-';
+                valSpan.style.paddingTop = '0';
             }
-            if (npWeights[cell.num]) el.insertAdjacentHTML('beforeend', renderPowerPill(cell.num));
         }
     }
 
@@ -393,11 +395,13 @@ function renderDashboard(data) {
             if (cell.items && cell.items.length > 0) {
                 el.classList.add('active');
                 wrap.innerHTML = cell.items.map(it => `<span class="chip chip-${it.source}">${it.val}</span>`).join('');
+                wrap.style.paddingTop = '10px';
+                if (npWeights[cell.num]) el.insertAdjacentHTML('beforeend', renderPowerPill(cell.num));
             } else {
                 el.classList.remove('active');
                 wrap.textContent = '-';
+                wrap.style.paddingTop = '0';
             }
-            if (npWeights[cell.num]) el.insertAdjacentHTML('beforeend', renderPowerPill(cell.num));
         }
     }
 

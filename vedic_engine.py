@@ -652,7 +652,7 @@ def build_md_ad_power_impact(
             }[lang]
         elif is_pos:
             career_note = {
-                "en": f" With {pwr}% grid power, this brings {lvl.lower()} positive results in daily life, opportunities & progress.",
+                "en": f" With {pwr}% grid power, this brings a {lvl.lower()} positive influence on daily life, opportunities & progress.",
                 "hi": f" {pwr}% शक्ति के साथ यह जीवन व कार्यों में {lvl.lower()} शुभ परिणाम देता है।",
                 "gu": f" {pwr}% પાવર સાથે આ જીવન અને કાર્યોમાં {lvl.lower()} શુભ પરિણામ આપે છે.",
             }[lang]
