@@ -307,6 +307,91 @@ REPORT_LABELS = {
         "supporting_crystals": "સહાયક ક્રિસ્ટલ્સ",
         "prepared_by": "દ્વારા તૈયાર",
         "disclaimer": "અંકશાસ્ત્ર માર્ગદર્શન અને ચિંતન આપે છે, નિશ્ચિતતા નહીં. તે તબીબી, કાનૂની કે નાણાકીય સલાહ નથી.",
+    },
+    "kn": {
+        "report_kicker": 'Vedic Numerology ·',
+        "report_title": 'Personal Analysis Report',
+        "caution_banner": 'This report should be read in consultation with an experienced numerologist.',
+        "prepared_for": 'Prepared for',
+        "born": 'Born',
+        "as_on": 'As on',
+        "basic_number": 'Basic Number',
+        "destiny_number": 'Destiny Number',
+        "mahadasha": 'Mahadasha',
+        "antardasha": 'Antardasha',
+        "pratyantar": 'Pratyantar',
+        "pratyantar_dasha": 'Pratyantar Dasha',
+        "birth_grid": 'Birth grid',
+        "nums_in_grid": 'Numbers in the grid:',
+        "missing_nums": 'Missing numbers:',
+        "pos_and_neg": 'Positive and negative:',
+        "personality": 'Personality',
+        "year_grids": 'Year grids',
+        "year_grids_sub": "Birth grid with each year's Mahadasha and Antardasha. The running year is in the centre.",
+        "running": 'Running',
+        "birth": 'Birth',
+        "age": 'Age',
+        "age_lower": 'age',
+        "cycle": 'Cycle',
+        "md": 'MD',
+        "ad": 'AD',
+        "pd": 'PD',
+        "start": 'Start',
+        "end": 'End',
+        "from": 'From',
+        "to": 'To',
+        "planet": 'Planet',
+        "days": 'Days',
+        "now": 'now',
+        "adjustment": 'adjustment',
+        "ad_formula": "From each birthday: day + month + last two digits of the year + the day's planet number.",
+        "pd_formula": 'Within Antardasha {ad}, {start} to {end}. Each period lasts its number × 8 days.',
+        "pd_adj_note": 'The last period is shorter: it adjusts to the end of the Antardasha year.',
+        "prof_report": 'Professional report',
+        "life_path": 'Life Path',
+        "basic_pct": 'Basic 30%',
+        "destiny_pct": 'Destiny 40%',
+        "other_pct": 'Other numbers 30%',
+        "life_path_dn": 'Life Path · Destiny Number · Bhagyank',
+        "personality_bn": 'Personality · Basic Number · Moolank',
+        "friendly": 'Friendly',
+        "neutral": 'ತಟಸ್ಥ',
+        "enemy": 'Enemy',
+        "compat_friendly": 'Personality and life path reinforce each other naturally, creating smooth momentum and confidence.',
+        "compat_neutral": 'Personality and life path neither help nor hinder each other. Progress follows effort and awareness.',
+        "compat_enemy": 'Personality and life path pull in different directions, creating inner tension that rewards conscious balance.',
+        "other_together": 'Other numbers together (30%):',
+        "lucky_dates": 'Lucky dates',
+        "fav_days": 'Favourable days',
+        "lucky_colors": 'Lucky colours',
+        "gemstone": 'Gemstone',
+        "professions_title": 'Professions suited to Basic Number {bn}',
+        "grid_analysis": 'Grid analysis',
+        "once": 'once',
+        "times": 'times',
+        "yogas_title": 'Yogas in the birth grid',
+        "predictions": 'Predictions',
+        "from_birth_grid": 'From the birth grid',
+        "this_year": 'This year',
+        "nine_year_outlook": 'Nine-year outlook',
+        "year": 'Year',
+        "money": 'Money',
+        "assets": 'Assets',
+        "travel": 'ಪ್ರಯಾಣ',
+        "disputes": 'ವಿವಾದಗಳು',
+        "health": 'Health',
+        "remedies": 'Remedies',
+        "remedies_intro": 'A number that appears two or more times is in affliction — its energy is too strong. Remedies balance it, reduce its negative expression and strengthen its positive side.',
+        "appears_grid": 'appears {n} times in the birth grid',
+        "active_period_neg": 'active in affliction during current period',
+        "mantras_practices": 'Mantras and practices',
+        "service_seva": 'Service (seva)',
+        "donations": 'Donations',
+        "colours": 'Colours',
+        "fasting": 'Fasting',
+        "supporting_crystals": 'Supporting crystals',
+        "prepared_by": 'Prepared by',
+        "disclaimer": 'Numerology offers guidance and reflection, not certainty. It is not medical, legal or financial advice.'
     }
 }
 
@@ -395,7 +480,7 @@ ARCHETYPES_GU = {
     9: ("સાહસી લોકસેવક", ["સાહસ", "જુસ્સો", "સેવા"], "અંક 9 પૂર્ણતા અને પરાક્રમની ઊર્જા છે. મંગળના પ્રભાવથી તે દૃઢ સંકલ્પ, રક્ષક સ્વભાવ, ઉચ્ચ આદર્શો અને સાર્થક કાર્યો માટે સમર્પણ આપે છે."),
 }
 
-ARCHETYPES_BY_LANG = {"en": ARCHETYPES_EN, "hi": ARCHETYPES_HI, "gu": ARCHETYPES_GU}
+ARCHETYPES_BY_LANG = {"en": ARCHETYPES_EN, "hi": ARCHETYPES_HI, "gu": ARCHETYPES_GU, "kn": ARCHETYPES_EN}
 
 PROFESSIONS_BY_BN_HI = {
     1: [("नेतृत्व", "संस्थापक, सीईओ, स्टार्टअप लीडर, प्रोजेक्ट लीड, क्रिएटिव डायरेक्टर"),
@@ -475,7 +560,7 @@ PROFESSIONS_BY_BN_GU = {
         ("કમાન્ડ અને કટોકટી વ્યવસ્થાપન", "ઓપરેશન્સ કમાન્ડર, સિક્યુરિટી ડિરેક્ટર, ક્રાઇસિસ મેનેજમેન્ટ, રાજકારણ")],
 }
 
-PROFESSIONS_BY_LANG = {"en": PROFESSIONS_BY_BN, "hi": PROFESSIONS_BY_BN_HI, "gu": PROFESSIONS_BY_BN_GU}
+PROFESSIONS_BY_LANG = {"en": PROFESSIONS_BY_BN, "hi": PROFESSIONS_BY_BN_HI, "gu": PROFESSIONS_BY_BN_GU, "kn": PROFESSIONS_BY_BN}
 
 SUPPORTING_CRYSTALS_HI = [
     ("Clear Quartz (स्फटिक)", "शक्ति का रत्न — ऊर्जा और संकल्प को बढ़ाता है; सभी चक्रों को शुद्ध और संतुलित करता है"),
@@ -495,7 +580,7 @@ SUPPORTING_CRYSTALS_GU = [
     ("Tiger's Eye (ટાઇગર આઈ)", "સાહસ અને કર્મ — ભય દૂર કરે છે, ઇચ્છાશક્તિ અને નિર્ણયશક્તિ મજબૂત કરે છે"),
 ]
 
-SUPPORTING_CRYSTALS_BY_LANG = {"en": SUPPORTING_CRYSTALS, "hi": SUPPORTING_CRYSTALS_HI, "gu": SUPPORTING_CRYSTALS_GU}
+SUPPORTING_CRYSTALS_BY_LANG = {"en": SUPPORTING_CRYSTALS, "hi": SUPPORTING_CRYSTALS_HI, "gu": SUPPORTING_CRYSTALS_GU, "kn": SUPPORTING_CRYSTALS}
 
 GRID_PLANETS_EN = {
     3: "Jupiter", 1: "Sun", 9: "Mars",
@@ -564,6 +649,10 @@ def build_report_html(data: Dict[str, Any]) -> str:
         body_font = "'Source Sans 3', 'Noto Sans Gujarati', 'Shruti', sans-serif"
         serif_font = "'Libre Baskerville', 'Noto Serif Gujarati', 'Noto Sans Gujarati', serif"
         google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Gujarati:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    elif lang == "kn":
+        body_font = "'Source Sans 3', 'Noto Sans Kannada', 'Tunga', sans-serif"
+        serif_font = "'Libre Baskerville', 'Noto Serif Kannada', 'Noto Sans Kannada', serif"
+        google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Kannada:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
     else:
         body_font = "'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif"
         serif_font = "'Libre Baskerville', Georgia, serif"
@@ -1816,7 +1905,7 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
     for Boy (Groom) and Girl (Bride) in English, Hindi, or Gujarati, ready for Chromium PDF export.
     """
     lang = m.get("lang", "en")
-    if lang not in ("en", "hi", "gu"):
+    if lang not in ("en", "hi", "gu", "kn"):
         lang = "en"
 
     MM_STRINGS = {
@@ -2036,6 +2125,78 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
             "crystals_title": "દાંપત્ય સુમેળ માટે સહાયક ક્રિસ્ટલ્સ",
             "disclaimer": "અસ્વીકરણ: વૈદિક અંકશાસ્ત્ર માર્ગદર્શન માટે છે. રિપોર્ટ તારીખ:",
         },
+        "kn": {
+        "report_sub": 'Match Making Report',
+        "kicker_top": 'Vedic Numerology',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "sub_pillars": 'Five pillars of 20 points each · Vedic Compatibility Method',
+        "the_two_grids": 'The two grids',
+        "boy_role": 'Boy · Groom',
+        "girl_role": 'Girl · Bride',
+        "born": 'Born',
+        "age": 'age',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "yogas_lbl": 'Yogas:',
+        "none": 'None',
+        "five_pillars": 'The five pillars',
+        "rules_title": 'Basic matching & rejection rules',
+        "matching_rules_title": 'Basic Matching Rules (Compatibility & Support)',
+        "rejection_rules_title": 'Basic Rejection Rules & Red-Flag Checks',
+        "why_important_lbl": 'Why Important:',
+        "couple_effect_lbl": 'Effect on Couple:',
+        "status_ok": 'Matched',
+        "status_warn": 'ಎಚ್ಚರಿಕೆ',
+        "status_reject": 'Rejected',
+        "lit_title": '5-Year Litigation Check:',
+        "lit_ok": 'No 2+ year litigation activation detected in the next 5 years for either grid.',
+        "lit_warn_pre": 'Litigation trigger active — ',
+        "lit_warn_post": '. Consult carefully before proceeding.',
+        "running": 'Running',
+        "grids_title": '9-Year Forward Transit Grids (Current to Next 8 Years)',
+        "grids_sub": "Birth grid overlaid with each upcoming year's Mahadasha (MD) and Antardasha (AD), starting from the current running year.",
+        "dasha_title": 'Mahadasha & Active Periods',
+        "cycle": 'Cycle',
+        "birth": 'Birth',
+        "age45": 'Age 45',
+        "age90": 'Age 90',
+        "analysis_title": 'Grid Analysis & Yogas',
+        "active_yogas": 'Active Yogas in Birth Grid (Positive / Negative & Impact)',
+        "yoga_pos": 'Positive · Auspicious',
+        "yoga_neg": 'Negative · Challenging',
+        "yoga_mix": 'Mixed Energy',
+        "no_yogas": 'No major yogas triggered.',
+        "outlook_kicker": 'Joint Timeline Comparison (Current to Next 8 Years)',
+        "outlook_title": '9-Year Couple Outlook (Year-by-Year)',
+        "outlook_sub": 'Side-by-side comparison of Mahadasha, Antardasha, financial flow, and dispute/litigation windows for both partners.',
+        "outlook_detail_title": 'Detailed Year-by-Year Couple Guidance',
+        "outlook_detail_sub": 'Clear plain-language guidance for finance, relationship harmony, and health for each upcoming year.',
+        "year": 'Year',
+        "money": 'Money',
+        "disputes": 'ವಿವಾದಗಳು',
+        "rem_kicker": 'Marriage-Saving Number Remedies (3 · 7 · 8)',
+        "rem_title": 'Focused Marriage-Saving Remedies',
+        "rem_intro": "In match making, remedies focus strictly on missing or afflicted marriage-saving numbers (3, 7, and 8). General individual number remedies belong in each person's standalone birthdate report.",
+        "who_do": 'Who Should Perform This Remedy:',
+        "both_partners": 'Both {boy} & {girl}',
+        "only_partner": '{name} Only',
+        "reason_lbl": 'Reason:',
+        "neg_lbl": 'Negative (-{n})',
+        "miss_lbl": 'Missing ({n})',
+        "rem_none": 'All marriage-saving numbers (3, 7, 8) are positively balanced in both natal grids — no targeted marriage-saving remedies are required.',
+        "mantras": 'Mantras & Practices',
+        "seva": 'Service (Seva)',
+        "donations": 'Donations',
+        "colours_fasting": 'Colours, Fasting & Crystal',
+        "final_title": 'Final recommendation & Supporting Crystals',
+        "what_next": 'What to do next',
+        "next_1": "Review both partners' forward 9-year transit grids, Mahadasha cycles, and detailed couple outlook included in this report.",
+        "next_2": 'Discuss any weaker pillars or red/amber matching rules openly before finalizing the match.',
+        "next_3": 'Follow the assigned marriage-saving remedies (3, 7, 8) clearly marked for each partner and use the supporting crystals below.',
+        "crystals_title": 'Supporting Crystals for Couple Harmony',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance. Report generated on'
+    }
     }
     ML = MM_STRINGS[lang]
 
@@ -2048,6 +2209,10 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
         google_fonts += "&family=Noto+Sans+Gujarati:wght@400;600;700"
         body_font = "'Noto Sans Gujarati', 'Source Sans 3', sans-serif"
         serif_font = "'Noto Sans Gujarati', 'Libre Baskerville', serif"
+    elif lang == "kn":
+        google_fonts += "&family=Noto+Sans+Kannada:wght@400;600;700"
+        body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
     else:
         body_font = "'Source Sans 3', sans-serif"
         serif_font = "'Libre Baskerville', serif"
@@ -2409,6 +2574,11 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
                 7: "આધ્યાત્મિક જોડાણ, વિશ્વાસ અને ભાવનાત્મક ઊંડાણ",
                 8: "શિસ્ત, ધીરજ અને લાંબા ગાળાનું સમર્પણ",
             },
+            "kn": {
+        3: 'Communication Harmony, Wisdom & Family Peace',
+        7: 'Spiritual Bonding, Trust & Emotional Depth',
+        8: 'Discipline, Patience & Long-Term Commitment'
+    }
         }[lang]
         b_vibs = {f'{v["type"]}{v["number"]}' for v in boy.get("vibrations", [])}
         g_vibs = {f'{v["type"]}{v["number"]}' for v in girl.get("vibrations", [])}
@@ -2710,7 +2880,7 @@ def build_business_partnership_html(b: Dict[str, Any]) -> str:
     for 1, 2, 3, or N partners in English, Hindi, or Gujarati.
     """
     lang = b.get("lang", "en")
-    if lang not in ("en", "hi", "gu"):
+    if lang not in ("en", "hi", "gu", "kn"):
         lang = "en"
 
     BL = {
@@ -2831,6 +3001,45 @@ def build_business_partnership_html(b: Dict[str, Any]) -> str:
             "crystals": "વ્યાપારિક સમૃદ્ધિ માટે સહાયક ક્રિસ્ટલ્સ",
             "disclaimer": "અસ્વીકરણ: વૈદિક અંકશાસ્ત્ર વ્યાપારિક માર્ગદર્શન માટે છે. રિપોર્ટ તારીખ:",
         },
+        "kn": {
+        "kicker_top": 'Vedic Business Numerology',
+        "report_sub": 'Business Partnership Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "partners_lbl": 'Partners Evaluated:',
+        "anchor_title": 'Strongest Anchor Partner & Business Leadership Recommendation',
+        "team_cov": 'Collective Team Grid Coverage',
+        "covered": 'Present Positive Numbers:',
+        "missing": 'Shared Missing Numbers (Blind Spots):',
+        "none": 'None',
+        "partner_cards": 'Partner Charts, Dashas & Assigned Business Roles',
+        "born": 'Born',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "strength": 'Business Strength',
+        "role": 'Recommended Role:',
+        "dasha": 'Active Dasha:',
+        "yogas": 'Active Yogas:',
+        "pairwise_title": 'Pairwise Partner Compatibility Matrix',
+        "pair_strong": 'Strong Synergy',
+        "pair_mod": 'Balanced / Role Split',
+        "pair_fric": 'Requires Structure',
+        "biz_title": 'Common Recommended Businesses & Professions Together',
+        "biz_sub": 'Industries where your combined planetary strengths, Yogas, and active Dashas generate the highest growth together.',
+        "backed_by": 'Supported by:',
+        "namank_title": 'Best Business Name Numbers (Namank) & Firm Audit',
+        "best_namank": 'Most Auspicious Business Name Numbers:',
+        "firm_audit": 'Evaluated Business Name:',
+        "ausp": 'Auspicious for Team',
+        "adj": 'Consider Spelling Adjustment',
+        "outlook_title": '5-Year Joint Business & Dasha Outlook (Current to +4 Years)',
+        "year": 'Year',
+        "running": 'Running',
+        "rem_title": 'Focused Business Growth Remedies (For Shared Blind Spots)',
+        "rem_none": 'Your combined team covers all core business numbers (1, 3, 5, 6, 8) — no shared business-number remedies needed.',
+        "crystals": 'Supporting Crystals for Business Prosperity',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for business guidance. Report generated on'
+    }
     }[lang]
 
     google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
@@ -2842,6 +3051,10 @@ def build_business_partnership_html(b: Dict[str, Any]) -> str:
         google_fonts += "&family=Noto+Sans+Gujarati:wght@400;600;700"
         body_font = "'Noto Sans Gujarati', 'Source Sans 3', sans-serif"
         serif_font = "'Noto Sans Gujarati', 'Libre Baskerville', serif"
+    elif lang == "kn":
+        google_fonts += "&family=Noto+Sans+Kannada:wght@400;600;700"
+        body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
     else:
         body_font = "'Source Sans 3', sans-serif"
         serif_font = "'Libre Baskerville', serif"
@@ -3077,7 +3290,7 @@ def build_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
     Constructs a clean, white, editorial-grade Name Correction & Suggestion Report
     in English, Hindi, or Gujarati, ready for Chromium PDF export.
     """
-    lang = lang if lang in ("en", "hi", "gu") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn") else "en"
     NL = {
         "en": {
             "kicker": "Vedic & Chaldean Numerology",
@@ -3157,6 +3370,32 @@ def build_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
             "alpha_none": "દાખલ કરેલા અક્ષર માટે કોઈ નામ મળ્યા નથી.",
             "disclaimer": "અસ્વીકરણ: વૈદિક અને કેલ્ડિયન અંકશાસ્ત્ર માર્ગદર્શન માટે છે.",
         },
+        "kn": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Name Correction & Suggestion Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "dob": 'DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Target Namanks',
+        "cur_title": 'Current Name Vibration Audit',
+        "compound": 'Compound Total',
+        "namank": 'Namank',
+        "spell_title": 'Recommended Spelling Corrections (Without Changing Meaning)',
+        "spell_sub": 'Minor letter adjustments that align your name frequency with your Birth & Destiny numbers.',
+        "col_name": 'Suggested Spelling',
+        "col_num": 'Total → Namank',
+        "col_note": 'Adjustment',
+        "col_status": 'Rating',
+        "best": 'Best Match',
+        "harm": 'Harmonious',
+        "none_spell": 'Your existing spelling is already well-aligned or no minor tweaks needed.',
+        "alpha_title": 'Gender-Matched Alphabet Name Suggestions',
+        "alpha_none": 'No curated names found for the entered alphabet.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    }
     }[lang]
 
     google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
@@ -3168,6 +3407,10 @@ def build_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         google_fonts += "&family=Noto+Sans+Gujarati:wght@400;600;700"
         body_font = "'Noto Sans Gujarati', 'Source Sans 3', sans-serif"
         serif_font = "'Noto Sans Gujarati', 'Libre Baskerville', serif"
+    elif lang == "kn":
+        google_fonts += "&family=Noto+Sans+Kannada:wght@400;600;700"
+        body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
     else:
         body_font = "'Source Sans 3', sans-serif"
         serif_font = "'Libre Baskerville', serif"
@@ -3270,7 +3513,7 @@ def build_mobile_report_html(d: Dict[str, Any], lang: str = "en") -> str:
     Constructs a clean, white, editorial-grade Mobile Number & Birthdate Compatibility Report
     in English, Hindi, or Gujarati, ready for Chromium PDF export.
     """
-    lang = lang if lang in ("en", "hi", "gu") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn") else "en"
     ML = {
         "en": {
             "kicker": "Vedic Numerology",
@@ -3338,6 +3581,28 @@ def build_mobile_report_html(d: Dict[str, Any], lang: str = "en") -> str:
             "verdict": "તુલના નિષ્કર્ષ:",
             "disclaimer": "અસ્વીકરણ: વૈદિક અંકશાસ્ત્ર માર્ગદર્શન માટે છે.",
         },
+        "kn": {
+        "kicker": 'Vedic Numerology',
+        "title": 'Mobile Number & Birthdate Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Mobile Roots',
+        "existing": 'Existing Mobile Number',
+        "candidate": 'Candidate / New Mobile Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "lucky_pairs": 'Lucky Pairs:',
+        "fills_missing": 'Fills Missing Grid Numbers:',
+        "bad_pairs": 'Harmful Pairs (28/48/49/etc.):',
+        "ends_well": 'Ends on Lucky Digit (1,3,5,6,9):',
+        "yes": 'Yes ✓',
+        "no": 'No (avoid ending in 4/8)',
+        "none": 'None',
+        "verdict": 'Comparison Verdict:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    }
     }[lang]
 
     google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
@@ -3349,6 +3614,10 @@ def build_mobile_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         google_fonts += "&family=Noto+Sans+Gujarati:wght@400;600;700"
         body_font = "'Noto Sans Gujarati', 'Source Sans 3', sans-serif"
         serif_font = "'Noto Sans Gujarati', 'Libre Baskerville', serif"
+    elif lang == "kn":
+        google_fonts += "&family=Noto+Sans+Kannada:wght@400;600;700"
+        body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
     else:
         body_font = "'Source Sans 3', sans-serif"
         serif_font = "'Libre Baskerville', serif"
@@ -3445,7 +3714,7 @@ body {{ margin: 0; font-family: {body_font}; color: #1e293b; font-size: 11px; li
 
 def build_baby_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
     """Generates a clean trilingual (EN/HI/GU) Baby Name Numerology Report."""
-    lang = lang if lang in ("en", "hi", "gu") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn") else "en"
     BL = {
         "en": {
             "kicker": "Vedic & Chaldean Numerology",
@@ -3489,6 +3758,20 @@ def build_baby_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
             "none": "પસંદ કરેલ અક્ષર માટે કોઈ નામ મળ્યા નથી.",
             "disclaimer": "અસ્વીકરણ: વૈદિક અને કેલ્ડિયન અંકશાસ્ત્ર માર્ગદર્શન માટે છે.",
         },
+        "kn": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Baby Name Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Baby DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Lucky Namanks',
+        "alpha": 'Alphabet Filter:',
+        "sub": "Gender-matched auspicious baby names aligned with the child's Basic & Destiny numbers.",
+        "none": 'No matching curated names found for the selected filter.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    }
     }[lang]
 
     google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
@@ -3500,6 +3783,10 @@ def build_baby_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         google_fonts += "&family=Noto+Sans+Gujarati:wght@400;600;700"
         body_font = "'Noto Sans Gujarati', 'Source Sans 3', sans-serif"
         serif_font = "'Noto Sans Gujarati', 'Libre Baskerville', serif"
+    elif lang == "kn":
+        google_fonts += "&family=Noto+Sans+Kannada:wght@400;600;700"
+        body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
     else:
         body_font = "'Source Sans 3', sans-serif"
         serif_font = "'Libre Baskerville', serif"
@@ -3567,7 +3854,7 @@ body {{ margin: 0; font-family: {body_font}; color: #1e293b; font-size: 11px; li
 
 def build_property_vehicle_report_html(d: Dict[str, Any], lang: str = "en") -> str:
     """Generates a clean trilingual (EN/HI/GU) House/Shop & Vehicle Numerology Report."""
-    lang = lang if lang in ("en", "hi", "gu") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn") else "en"
     PL = {
         "en": {
             "kicker": "Vedic & Vastu Numerology",
@@ -3617,6 +3904,22 @@ def build_property_vehicle_report_html(d: Dict[str, Any], lang: str = "en") -> s
             "remedy": "સરળ ઉપાય / સૂચન:",
             "disclaimer": "અસ્વીકરણ: વૈદિક અંકશાસ્ત્ર માર્ગદર્શન માટે છે.",
         },
+        "kn": {
+        "kicker": 'Vedic & Vastu Numerology',
+        "title": 'House / Shop & Vehicle Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Owner DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "best": 'Best Lucky Numbers',
+        "house_lbl": 'Property / House / Shop Number',
+        "veh_lbl": 'Vehicle Registration Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "meaning": 'Energy & Vastu Meaning:',
+        "remedy": 'Practical Remedy / Tip:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    }
     }[lang]
 
     google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
@@ -3628,6 +3931,10 @@ def build_property_vehicle_report_html(d: Dict[str, Any], lang: str = "en") -> s
         google_fonts += "&family=Noto+Sans+Gujarati:wght@400;600;700"
         body_font = "'Noto Sans Gujarati', 'Source Sans 3', sans-serif"
         serif_font = "'Noto Sans Gujarati', 'Libre Baskerville', serif"
+    elif lang == "kn":
+        google_fonts += "&family=Noto+Sans+Kannada:wght@400;600;700"
+        body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
     else:
         body_font = "'Source Sans 3', sans-serif"
         serif_font = "'Libre Baskerville', serif"

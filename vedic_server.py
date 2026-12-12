@@ -88,6 +88,8 @@ def _infer_report_meta(pdf_filename: str):
         lang = "hi"
     elif "_gu_" in low or "_gujarati_" in low:
         lang = "gu"
+    elif "_kn_" in low or "_kannada_" in low:
+        lang = "kn"
 
     parts = bn.rsplit(".", 1)[0].split("_")
     client_hint = " ".join(parts[2:-3]) if len(parts) > 5 else (parts[1] if len(parts) > 2 else "")
@@ -235,7 +237,7 @@ async def generate_pdf(req: ClientProfileRequest):
         )
         
         safe_name = clean_filename(req.name.strip() or "Client")
-        lang_tag = {"en": "English", "hi": "Hindi", "gu": "Gujarati"}.get(req.lang, req.lang)
+        lang_tag = {"en": "English", "hi": "Hindi", "gu": "Gujarati", "kn": "Kannada"}.get(req.lang, req.lang)
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         filename = f"Vedic_Report_{safe_name}_{lang_tag}_{timestamp}.pdf"
         pdf_path = os.path.join(REPORTS_DIR, filename)
@@ -284,7 +286,7 @@ async def generate_all_pdfs(req: ClientProfileRequest):
     safe_name = clean_filename(req.name.strip() or "Client")
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     
-    for lang in ["en", "hi", "gu"]:
+    for lang in ["en", "hi", "gu", "kn"]:
         try:
             profile = compile_full_numerology_profile(
                 name=req.name.strip() or "Client",
@@ -294,7 +296,7 @@ async def generate_all_pdfs(req: ClientProfileRequest):
                 lang=lang,
                 consultant_notes=req.consultant_notes or ""
             )
-            lang_tag = {"en": "English", "hi": "Hindi", "gu": "Gujarati"}.get(lang, lang)
+            lang_tag = {"en": "English", "hi": "Hindi", "gu": "Gujarati", "kn": "Kannada"}.get(lang, lang)
             filename = f"Vedic_Report_{safe_name}_{lang_tag}_{timestamp}.pdf"
             pdf_path = os.path.join(REPORTS_DIR, filename)
             
