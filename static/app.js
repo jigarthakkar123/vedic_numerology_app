@@ -234,7 +234,8 @@ function updateWeekdayDisplay() {
         en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
         hi: ['रविवार', 'सोमवार', 'मंगलवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार'],
         gu: ['રવિવાર', 'સોમવાર', 'મંગળવાર', 'બુધવાર', 'ગુરુવાર', 'શુક્રવાર', 'શનિવાર'],
-        kn: ['ಭಾನುವಾರ', 'ಸೋಮವಾರ', 'ಮಂಗಳವಾರ', 'ಬುಧವಾರ', 'ಗುರುವಾರ', 'ಶುಕ್ರವಾರ', 'ಶನಿವಾರ']
+        kn: ['ಭಾನುವಾರ', 'ಸೋಮವಾರ', 'ಮಂಗಳವಾರ', 'ಬುಧವಾರ', 'ಗುರುವಾರ', 'ಶುಕ್ರವಾರ', 'ಶನಿವಾರ'],
+        mr: ['रविवार', 'सोमवार', 'मंगळवार', 'बुधवार', 'गुरुवार', 'शुक्रवार', 'शनिवार']
     };
     const dayIdx = d.getDay();
     const ind = document.getElementById('weekday-indicator');
@@ -754,7 +755,7 @@ function renderDashboard(data) {
 async function triggerPdfGeneration(lang) {
     const payload = getFormData();
     payload.lang = lang;
-    const langNames = { en: 'English', hi: 'हिन्दी', gu: 'ગુજરાતી', kn: 'ಕನ್ನಡ' };
+    const langNames = { en: 'English', hi: 'हिन्दी', gu: 'ગુજરાતી', kn: 'ಕನ್ನಡ', mr: 'मराठी' };
     
     showStatus(`Generating print-ready ${langNames[lang]} PDF report via Microsoft Edge headless...`, 'loading');
 
@@ -798,7 +799,7 @@ function buildWhatsAppShareUrl(phoneRaw, clientName, downloadUrl, lang) {
     const cPhone = (t && t.phone) ? t.phone : '+91 9377614772';
     const cEmail = (t && t.email) ? t.email : 'jigar93776@gmail.com';
     const fullLink = downloadUrl.startsWith('http') ? downloadUrl : `${window.location.origin}${downloadUrl}`;
-    const langLabels = { en: 'English', hi: 'Hindi (हिन्दी)', gu: 'Gujarati (ગુજરાતી)', kn: 'Kannada (ಕನ್ನಡ)' };
+    const langLabels = { en: 'English', hi: 'Hindi (हिन्दी)', gu: 'Gujarati (ગુજરાતી)', kn: 'Kannada (ಕನ್ನಡ)', mr: 'Marathi (मराठी)' };
     const lgName = langLabels[lang] || 'English';
     const waMsg = `Namaste ${clientName}, your personalized ${lgName} Vedic Numerology Report is prepared by ${cName} (Certified Numerologist).\n\nDownload your PDF report here:\n${fullLink}\n\nFor consultations, contact ${cName} at ${cPhone} / ${cEmail}.`;
     if (digits.length >= 10) {
@@ -811,7 +812,7 @@ function buildWhatsAppShareUrl(phoneRaw, clientName, downloadUrl, lang) {
 async function sendCurrentReportOnWhatsApp() {
     const payload = getFormData();
     const lang = currentLang || 'en';
-    const langNames = { en: 'English', hi: 'हिन्दी', gu: 'ગુજરાતી', kn: 'ಕನ್ನಡ' };
+    const langNames = { en: 'English', hi: 'हिन्दी', gu: 'ગુજરાતી', kn: 'ಕನ್ನಡ', mr: 'मराठी' };
     if (!payload.name || !payload.dob) {
         showStatus('Please enter Client Name and Date of Birth first.', 'error');
         return;
@@ -1231,7 +1232,7 @@ async function downloadMatchMakingPdf(langOverride) {
         showStatus('Please enter both names and dates of birth first.', 'error');
         return;
     }
-    const langLabel = payload.lang === 'hi' ? 'Hindi' : (payload.lang === 'gu' ? 'Gujarati' : (payload.lang === 'kn' ? 'Kannada' : 'English'));
+    const langLabel = payload.lang === 'hi' ? 'Hindi' : (payload.lang === 'gu' ? 'Gujarati' : (payload.lang === 'kn' ? 'Kannada' : (payload.lang === 'mr' ? 'Marathi' : 'English')));
     showStatus(`Generating ${langLabel} Match Making PDF...`, 'loading');
     try {
         const res = await fetch('/api/matchmaking/generate-pdf', {
@@ -1403,7 +1404,7 @@ async function downloadNamePdf(lang = 'en') {
         showStatus('Please enter both Full Name and Date of Birth first.', 'error');
         return;
     }
-    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : 'English'));
+    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : (lang === 'mr' ? 'Marathi' : 'English')));
     showStatus(`Generating ${langLabel} Name Correction PDF...`, 'loading');
     try {
         const res = await fetch('/api/studio/name-generate-pdf', {
@@ -1429,7 +1430,7 @@ async function downloadMobilePdf(lang = 'en') {
         showStatus('Please enter Mobile Number and Date of Birth first.', 'error');
         return;
     }
-    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : 'English'));
+    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : (lang === 'mr' ? 'Marathi' : 'English')));
     showStatus(`Generating ${langLabel} Mobile & DOB PDF...`, 'loading');
     try {
         const res = await fetch('/api/studio/mobile-generate-pdf', {
@@ -1689,7 +1690,7 @@ async function downloadBusinessPartnershipPdf(langOverride) {
         showStatus('Please enter at least 1 partner Name and Date of Birth first.', 'error');
         return;
     }
-    const langLabel = payload.lang === 'hi' ? 'Hindi' : (payload.lang === 'gu' ? 'Gujarati' : (payload.lang === 'kn' ? 'Kannada' : 'English'));
+    const langLabel = payload.lang === 'hi' ? 'Hindi' : (payload.lang === 'gu' ? 'Gujarati' : (payload.lang === 'kn' ? 'Kannada' : (payload.lang === 'mr' ? 'Marathi' : 'English')));
     showStatus(`Generating ${langLabel} Business Partnership PDF...`, 'loading');
     try {
         const res = await fetch('/api/business-partnership/generate-pdf', {
@@ -1928,7 +1929,7 @@ async function downloadBabyNamesPdf(lang) {
         showStatus('Please enter Baby Date of Birth.', 'error');
         return;
     }
-    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : 'English'));
+    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : (lang === 'mr' ? 'Marathi' : 'English')));
     showStatus(`Generating ${langLabel} Baby Name PDF...`, 'loading');
     try {
         const res = await fetch('/api/studio/baby-names/generate-pdf', {
@@ -2018,7 +2019,7 @@ async function downloadPropertyVehiclePdf(lang) {
         showStatus('Please enter Owner Date of Birth.', 'error');
         return;
     }
-    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : 'English'));
+    const langLabel = lang === 'hi' ? 'Hindi' : (lang === 'gu' ? 'Gujarati' : (lang === 'kn' ? 'Kannada' : (lang === 'mr' ? 'Marathi' : 'English')));
     showStatus(`Generating ${langLabel} House & Vehicle PDF...`, 'loading');
     try {
         const res = await fetch('/api/studio/property-vehicle-pdf', {
