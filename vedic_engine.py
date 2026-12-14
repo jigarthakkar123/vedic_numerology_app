@@ -189,7 +189,12 @@ def evaluate_name_harmony(namank: int, bn: int, dn: int, lang: str) -> Dict[str,
             "gu": f"નામાંક {namank} આપના મૂળાંક {bn} અને ભાગ્યાંક {dn} સાથે ઉત્તમ સુમેળમાં છે. આ નામ કુદરતી પ્રગતિ અને ભાગ્યોદય લાવે છે.",
 
             "kn": f"ಹೆಸರು ಸಂಖ್ಯೆ {namank} ರೂಟ್ ಸಂಖ್ಯೆ {bn} ಮತ್ತು ಡೆಸ್ಟಿನಿ ಸಂಖ್ಯೆ {dn} ನೊಂದಿಗೆ ಹೆಚ್ಚು ಸಾಮರಸ್ಯವನ್ನು ಹೊಂದಿದೆ. ಅದೃಷ್ಟ ಮತ್ತು ನೈಸರ್ಗಿಕ ಸದ್ಭಾವನೆಯನ್ನು ಆಕರ್ಷಿಸುತ್ತದೆ.",
-            "mr": f"नाव क्रमांक {namank} हे रूट क्रमांक {bn} आणि डेस्टिनी क्रमांक {dn} सह अत्यंत सुसंवादी आहे. नशीब आणि नैसर्गिक सद्भावना आकर्षित करते."
+            "mr": f"नाव क्रमांक {namank} हे रूट क्रमांक {bn} आणि डेस्टिनी क्रमांक {dn} सह अत्यंत सुसंवादी आहे. नशीब आणि नैसर्गिक सद्भावना आकर्षित करते.",
+            "ta": f"பெயர் எண் {namank} ரூட் எண் {bn} மற்றும் விதி எண் {dn} உடன் மிகவும் இணக்கமாக உள்ளது. அதிர்ஷ்டம் மற்றும் இயற்கை நல்லெண்ணத்தை ஈர்க்கிறது.",
+            "te": f"Name Number {namank} is highly harmonious with Root Number {bn} and Destiny Number {dn} . Attracts luck and natural goodwill.",
+            "bn": f"Name Number {namank} is highly harmonious with Root Number {bn} and Destiny Number {dn} . Attracts luck and natural goodwill.",
+            "ml": f"Name Number {namank} is highly harmonious with Root Number {bn} and Destiny Number {dn} . Attracts luck and natural goodwill.",
+            "pa": f"Name Number {namank} is highly harmonious with Root Number {bn} and Destiny Number {dn} . Attracts luck and natural goodwill."
 
 
 
@@ -220,7 +225,12 @@ def evaluate_name_harmony(namank: int, bn: int, dn: int, lang: str) -> Dict[str,
             "gu": f"નામાંક {namank} આપના મૂળાંક {bn} સાથે સામાન્ય ઘર્ષણ દર્શાવે છે. નામના સ્પેલિંગમાં સામાન્ય ફેરફાર કરી શુભ અંક પર સેટ કરવાની સલાહ છે.",
 
             "kn": f"ಹೆಸರು ಸಂಖ್ಯೆ {namank} ರೂಟ್ ಸಂಖ್ಯೆ {bn} ನೊಂದಿಗೆ ಸೌಮ್ಯ ಘರ್ಷಣೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ. ಹೆಸರಿನ ಕಾಗುಣಿತವನ್ನು ಸ್ನೇಹಿ ಕಂಪನಕ್ಕೆ ಸಮನ್ವಯಗೊಳಿಸುವುದು (ಉದಾಹರಣೆಗೆ 1, 5, ಅಥವಾ 6) ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.",
-            "mr": f"नाव क्रमांक {namank} रूट क्रमांक {bn} सह सौम्य घर्षण सादर करतो. नावाच्या स्पेलिंगला अनुकूल कंपन (जसे की 1, 5, किंवा 6) मध्ये सुसंवाद साधण्याची शिफारस केली जाते."
+            "mr": f"नाव क्रमांक {namank} रूट क्रमांक {bn} सह सौम्य घर्षण सादर करतो. नावाच्या स्पेलिंगला अनुकूल कंपन (जसे की 1, 5, किंवा 6) मध्ये सुसंवाद साधण्याची शिफारस केली जाते.",
+            "ta": f"பெயர் எண் {namank} , ரூட் எண் {bn} உடன் லேசான உராய்வை அளிக்கிறது. ஒரு நட்பு அதிர்வுக்கு (1, 5, அல்லது 6 போன்றவை) பெயர் எழுத்துப்பிழையை ஒத்திசைக்க பரிந்துரைக்கப்படுகிறது.",
+            "te": f"పేరు సంఖ్య {namank} రూట్ సంఖ్య {bn} తో తేలికపాటి ఘర్షణను అందిస్తుంది. పేరు స్పెల్లింగ్‌ను స్నేహపూర్వక వైబ్రేషన్‌కు (1, 5 లేదా 6 వంటివి) సమన్వయం చేయడం సిఫార్సు చేయబడింది.",
+            "bn": f"Name Number {namank} presents mild friction with Root Number {bn} . Harmonizing name spelling to a friendly vibration (such as 1, 5, or 6) is recommended.",
+            "ml": f"Name Number {namank} presents mild friction with Root Number {bn} . Harmonizing name spelling to a friendly vibration (such as 1, 5, or 6) is recommended.",
+            "pa": f"Name Number {namank} presents mild friction with Root Number {bn} . Harmonizing name spelling to a friendly vibration (such as 1, 5, or 6) is recommended."
 
 
 
@@ -251,7 +261,12 @@ def evaluate_name_harmony(namank: int, bn: int, dn: int, lang: str) -> Dict[str,
             "gu": f"નામાંક {namank} આપના ગ્રહીય ચક્ર સાથે સંતુલિત અને તટસ્થ સ્પંદન જાળવે છે. સ્થિર પરિણામો આપે છે.",
 
             "kn": f"ಹೆಸರು ಸಂಖ್ಯೆ {namank} ನಿಮ್ಮ ಗ್ರಹಗಳ ಚಾರ್ಟ್‌ನೊಂದಿಗೆ ಸ್ಥಿರವಾದ, ತಟಸ್ಥ ಕಂಪನವನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ. ಸ್ಥಿರ ಮತ್ತು ಬೆಂಬಲ.",
-            "mr": f"नाव क्रमांक {namank} तुमच्या ग्रह चार्टसह स्थिर, तटस्थ कंपन राखतो. स्थिर आणि आश्वासक."
+            "mr": f"नाव क्रमांक {namank} तुमच्या ग्रह चार्टसह स्थिर, तटस्थ कंपन राखतो. स्थिर आणि आश्वासक.",
+            "ta": f"பெயர் எண் {namank} உங்கள் கிரக விளக்கப்படத்துடன் ஒரு நிலையான, நடுநிலை அதிர்வுகளை பராமரிக்கிறது. நிலையான மற்றும் ஆதரவான.",
+            "te": f"పేరు సంఖ్య {namank} మీ ప్లానెటరీ చార్ట్‌తో స్థిరమైన, తటస్థ వైబ్రేషన్‌ను నిర్వహిస్తుంది. స్థిరంగా మరియు మద్దతుగా.",
+            "bn": f"Name Number {namank} maintains a steady, neutral vibration with your planetary chart. Stable and supportive.",
+            "ml": f"Name Number {namank} maintains a steady, neutral vibration with your planetary chart. Stable and supportive.",
+            "pa": f"Name Number {namank} maintains a steady, neutral vibration with your planetary chart. Stable and supportive."
 
 
 
@@ -1210,7 +1225,12 @@ def build_vibrations_analysis(
                 "gu": "જન્મ કુંડળીમાં એકલ 8 પડકારરૂપ (-8) હોય છે, પરંતુ વર્તમાન દશાના પ્રભાવથી બેવડો 8 (88) બન્યો છે. વૈદિક નિયમ મુજબ 88 બનવાથી શનિનો વિષાદ શાંત થાય છે; આ સમયગાળો અઢળક આર્થિક પ્રગતિ અને સ્થાવર મિલકત અપાવનારો શુભ (+) બન્યો છે.",
 
                 "kn": 'ಜನ್ಮಜಾತ ಏಕ 8 ಸವಾಲಾಗಿದೆ (-8), ಹೋರಾಟಗಳು ಮತ್ತು ವಿಳಂಬಗಳನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ. ಆದಾಗ್ಯೂ, ಸಕ್ರಿಯ ದಶಾ ಹೆಚ್ಚುವರಿ 8 ಅನ್ನು ಪರಿಚಯಿಸುತ್ತದೆ, ಇದು ಸಮ 8 (88) ಅನ್ನು ರೂಪಿಸುತ್ತದೆ. ಡಬಲ್ 8 ಋಣಾತ್ಮಕತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ, ಖಿನ್ನತೆಯನ್ನು ನಿವಾರಿಸುತ್ತದೆ ಮತ್ತು ಈ ಸಕ್ರಿಯ ಅವಧಿಗೆ ಬೃಹತ್ ಆರ್ಥಿಕ ಪ್ರಗತಿಗಳು ಮತ್ತು ತೀಕ್ಷ್ಣವಾದ ಅಂತಃಪ್ರಜ್ಞೆಯನ್ನು ಬಲವಾಗಿ ಪ್ರಚೋದಿಸುತ್ತದೆ ಎಂದು ಶಾಸ್ತ್ರೀಯ ವೈದಿಕ ಪಠ್ಯಗಳು ದೃಢಪಡಿಸುತ್ತವೆ.',
-                "mr": 'जन्मजात एकल 8 आव्हानात्मक (-8) आहे, ज्यामुळे संघर्ष आणि विलंब होतो. तथापि, सक्रिय दशा अतिरिक्त 8 सादर करते, सम 8 (88) बनवते. शास्त्रीय वैदिक ग्रंथ पुष्टी करतात की दुहेरी 8 नकारात्मकता कमी करते, नैराश्य दूर करते आणि या सक्रिय कालावधीसाठी मोठ्या आर्थिक प्रगती आणि तीक्ष्ण अंतर्ज्ञान मजबूत करते.'
+                "mr": 'जन्मजात एकल 8 आव्हानात्मक (-8) आहे, ज्यामुळे संघर्ष आणि विलंब होतो. तथापि, सक्रिय दशा अतिरिक्त 8 सादर करते, सम 8 (88) बनवते. शास्त्रीय वैदिक ग्रंथ पुष्टी करतात की दुहेरी 8 नकारात्मकता कमी करते, नैराश्य दूर करते आणि या सक्रिय कालावधीसाठी मोठ्या आर्थिक प्रगती आणि तीक्ष्ण अंतर्ज्ञान मजबूत करते.',
+                "ta": 'இன்போர்ன் சிங்கிள் 8 சவாலானது (-8), போராட்டங்களையும் தாமதங்களையும் ஏற்படுத்துகிறது. இருப்பினும், செயலில் உள்ள Dasha ஒரு கூடுதலான 8 ஐ அறிமுகப்படுத்துகிறது, இது ஒரு சமமான 8 (88) ஐ உருவாக்குகிறது. இரட்டை 8 எதிர்மறையை குறைக்கிறது, மனச்சோர்வை நீக்குகிறது, மேலும் இந்த செயலில் உள்ள காலத்திற்கு பாரிய நிதி முன்னேற்றங்களையும் கூர்மையான உள்ளுணர்வையும் வலுவாக தூண்டுகிறது என்பதை கிளாசிக்கல் வேத நூல்கள் உறுதிப்படுத்துகின்றன.',
+                "te": 'ఇన్\u200cబోర్న్ సింగిల్ 8 సవాలుగా ఉంది (-8), ఇది పోరాటాలు మరియు జాప్యాలకు కారణమవుతుంది. అయినప్పటికీ, క్రియాశీల దశ అదనపు 8ని పరిచయం చేస్తుంది, ఇది ఈవెన్ 8 (88)ని ఏర్పరుస్తుంది. డబుల్ 8 ప్రతికూలతను తగ్గిస్తుంది, నిరాశను తొలగిస్తుంది మరియు ఈ క్రియాశీల కాలానికి భారీ ఆర్థిక పురోగతులను మరియు పదునైన అంతర్ దృష్టిని బలంగా ప్రేరేపిస్తుందని శాస్త్రీయ వేద గ్రంథాలు ధృవీకరిస్తున్నాయి.',
+                "bn": 'জন্মগত একক 8 চ্যালেঞ্জিং (-8), যার ফলে সংগ্রাম এবং বিলম্ব হয়। যাইহোক, সক্রিয় Dasha একটি অতিরিক্ত 8 প্রবর্তন করে, যা একটি ইভেন 8 (88) গঠন করে। শাস্ত্রীয় বৈদিক গ্রন্থগুলি নিশ্চিত করে যে ডাবল 8 নেতিবাচকতা হ্রাস করে, বিষণ্নতা দূর করে এবং এই সক্রিয় সময়ের জন্য ব্যাপক আর্থিক অগ্রগতি এবং তীক্ষ্ণ অন্তর্দৃষ্টি জোরদার করে।',
+                "ml": 'Inborn single 8 is challenging (-8), causing struggles and delays. However, the active Dasha introduces an additional 8, forming an Even 8 (88). Classical Vedic texts confirm that double 8 diminishes negativity, eliminates depression, and strongly triggers massive financial breakthroughs and sharp intuition for this active period.',
+                "pa": 'Inborn single 8 is challenging (-8), causing struggles and delays. However, the active Dasha introduces an additional 8, forming an Even 8 (88). Classical Vedic texts confirm that double 8 diminishes negativity, eliminates depression, and strongly triggers massive financial breakthroughs and sharp intuition for this active period.'
 
 
 
@@ -1237,7 +1257,12 @@ def build_vibrations_analysis(
                 "gu": "જન્મ કુંડળીમાં એકલ 9 સકારાત્મક (+9) હોય છે. વર્તમાન દશાના પ્રભાવથી બેવડો 9 (99) બનવાથી મંગળની અગ્નિ અતિશય વધી ગઈ છે, જેથી આ સમયગાળો પડકારરૂપ (-) બન્યો છે. ક્રોધ પર સંયમ રાખવો અને શાંત વાણી રાખવી હિતાવહ છે.",
 
                 "kn": 'ಜನ್ಮಜಾತ ಏಕ 9 ಧನಾತ್ಮಕವಾಗಿದೆ (+9). ಈ ಸಕ್ರಿಯ ದಶಾ ಅವಧಿಯಲ್ಲಿ, ಮತ್ತೊಂದು 9 ರ ದ್ರಾವಣವು ಬಹು 9ಗಳನ್ನು (99) ರಚಿಸುತ್ತದೆ. ಅತಿಯಾದ ಮಂಗಳದ ಶಾಖವು ತಾಳ್ಮೆಯನ್ನು ಮೀರಿಸುತ್ತದೆ, ಈ ಆವರ್ತನವನ್ನು ಸವಾಲಾಗಿ ಪರಿವರ್ತಿಸುತ್ತದೆ (-9); ಸ್ಥಳೀಯರು ಜ್ವಾಲಾಮುಖಿ ಉದ್ವೇಗವನ್ನು ತಪ್ಪಿಸಬೇಕು, ಎಚ್ಚರಿಕೆಯಿಂದ ಚಾಲನೆ ಮಾಡಬೇಕು ಮತ್ತು ಈ ಅವಧಿಯಲ್ಲಿ ಶಿಸ್ತುಬದ್ಧ ಸಂವಹನವನ್ನು ನಿರ್ವಹಿಸಬೇಕು.',
-                "mr": 'जन्मजात एकल 9 सकारात्मक (+9) आहे. या सक्रिय दशा कालावधीत, आणखी 9 चे ओतणे एकाधिक 9 (99) तयार करते. मंगळावरील अत्याधिक उष्णता सहनशीलतेवर मात करते, ही वारंवारता आव्हानात्मक बनते (-9); या कालावधीत स्थानिकांनी ज्वालामुखीचा प्रकोप टाळला पाहिजे, सावधपणे वाहन चालवावे आणि शिस्तबद्ध संप्रेषण राखले पाहिजे.'
+                "mr": 'जन्मजात एकल 9 सकारात्मक (+9) आहे. या सक्रिय दशा कालावधीत, आणखी 9 चे ओतणे एकाधिक 9 (99) तयार करते. मंगळावरील अत्याधिक उष्णता सहनशीलतेवर मात करते, ही वारंवारता आव्हानात्मक बनते (-9); या कालावधीत स्थानिकांनी ज्वालामुखीचा प्रकोप टाळला पाहिजे, सावधपणे वाहन चालवावे आणि शिस्तबद्ध संप्रेषण राखले पाहिजे.',
+                "ta": 'பிறந்த ஒற்றை 9 நேர்மறை (+9). இந்த செயலில் உள்ள தசா காலத்தில், மற்றொரு 9 இன் உட்செலுத்துதல் பல 9களை (99) உருவாக்குகிறது. செவ்வாய் கிரகத்தின் அதிகப்படியான வெப்பம் பொறுமையை மீறுகிறது, இந்த அதிர்வெண்ணை சவாலாக மாற்றுகிறது (-9); இந்த காலகட்டத்தில் பூர்வீகம் எரிமலை கோபத்தை தவிர்க்க வேண்டும், எச்சரிக்கையுடன் வாகனம் ஓட்ட வேண்டும் மற்றும் ஒழுக்கமான தகவல்தொடர்புகளை பராமரிக்க வேண்டும்.',
+                "te": 'ఇన్బోర్న్ సింగిల్ 9 పాజిటివ్ (+9). ఈ క్రియాశీల దశ కాలంలో, మరొక 9 యొక్క ఇన్ఫ్యూషన్ బహుళ 9లను (99) సృష్టిస్తుంది. అధిక మార్టిన్ వేడి సహనాన్ని అధిగమిస్తుంది, ఈ ఫ్రీక్వెన్సీని సవాలుగా మారుస్తుంది (-9); స్థానికులు ఈ కాలంలో అగ్నిపర్వత ప్రకోపాలను నివారించాలి, జాగ్రత్తగా డ్రైవ్ చేయాలి మరియు క్రమశిక్షణతో కూడిన కమ్యూనికేషన్\u200cను నిర్వహించాలి.',
+                "bn": 'Inborn single 9 is positive (+9). In this active Dasha period, the infusion of another 9 creates Multiple 9s (99). The excessive Martian heat overpowers patience, turning this frequency challenging (-9); native must avoid volcanic temper outbursts, drive cautiously, and maintain disciplined communication during this period.',
+                "ml": 'Inborn single 9 is positive (+9). In this active Dasha period, the infusion of another 9 creates Multiple 9s (99). The excessive Martian heat overpowers patience, turning this frequency challenging (-9); native must avoid volcanic temper outbursts, drive cautiously, and maintain disciplined communication during this period.',
+                "pa": 'Inborn single 9 is positive (+9). In this active Dasha period, the infusion of another 9 creates Multiple 9s (99). The excessive Martian heat overpowers patience, turning this frequency challenging (-9); native must avoid volcanic temper outbursts, drive cautiously, and maintain disciplined communication during this period.'
 
 
 
@@ -1264,7 +1289,12 @@ def build_vibrations_analysis(
                 "gu": "જન્મ કુંડળીમાં એકલ 4 અશાંત (-4) હોય છે. દશાથી બેવડો 4 (44) બનવાથી બંધન કે કાનૂની અડચણો હળવી બને છે અને ઝડપી મુક્તિ તથા ટેકનિકલ સફળતાનો માર્ગ ખુલે છે.",
 
                 "kn": 'ನಟಾಲ್ ಬೆಸ 4 ಬಾಷ್ಪಶೀಲವಾಗಿದೆ (-4). ಈ ಸಕ್ರಿಯ ದಶಾ ಅಡಿಯಲ್ಲಿ, 4 ಗಳ (44) ಸಮ ಸಂಖ್ಯೆಯನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ. ಡಬಲ್ 4 ಬಂಧನ ಮತ್ತು ಕಾನೂನು ಅಡೆತಡೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ, ತ್ವರಿತ ಆರೋಗ್ಯ ಚೇತರಿಕೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ತಾಂತ್ರಿಕ ಆವಿಷ್ಕಾರಗಳನ್ನು ಅನ್ಲಾಕ್ ಮಾಡುತ್ತದೆ ಎಂದು ಶಾಸ್ತ್ರೀಯ ಪಠ್ಯಗಳು ಹೇಳುತ್ತವೆ.',
-                "mr": 'जन्मजात विषम 4 अस्थिर (-4) आहे. या सक्रिय दशा अंतर्गत, 4s (44) ची सम संख्या स्थापित केली आहे. शास्त्रीय ग्रंथ सांगतात की दुहेरी 4 बंधन आणि कायदेशीर अडथळे कमी करते, जलद आरोग्य पुनर्प्राप्ती सक्षम करते आणि तांत्रिक नवकल्पना अनलॉक करते.'
+                "mr": 'जन्मजात विषम 4 अस्थिर (-4) आहे. या सक्रिय दशा अंतर्गत, 4s (44) ची सम संख्या स्थापित केली आहे. शास्त्रीय ग्रंथ सांगतात की दुहेरी 4 बंधन आणि कायदेशीर अडथळे कमी करते, जलद आरोग्य पुनर्प्राप्ती सक्षम करते आणि तांत्रिक नवकल्पना अनलॉक करते.',
+                "ta": 'நடால் ஒற்றைப்படை 4 ஆவியாகும் (-4). இந்த செயலில் உள்ள Dashaவின் கீழ், 4s (44) இன் இரட்டை எண் நிறுவப்பட்டது. இரட்டை 4 பந்தன் மற்றும் சட்டத் தடைகளைக் குறைக்கிறது, விரைவான ஆரோக்கியத்தை மீட்டெடுக்கிறது மற்றும் தொழில்நுட்ப கண்டுபிடிப்புகளைத் திறக்கிறது என்று பாரம்பரிய நூல்கள் கூறுகின்றன.',
+                "te": 'నాటల్ బేసి 4 అస్థిరమైనది (-4). ఈ క్రియాశీల దశ కింద, 4ల (44) యొక్క సరి సంఖ్య స్థాపించబడింది. డబుల్ 4 బంధన్ మరియు చట్టపరమైన అడ్డంకులను తగ్గిస్తుంది, త్వరగా ఆరోగ్య పునరుద్ధరణను అనుమతిస్తుంది మరియు సాంకేతిక ఆవిష్కరణలను అన్\u200cలాక్ చేస్తుంది.',
+                "bn": 'Natal odd 4 is volatile (-4). Under this active Dasha, an even number of 4s (44) is established. Classical texts state that double 4 diminishes Bandhan and legal hurdles, enables swift health recovery, and unlocks breakthrough technical innovations.',
+                "ml": 'Natal odd 4 is volatile (-4). Under this active Dasha, an even number of 4s (44) is established. Classical texts state that double 4 diminishes Bandhan and legal hurdles, enables swift health recovery, and unlocks breakthrough technical innovations.',
+                "pa": 'Natal odd 4 is volatile (-4). Under this active Dasha, an even number of 4s (44) is established. Classical texts state that double 4 diminishes Bandhan and legal hurdles, enables swift health recovery, and unlocks breakthrough technical innovations.'
 
 
 
@@ -1291,7 +1321,12 @@ def build_vibrations_analysis(
                 "gu": "જન્મ કુંડળીમાં એકલ 5 સારો વેપારી છે. દશામાં 55 બનવાથી માનસિક અતિશય અશાંતિ, અનિદ્રા અને વધુ પડતી ચાલાકીથી નુકસાન થવાની સંભાવના (-5) રહે છે.",
 
                 "kn": 'ಇನ್ಬಾರ್ನ್ ಸಿಂಗಲ್ 5 ಸಮತೋಲಿತ ವ್ಯಾಪಾರಿ (+5). ಸಕ್ರಿಯ ದಶಾ ಅಡಿಯಲ್ಲಿ, ಬಹು 5 ಸೆ (55) ಹೈಪರ್-ಆಕ್ಸಿಲರೇಟ್ ನರಗಳ ಲೆಕ್ಕಾಚಾರ, ನಿದ್ರಾಹೀನತೆ ಮತ್ತು ನೈತಿಕ ಮೂಲೆಗಳನ್ನು ಕತ್ತರಿಸಲು ಪ್ರಲೋಭನೆಯನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ (-5); ಸ್ಥಳೀಯರು ಎಚ್ಚರಿಕೆಯಿಂದ ಗ್ರೌಂಡಿಂಗ್ ಮತ್ತು ಪ್ರಾಮಾಣಿಕ ಬುಕ್ಕೀಪಿಂಗ್ ಅನ್ನು ಅಭ್ಯಾಸ ಮಾಡಬೇಕು.',
-                "mr": 'जन्मजात एकल 5 एक संतुलित व्यापारी (+5) आहे. सक्रिय दशा अंतर्गत, मल्टिपल 5s (55) हायपर-एक्सिलरेट नर्वस कॅल्क्युलेशन, ज्यामुळे निद्रानाश आणि नैतिक कोपरे कापण्याचा मोह होतो (-5); नेटिव्हने सजग ग्राउंडिंग आणि प्रामाणिक बुककीपिंगचा सराव केला पाहिजे.'
+                "mr": 'जन्मजात एकल 5 एक संतुलित व्यापारी (+5) आहे. सक्रिय दशा अंतर्गत, मल्टिपल 5s (55) हायपर-एक्सिलरेट नर्वस कॅल्क्युलेशन, ज्यामुळे निद्रानाश आणि नैतिक कोपरे कापण्याचा मोह होतो (-5); नेटिव्हने सजग ग्राउंडिंग आणि प्रामाणिक बुककीपिंगचा सराव केला पाहिजे.',
+                "ta": 'இன்போர்ன் சிங்கிள் 5 ஒரு சமச்சீர் வணிகர் (+5). செயலில் உள்ள Dasha கீழ், பல 5s (55) மிகை முடுக்கி நரம்பு கணக்கீடு, தூக்கமின்மை மற்றும் நெறிமுறை மூலைகளை (-5) குறைக்க தூண்டுதல் ஏற்படுத்தும்; பூர்வீகம் கவனத்துடன் அடிப்படை மற்றும் நேர்மையான புத்தக பராமரிப்பு பயிற்சி வேண்டும்.',
+                "te": 'ఇన్\u200cబోర్న్ సింగిల్ 5 బ్యాలెన్స్\u200cడ్ వ్యాపారి (+5). క్రియాశీల దశ కింద, బహుళ 5సె (55) హైపర్-యాక్సిలరేట్ నాడీ గణన, నిద్రలేమి మరియు నైతిక మూలలను కత్తిరించడానికి టెంప్టేషన్\u200cకు కారణమవుతుంది (-5); స్థానికుడు తప్పనిసరిగా బుద్ధిపూర్వక గ్రౌండింగ్ మరియు నిజాయితీ గల బుక్ కీపింగ్ సాధన చేయాలి.',
+                "bn": 'Inborn single 5 is a balanced merchant (+5). Under active Dasha, multiple 5s (55) hyper-accelerate nervous calculation, causing insomnia and temptation to cut ethical corners (-5); native must practice mindful grounding and honest bookkeeping.',
+                "ml": 'Inborn single 5 is a balanced merchant (+5). Under active Dasha, multiple 5s (55) hyper-accelerate nervous calculation, causing insomnia and temptation to cut ethical corners (-5); native must practice mindful grounding and honest bookkeeping.',
+                "pa": 'Inborn single 5 is a balanced merchant (+5). Under active Dasha, multiple 5s (55) hyper-accelerate nervous calculation, causing insomnia and temptation to cut ethical corners (-5); native must practice mindful grounding and honest bookkeeping.'
 
 
 
@@ -1318,7 +1353,12 @@ def build_vibrations_analysis(
                 "gu": f"અંક {num} જન્મ કુંડળીમાં ગેરહાજર છે. વર્તમાન દશા ચક્ર દ્વારા આ ગ્રહીય ઉર્જા તાત્કાલિક રીતે ({dc} વાર) સક્રિય થઈ છે, જે આ સમયગાળા દરમિયાન વિશેષ પ્રભાવ આપશે.",
 
                 "kn": f"ಶಾಶ್ವತ ಜನ್ಮಜಾತ ಮ್ಯಾಟ್ರಿಕ್ಸ್‌ನಲ್ಲಿ {num} ಸಂಖ್ಯೆ ಇರುವುದಿಲ್ಲ. ಈ ಸಕ್ರಿಯ ದಶಾ ಚಕ್ರದ ಅಡಿಯಲ್ಲಿ, ಈ ಗ್ರಹಗಳ ಆವರ್ತನವನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ತುಂಬಿಸಲಾಗುತ್ತದೆ ( {dc} x), ಈ ಹಂತಕ್ಕೆ ಅದರ ವಿಶಿಷ್ಟ ಗುಣಗಳನ್ನು ಜಾಗೃತಗೊಳಿಸುತ್ತದೆ.",
-                "mr": f"कायमस्वरूपी जन्मजात मॅट्रिक्समध्ये {num} संख्या अनुपस्थित आहे. या सक्रिय दशा चक्रांतर्गत, ही ग्रहांची वारंवारता तात्पुरती अंतर्भूत केली जाते ( {dc} x), या टप्प्यासाठी त्याचे वेगळे गुण जागृत करतात."
+                "mr": f"कायमस्वरूपी जन्मजात मॅट्रिक्समध्ये {num} संख्या अनुपस्थित आहे. या सक्रिय दशा चक्रांतर्गत, ही ग्रहांची वारंवारता तात्पुरती अंतर्भूत केली जाते ( {dc} x), या टप्प्यासाठी त्याचे वेगळे गुण जागृत करतात.",
+                "ta": f"நிரந்தர உள்ளார்ந்த மேட்ரிக்ஸில் {num} எண் இல்லை. இந்த செயலில் உள்ள தசா சுழற்சியின் கீழ், இந்த கிரக அதிர்வெண் தற்காலிகமாக உட்செலுத்தப்படுகிறது ( {dc} x), இந்த கட்டத்தில் அதன் தனித்துவமான குணங்களை எழுப்புகிறது.",
+                "te": f"శాశ్వత ఇన్‌బోర్న్ మ్యాట్రిక్స్‌లో {num} సంఖ్య లేదు. ఈ క్రియాశీల దశ చక్రంలో, ఈ గ్రహ పౌనఃపున్యం తాత్కాలికంగా ( {dc} x) నింపబడి, ఈ దశకు దాని ప్రత్యేక లక్షణాలను మేల్కొల్పుతుంది.",
+                "bn": f"স্থায়ী জন্মগত ম্যাট্রিক্সে {num} সংখ্যাটি অনুপস্থিত। এই সক্রিয় দশা চক্রের অধীনে, এই গ্রহের ফ্রিকোয়েন্সি সাময়িকভাবে সংযোজিত হয় ( {dc} x), এই পর্যায়ের জন্য এর স্বতন্ত্র গুণাবলী জাগ্রত করে।",
+                "ml": f"Number {num} is absent in the permanent inborn matrix. Under this active Dasha cycle, this planetary frequency is temporarily infused ( {dc} x), awakening its distinct qualities for this phase.",
+                "pa": f"Number {num} is absent in the permanent inborn matrix. Under this active Dasha cycle, this planetary frequency is temporarily infused ( {dc} x), awakening its distinct qualities for this phase."
 
 
 
@@ -2574,7 +2614,7 @@ def build_md_ad_power_impact(
 
 
 
-            lvl = {"en": "Major Impact", "hi": "प्रमुख प्रभाव", "gu": "મોટો પ્રભાવ", "kn": 'ಪ್ರಮುಖ ಪರಿಣಾಮ', "mr": 'प्रमुख प्रभाव'}[lang]
+            lvl = {"en": "Major Impact", "hi": "प्रमुख प्रभाव", "gu": "મોટો પ્રભાવ", "kn": 'ಪ್ರಮುಖ ಪರಿಣಾಮ', "mr": 'प्रमुख प्रभाव', "ta": 'முக்கிய தாக்கம்', "te": 'మేజర్ ఇంపాక్ట్', "bn": 'Major Impact', "ml": 'Major Impact', "pa": 'Major Impact'}[lang]
 
 
 
@@ -2582,7 +2622,7 @@ def build_md_ad_power_impact(
 
 
 
-            lvl = {"en": "Moderate Impact", "hi": "मध्यम प्रभाव", "gu": "મધ્યમ પ્રભાવ", "kn": 'ಮಧ್ಯಮ ಪರಿಣಾಮ', "mr": 'मध्यम प्रभाव'}[lang]
+            lvl = {"en": "Moderate Impact", "hi": "मध्यम प्रभाव", "gu": "મધ્યમ પ્રભાવ", "kn": 'ಮಧ್ಯಮ ಪರಿಣಾಮ', "mr": 'मध्यम प्रभाव', "ta": 'மிதமான தாக்கம்', "te": 'మితమైన ప్రభావం', "bn": 'Moderate Impact', "ml": 'Moderate Impact', "pa": 'Moderate Impact'}[lang]
 
 
 
@@ -2590,7 +2630,7 @@ def build_md_ad_power_impact(
 
 
 
-            lvl = {"en": "Mild / Supporting Impact", "hi": "हल्का / सहायक प्रभाव", "gu": "હળવો / સહાયક પ્રભાવ", "kn": 'ಸೌಮ್ಯ / ಪೋಷಕ ಪರಿಣಾಮ', "mr": 'सौम्य / सहाय्यक प्रभाव'}[lang]
+            lvl = {"en": "Mild / Supporting Impact", "hi": "हल्का / सहायक प्रभाव", "gu": "હળવો / સહાયક પ્રભાવ", "kn": 'ಸೌಮ್ಯ / ಪೋಷಕ ಪರಿಣಾಮ', "mr": 'सौम्य / सहाय्यक प्रभाव', "ta": 'லேசான / துணைத் தாக்கம்', "te": 'తేలికపాటి / సహాయక ప్రభావం', "bn": 'Mild / Supporting Impact', "ml": 'Mild / Supporting Impact', "pa": 'Mild / Supporting Impact'}[lang]
 
 
 
@@ -2625,7 +2665,12 @@ def build_md_ad_power_impact(
                 "gu": f" (કરિયર અને નાણાં સુરક્ષિત છે કારણ કે ભાગ્યાંક {dn} [{pwr}%] કરિયર/ધન માટે ક્યારેય નકારાત્મક નથી.)",
 
                 "kn": f"(ವೃತ್ತಿ ಮತ್ತು ಹಣಕಾಸು ಸಂರಕ್ಷಿತವಾಗಿ ಉಳಿಯುತ್ತದೆ ಏಕೆಂದರೆ ಡೆಸ್ಟಿನಿ ಸಂಖ್ಯೆ {dn} [ {pwr} %] ವೃತ್ತಿ ಮತ್ತು ಹಣಕಾಸುಗಳಿಗೆ ಎಂದಿಗೂ ಋಣಾತ್ಮಕವಾಗಿಲ್ಲ.)",
-                "mr": f"(करिअर आणि फायनान्स सुरक्षित राहतात कारण डेस्टिनी क्र. {dn} [ {pwr} %] करिअर आणि फायनान्ससाठी कधीही नकारात्मक नसते.)"
+                "mr": f"(करिअर आणि फायनान्स सुरक्षित राहतात कारण डेस्टिनी क्र. {dn} [ {pwr} %] करिअर आणि फायनान्ससाठी कधीही नकारात्मक नसते.)",
+                "ta": f"(தொழில் & நிதி பாதுகாக்கப்படுகிறது, ஏனெனில் விதி எண். {dn} [ {pwr} %] தொழில் மற்றும் நிதிக்கு எதிர்மறையாக இருக்காது.)",
+                "te": f"(కెరీర్ & ఫైనాన్స్ సురక్షితంగా ఉంటాయి ఎందుకంటే డెస్టినీ నంబర్ {dn} [ {pwr} %] కెరీర్ & ఫైనాన్స్‌కు ఎప్పుడూ ప్రతికూలంగా ఉండదు.)",
+                "bn": f"(Career & Finance remain protected because Destiny No. {dn} [ {pwr} %] is never negative for Career & Finance.)",
+                "ml": f"(Career & Finance remain protected because Destiny No. {dn} [ {pwr} %] is never negative for Career & Finance.)",
+                "pa": f"(Career & Finance remain protected because Destiny No. {dn} [ {pwr} %] is never negative for Career & Finance.)"
 
 
 
@@ -2652,7 +2697,12 @@ def build_md_ad_power_impact(
                 "gu": f" {pwr}% પાવર સાથે આ જીવન અને કાર્યોમાં {lvl.lower()} શુભ પરિણામ આપે છે.",
 
                 "kn": f"{pwr} % ಗ್ರಿಡ್ ಶಕ್ತಿಯೊಂದಿಗೆ, ಇದು ದೈನಂದಿನ ಜೀವನ, ಅವಕಾಶಗಳು ಮತ್ತು ಪ್ರಗತಿಯ ಮೇಲೆ {lvl.lower()} ಧನಾತ್ಮಕ ಪ್ರಭಾವವನ್ನು ತರುತ್ತದೆ.",
-                "mr": f"{pwr} % ग्रिड पॉवरसह, हे दैनंदिन जीवन, संधी आणि प्रगतीवर {lvl.lower()} सकारात्मक प्रभाव आणते."
+                "mr": f"{pwr} % ग्रिड पॉवरसह, हे दैनंदिन जीवन, संधी आणि प्रगतीवर {lvl.lower()} सकारात्मक प्रभाव आणते.",
+                "ta": f"{pwr} % கிரிட் பவர் மூலம், இது தினசரி வாழ்க்கை, வாய்ப்புகள் மற்றும் முன்னேற்றம் ஆகியவற்றில் {lvl.lower()} நேர்மறையான தாக்கத்தை ஏற்படுத்துகிறது.",
+                "te": f"{pwr} % గ్రిడ్ పవర్‌తో, ఇది రోజువారీ జీవితం, అవకాశాలు & పురోగతిపై {lvl.lower()} సానుకూల ప్రభావాన్ని తెస్తుంది.",
+                "bn": f"With {pwr} % grid power, this brings a {lvl.lower()} positive influence on daily life, opportunities & progress.",
+                "ml": f"With {pwr} % grid power, this brings a {lvl.lower()} positive influence on daily life, opportunities & progress.",
+                "pa": f"With {pwr} % grid power, this brings a {lvl.lower()} positive influence on daily life, opportunities & progress."
 
 
 
@@ -2679,7 +2729,12 @@ def build_md_ad_power_impact(
                 "gu": f" તેનો પાવર {pwr}% ({lvl.lower()}) હોવાથી તેના પડકારો {pwr}% અસરથી અનુભવાશે — સાવચેતી રાખવી.",
 
                 "kn": f"ಅದರ ಶಕ್ತಿ {pwr} % ( {lvl.lower()} ) ಆಗಿರುವುದರಿಂದ, ಅದರ ಸವಾಲುಗಳನ್ನು {pwr} % ತೀವ್ರತೆಯಲ್ಲಿ ಅನುಭವಿಸಲಾಗುತ್ತದೆ - ಈ ಗ್ರಹದ ಪ್ರದೇಶಗಳಲ್ಲಿ ಜಾಗರೂಕರಾಗಿರಿ.",
-                "mr": f"कारण तिची शक्ती {pwr} % ( {lvl.lower()} ) आहे, तिची आव्हाने {pwr} % तीव्रतेने जाणवतात — या ग्रहाच्या भागात सावध रहा."
+                "mr": f"कारण तिची शक्ती {pwr} % ( {lvl.lower()} ) आहे, तिची आव्हाने {pwr} % तीव्रतेने जाणवतात — या ग्रहाच्या भागात सावध रहा.",
+                "ta": f"அதன் சக்தி {pwr} % ( {lvl.lower()} ) என்பதால், அதன் சவால்கள் {pwr} % தீவிரத்தில் உணரப்படுகின்றன - இந்த கிரகத்தின் பகுதிகளில் கவனமாக இருங்கள்.",
+                "te": f"దీని శక్తి {pwr} % ( {lvl.lower()} ) అయినందున, దాని సవాళ్లు {pwr} % తీవ్రతతో భావించబడతాయి - ఈ గ్రహం యొక్క ప్రాంతాల్లో జాగ్రత్తగా ఉండండి.",
+                "bn": f"Because its power is {pwr} % ( {lvl.lower()} ), its challenges are felt at {pwr} % intensity — stay mindful in this planet's areas.",
+                "ml": f"Because its power is {pwr} % ( {lvl.lower()} ), its challenges are felt at {pwr} % intensity — stay mindful in this planet's areas.",
+                "pa": f"Because its power is {pwr} % ( {lvl.lower()} ), its challenges are felt at {pwr} % intensity — stay mindful in this planet's areas."
 
 
 
@@ -2845,6 +2900,56 @@ def calculate_nine_year_grids_and_outlook(
         "body_mind": 'शरीर, मन',
         "mind": 'मन',
         "body": 'शरीर'
+    },
+        "ta": {
+        "mixed": 'கலப்பு',
+        "tight": 'இறுக்கமான',
+        "up": 'மேலே',
+        "likely": 'வாய்ப்புள்ளது',
+        "friction": 'உராய்வு',
+        "body_mind": 'உடல், மனம்',
+        "mind": 'மனம்',
+        "body": 'உடல்'
+    },
+        "te": {
+        "mixed": 'మిక్స్డ్',
+        "tight": 'బిగుతుగా',
+        "up": 'పైకి',
+        "likely": 'అవకాశం ఉంది',
+        "friction": 'రాపిడి',
+        "body_mind": 'శరీరం, మనస్సు',
+        "mind": 'మనసు',
+        "body": 'శరీరం'
+    },
+        "bn": {
+        "mixed": 'Mixed',
+        "tight": 'Tight',
+        "up": 'উপরে',
+        "likely": 'Likely',
+        "friction": 'ঘর্ষণ',
+        "body_mind": 'Body, mind',
+        "mind": 'মন',
+        "body": 'Body'
+    },
+        "ml": {
+        "mixed": 'Mixed',
+        "tight": 'Tight',
+        "up": 'Up',
+        "likely": 'Likely',
+        "friction": 'Friction',
+        "body_mind": 'Body, mind',
+        "mind": 'Mind',
+        "body": 'Body'
+    },
+        "pa": {
+        "mixed": 'Mixed',
+        "tight": 'Tight',
+        "up": 'Up',
+        "likely": 'Likely',
+        "friction": 'Friction',
+        "body_mind": 'Body, mind',
+        "mind": 'Mind',
+        "body": 'Body'
     }
 
 
@@ -3244,7 +3349,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "3-1-9 Imperial Raj Yog", "hi": "3-1-9 राजयोग", "gu": "3-1-9 રાજયોગ",
 
                 "kn": '3-1-9 ಇಂಪೀರಿಯಲ್ ರಾಜ್ ಯೋಗ್',
-                "mr": '3-1-9 शाही राजयोग'}, {
+                "mr": '3-1-9 शाही राजयोग',
+                "ta": '3-1-9 இம்பீரியல் ராஜ் யோக்',
+                "te": '3-1-9 ఇంపీరియల్ రాజ్ యోగ్',
+                "bn": '3-1-9 Imperial Raj Yog',
+                "ml": '3-1-9 Imperial Raj Yog',
+                "pa": '3-1-9 Imperial Raj Yog'}, {
 
 
 
@@ -3259,7 +3369,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "MD/AD થી ગુરુ-સૂર્ય-મંગળનો રાજયોગ સક્રિય — નેતૃત્વ, માન-સન્માન અને મોટી સફળતા.",
 
                 "kn": 'MD/AD ನಾಯಕತ್ವ, ಗುರುತಿಸುವಿಕೆ ಮತ್ತು ದೊಡ್ಡ ಪ್ರಗತಿಗಳಿಗಾಗಿ ಗುರು-ಸೂರ್ಯ-ಮಂಗಳ ಜೋಡಣೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ.',
-                "mr": 'MD/AD नेतृत्व, ओळख आणि मोठ्या यशासाठी गुरू-सूर्य-मंगळ संरेखन सक्रिय करते.'}),
+                "mr": 'MD/AD नेतृत्व, ओळख आणि मोठ्या यशासाठी गुरू-सूर्य-मंगळ संरेखन सक्रिय करते.',
+                "ta": 'MD/AD தலைமை, அங்கீகாரம் மற்றும் பெரிய முன்னேற்றங்களுக்காக வியாழன்-சூரியன்-செவ்வாய் சீரமைப்பை செயல்படுத்துகிறது.',
+                "te": 'MD/AD నాయకత్వం, గుర్తింపు & పెద్ద పురోగతుల కోసం బృహస్పతి-సూర్యుడు-అంగారకుడి అమరికను సక్రియం చేస్తుంది.',
+                "bn": 'MD/AD activates Jupiter-Sun-Mars alignment for leadership, recognition & big breakthroughs.',
+                "ml": 'MD/AD activates Jupiter-Sun-Mars alignment for leadership, recognition & big breakthroughs.',
+                "pa": 'MD/AD activates Jupiter-Sun-Mars alignment for leadership, recognition & big breakthroughs.'}),
 
 
 
@@ -3270,7 +3385,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "6-5 Laxmi & Business Yoga", "hi": "6-5 लक्ष्मी व व्यापार योग", "gu": "6-5 લક્ષ્મી અને વ્યાપાર યોગ",
 
                 "kn": '6-5 ಲಕ್ಷ್ಮಿ ಮತ್ತು ವ್ಯಾಪಾರ ಯೋಗ',
-                "mr": '६-५ लक्ष्मी आणि व्यवसाय योग'}, {
+                "mr": '६-५ लक्ष्मी आणि व्यवसाय योग',
+                "ta": '6-5 லக்ஷ்மி & வியாபார யோகம்',
+                "te": '6-5 లక్ష్మి & వ్యాపార యోగం',
+                "bn": '১০-০০ লক্ষ্মী ও ব্যবসায়িক যোগ',
+                "ml": '6-5 Laxmi & Business Yoga',
+                "pa": '6-5 Laxmi & Business Yoga'}, {
 
 
 
@@ -3285,7 +3405,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "શુક્ર-બુધ યોગથી ધન પ્રવાહ, સુખ-સુવિધા અને વ્યાપારિક વૃદ્ધિ મળે છે.",
 
                 "kn": 'ಶುಕ್ರ-ಬುಧ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ನಗದು ಹರಿವು, ಐಷಾರಾಮಿ, ಬ್ರ್ಯಾಂಡಿಂಗ್ ಮತ್ತು ಕ್ಲೈಂಟ್ ಬೆಳವಣಿಗೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ.',
-                "mr": 'शुक्र-बुध सक्रियता रोख प्रवाह, लक्झरी, ब्रँडिंग आणि क्लायंटची वाढ वाढवते.'}),
+                "mr": 'शुक्र-बुध सक्रियता रोख प्रवाह, लक्झरी, ब्रँडिंग आणि क्लायंटची वाढ वाढवते.',
+                "ta": 'வீனஸ்-புதன் செயல்பாட்டால் பணப்புழக்கம், ஆடம்பரம், பிராண்டிங் மற்றும் வாடிக்கையாளர் வளர்ச்சியை அதிகரிக்கிறது.',
+                "te": 'వీనస్-మెర్క్యురీ యాక్టివేషన్ నగదు ప్రవాహం, లగ్జరీ, బ్రాండింగ్ మరియు క్లయింట్ వృద్ధిని పెంచుతుంది.',
+                "bn": 'Venus-Mercury activation boosts cash flow, luxury, branding, and client growth.',
+                "ml": 'Venus-Mercury activation boosts cash flow, luxury, branding, and client growth.',
+                "pa": 'Venus-Mercury activation boosts cash flow, luxury, branding, and client growth.'}),
 
 
 
@@ -3296,7 +3421,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "1-5 Budh-Aditya Yoga", "hi": "1-5 बुधादित्य योग", "gu": "1-5 બુધાદિત્ય યોગ",
 
                 "kn": '1-5 ಬುದ್ಧ-ಆದಿತ್ಯ ಯೋಗ',
-                "mr": '१०-२० बुद्ध-आदित्य योग'}, {
+                "mr": '१०-२० बुद्ध-आदित्य योग',
+                "ta": '1-5 புத்-ஆதித்ய யோகம்',
+                "te": '1-5 బుద్-ఆదిత్య యోగా',
+                "bn": '1-5 Budh-Aditya Yoga',
+                "ml": '1-5 Budh-Aditya Yoga',
+                "pa": '1-5 Budh-Aditya Yoga'}, {
 
 
 
@@ -3311,7 +3441,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "સૂર્ય-બુધ યોગથી બુદ્ધિ, સંવાદ કુશળતા, પ્રમોશન અને પ્રતિષ્ઠા વધે છે.",
 
                 "kn": 'ಸೂರ್ಯ-ಬುಧ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಬುದ್ಧಿಶಕ್ತಿ, ಅಧಿಕಾರ, ಸಂವಹನ ಮತ್ತು ವೃತ್ತಿಜೀವನದ ಏರಿಕೆಯನ್ನು ತೀಕ್ಷ್ಣಗೊಳಿಸುತ್ತದೆ.',
-                "mr": 'सूर्य-बुध सक्रियता बुद्धी, अधिकार, संप्रेषण आणि करिअरमध्ये वाढ होते.'}),
+                "mr": 'सूर्य-बुध सक्रियता बुद्धी, अधिकार, संप्रेषण आणि करिअरमध्ये वाढ होते.',
+                "ta": 'சூரியன்-புதன் செயல்பாட்டினால் அறிவுத்திறன், அதிகாரம், தகவல் தொடர்பு & தொழில் வளர்ச்சி ஆகியவற்றை கூர்மைப்படுத்துகிறது.',
+                "te": 'సూర్యుడు-మెర్క్యురీ యాక్టివేషన్ తెలివి, అధికారం, కమ్యూనికేషన్ & కెరీర్ పెరుగుదలను పదును పెడుతుంది.',
+                "bn": 'সূর্য-বুধের সক্রিয়তা বুদ্ধি, কর্তৃত্ব, যোগাযোগ এবং কর্মজীবনের উত্থানকে তীক্ষ্ণ করে।',
+                "ml": 'Sun-Mercury activation sharpens intellect, authority, communication & career rise.',
+                "pa": 'Sun-Mercury activation sharpens intellect, authority, communication & career rise.'}),
 
 
 
@@ -3322,7 +3457,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "3-5 Wisdom & Wealth Yoga", "hi": "3-5 ज्ञान व धन योग", "gu": "3-5 જ્ઞાન અને ધન યોગ",
 
                 "kn": '3-5 ಬುದ್ಧಿವಂತಿಕೆ ಮತ್ತು ಸಂಪತ್ತು ಯೋಗ',
-                "mr": '3-5 बुद्धी आणि संपत्ती योग'}, {
+                "mr": '3-5 बुद्धी आणि संपत्ती योग',
+                "ta": '3-5 ஞானம் & செல்வ யோகம்',
+                "te": '3-5 జ్ఞానం & సంపద యోగా',
+                "bn": '3-5 জ্ঞান ও সম্পদ যোগ',
+                "ml": '3-5 Wisdom & Wealth Yoga',
+                "pa": '3-5 Wisdom & Wealth Yoga'}, {
 
 
 
@@ -3337,7 +3477,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "ગુરુ-બુધ યોગ શિક્ષણ, સલાહકાર કાર્ય, નાણાં અને વિસ્તાર માટે ઉત્તમ છે.",
 
                 "kn": 'ಗುರು-ಬುಧ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಸಲಹಾ, ಶಿಕ್ಷಣ, ಹಣಕಾಸು ಮತ್ತು ವಿಸ್ತರಣೆಗೆ ಅನುಕೂಲಕರವಾಗಿದೆ.',
-                "mr": 'बृहस्पति-बुध सक्रियता सल्ला, शिक्षण, वित्त आणि विस्तारासाठी अनुकूल आहे.'}),
+                "mr": 'बृहस्पति-बुध सक्रियता सल्ला, शिक्षण, वित्त आणि विस्तारासाठी अनुकूल आहे.',
+                "ta": 'வியாழன்-புதன் செயல்படுத்தல் ஆலோசனை, கல்வி, நிதி & விரிவாக்கம் ஆகியவற்றிற்கு சாதகமாக உள்ளது.',
+                "te": 'బృహస్పతి-మెర్క్యురీ యాక్టివేషన్ కన్సల్టింగ్, ఎడ్యుకేషన్, ఫైనాన్స్ & విస్తరణకు అనుకూలంగా ఉంటుంది.',
+                "bn": 'Jupiter-Mercury activation favors consulting, education, finance & expansion.',
+                "ml": 'Jupiter-Mercury activation favors consulting, education, finance & expansion.',
+                "pa": 'Jupiter-Mercury activation favors consulting, education, finance & expansion.'}),
 
 
 
@@ -3348,7 +3493,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "1-6 Status & Comfort Yoga", "hi": "1-6 प्रतिष्ठा व सुख योग", "gu": "1-6 પ્રતિષ્ઠા અને સુખ યોગ",
 
                 "kn": '1-6 ಸ್ಥಿತಿ ಮತ್ತು ಸೌಕರ್ಯ ಯೋಗ',
-                "mr": '1-6 स्थिती आणि आराम योग'}, {
+                "mr": '1-6 स्थिती आणि आराम योग',
+                "ta": '1-6 நிலை & ஆறுதல் யோகா',
+                "te": '1-6 స్థితి & కంఫర్ట్ యోగా',
+                "bn": '1-6 Status & Comfort Yoga',
+                "ml": '1-6 Status & Comfort Yoga',
+                "pa": '1-6 Status & Comfort Yoga'}, {
 
 
 
@@ -3363,7 +3513,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "સૂર્ય-શુક્ર યોગથી જીવનશૈલીમાં પ્રગતિ, આકર્ષણ અને નેતૃત્વ વધે છે.",
 
                 "kn": 'ಸೂರ್ಯ-ಶುಕ್ರ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಜೀವನಶೈಲಿ ನವೀಕರಣಗಳು, ವರ್ಚಸ್ಸು ಮತ್ತು ಸೃಜನಶೀಲ ನಾಯಕತ್ವವನ್ನು ತರುತ್ತದೆ.',
-                "mr": 'सूर्य-शुक्र सक्रियता जीवनशैली सुधारणा, करिष्मा आणि सर्जनशील नेतृत्व आणते.'}),
+                "mr": 'सूर्य-शुक्र सक्रियता जीवनशैली सुधारणा, करिष्मा आणि सर्जनशील नेतृत्व आणते.',
+                "ta": 'சூரியன்-வீனஸ் செயல்படுத்தல் வாழ்க்கை முறை மேம்பாடுகள், கவர்ச்சி மற்றும் படைப்பாற்றல் தலைமை ஆகியவற்றைக் கொண்டுவருகிறது.',
+                "te": 'సన్-వీనస్ యాక్టివేషన్ లైఫ్ స్టైల్ అప్\u200cగ్రేడ్\u200cలు, తేజస్సు & సృజనాత్మక నాయకత్వాన్ని అందిస్తుంది.',
+                "bn": 'Sun-Venus activation brings lifestyle upgrades, charisma & creative leadership.',
+                "ml": 'Sun-Venus activation brings lifestyle upgrades, charisma & creative leadership.',
+                "pa": 'Sun-Venus activation brings lifestyle upgrades, charisma & creative leadership.'}),
 
 
 
@@ -3374,7 +3529,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "5-9 Sharp Execution Yoga", "hi": "5-9 तेज कार्यक्षमता योग", "gu": "5-9 ઝડપી સફળતા યોગ",
 
                 "kn": '5-9 ಶಾರ್ಪ್ ಎಕ್ಸಿಕ್ಯೂಶನ್ ಯೋಗ',
-                "mr": '5-9 तीव्र अंमलबजावणी योग'}, {
+                "mr": '5-9 तीव्र अंमलबजावणी योग',
+                "ta": '5-9 ஷார்ப் எக்ஸிகியூஷன் யோகா',
+                "te": '5-9 షార్ప్ ఎగ్జిక్యూషన్ యోగా',
+                "bn": '5-9 Sharp Execution Yoga',
+                "ml": '5-9 Sharp Execution Yoga',
+                "pa": '5-9 Sharp Execution Yoga'}, {
 
 
 
@@ -3389,7 +3549,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "બુધ-મંગળ યોગથી સાહસિક વ્યાપારિક નિર્ણયો અને ઝડપી પરિણામો મળે છે.",
 
                 "kn": 'ಬುಧ-ಮಂಗಳ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ದಿಟ್ಟ ವಾಣಿಜ್ಯ ಕ್ರಿಯೆ, ಮಾರಾಟ ಮತ್ತು ತ್ವರಿತ ಫಲಿತಾಂಶಗಳನ್ನು ನೀಡುತ್ತದೆ.',
-                "mr": 'बुध-मंगळ सक्रियता धाडसी व्यावसायिक क्रिया, विक्री आणि जलद परिणाम देते.'}),
+                "mr": 'बुध-मंगळ सक्रियता धाडसी व्यावसायिक क्रिया, विक्री आणि जलद परिणाम देते.',
+                "ta": 'புதன்-செவ்வாய் செயல்படுத்தல் தைரியமான வணிக நடவடிக்கை, விற்பனை மற்றும் விரைவான முடிவுகளை இயக்குகிறது.',
+                "te": 'మెర్క్యురీ-మార్స్ యాక్టివేషన్ బోల్డ్ కమర్షియల్ యాక్షన్, సేల్స్ & శీఘ్ర ఫలితాలను అందిస్తుంది.',
+                "bn": 'Mercury-Mars activation drives bold commercial action, sales & quick results.',
+                "ml": 'Mercury-Mars activation drives bold commercial action, sales & quick results.',
+                "pa": 'Mercury-Mars activation drives bold commercial action, sales & quick results.'}),
 
 
 
@@ -3400,7 +3565,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "6-2 Harmony & Luxury Yoga", "hi": "6-2 सुख व सौंदर्य योग", "gu": "6-2 સુખ અને સૌંદર્ય યોગ",
 
                 "kn": '6-2 ಸಾಮರಸ್ಯ ಮತ್ತು ಐಷಾರಾಮಿ ಯೋಗ',
-                "mr": '6-2 सुसंवाद आणि लक्झरी योग'}, {
+                "mr": '6-2 सुसंवाद आणि लक्झरी योग',
+                "ta": '6-2 நல்லிணக்கம் & சொகுசு யோகா',
+                "te": '6-2 హార్మొనీ & లగ్జరీ యోగా',
+                "bn": '6-2 হারমনি এবং বিলাসবহুল যোগ',
+                "ml": '6-2 Harmony & Luxury Yoga',
+                "pa": '6-2 Harmony & Luxury Yoga'}, {
 
 
 
@@ -3415,7 +3585,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "ચંદ્ર-શુક્ર યોગ કલા, સુખ-સુવિધા અને પારિવારિક સ્નેહ વધારે છે (ભાવનાત્મક સંતુલન રાખવું).",
 
                 "kn": 'ಚಂದ್ರ-ಶುಕ್ರ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಕಲಾತ್ಮಕ ಪ್ರಜ್ಞೆ, ಆತಿಥ್ಯ, ಸೌಕರ್ಯ ಮತ್ತು ಕುಟುಂಬದ ಉಷ್ಣತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ (ಭಾವನೆಗಳನ್ನು ಸಮತೋಲನದಲ್ಲಿಡಿ).',
-                "mr": 'चंद्र-शुक्र सक्रियता कलात्मक भावना, आदरातिथ्य, आराम आणि कौटुंबिक उबदारपणा वाढवते (भावना संतुलित ठेवा).'}),
+                "mr": 'चंद्र-शुक्र सक्रियता कलात्मक भावना, आदरातिथ्य, आराम आणि कौटुंबिक उबदारपणा वाढवते (भावना संतुलित ठेवा).',
+                "ta": 'சந்திரன்-சுக்கிரன் செயல்படுவது கலை உணர்வு, விருந்தோம்பல், ஆறுதல் & குடும்ப அரவணைப்பை மேம்படுத்துகிறது (உணர்ச்சிகளை சமநிலையில் வைத்திருங்கள்).',
+                "te": 'మూన్-వీనస్ యాక్టివేషన్ కళాత్మక భావన, ఆతిథ్యం, \u200b\u200bసౌలభ్యం & కుటుంబ వెచ్చదనాన్ని పెంచుతుంది (భావోద్వేగాలను సమతుల్యంగా ఉంచండి).',
+                "bn": 'Moon-Venus activation enhances artistic sense, hospitality, comfort & family warmth (keep emotions balanced).',
+                "ml": 'Moon-Venus activation enhances artistic sense, hospitality, comfort & family warmth (keep emotions balanced).',
+                "pa": 'Moon-Venus activation enhances artistic sense, hospitality, comfort & family warmth (keep emotions balanced).'}),
 
 
 
@@ -3426,7 +3601,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "9-4 Bandhan / Risk Yoga", "hi": "9-4 बंधन / जोखिम योग", "gu": "9-4 બંધન / જોખમ યોગ",
 
                 "kn": '9-4 ಬಂಧನ್ / ಅಪಾಯ ಯೋಗ',
-                "mr": '9-4 बंधन / जोखीम योग'}, {
+                "mr": '9-4 बंधन / जोखीम योग',
+                "ta": '9-4 பந்தன் / ஆபத்து யோகா',
+                "te": '9-4 బంధన్ / రిస్క్ యోగా',
+                "bn": '9-4 বন্ধন / ঝুঁকি যোগ',
+                "ml": '9-4 Bandhan / Risk Yoga',
+                "pa": '9-4 Bandhan / Risk Yoga'}, {
 
 
 
@@ -3441,7 +3621,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "મંગળ-રાહુ યોગથી ગુસ્સો, અકસ્માત, કોર્ટ-કચેરી અને ઉતાવળિયા સોદાથી બચવું જરૂરી છે.",
 
                 "kn": 'ಮಂಗಳ-ರಾಹು ಕ್ರಿಯಾಶೀಲತೆಯು ಹಠಾತ್ ಕೋಪ, ಅಪಘಾತಗಳು, ಕಾನೂನು ವಿವಾದಗಳು ಮತ್ತು ಆತುರದ ವ್ಯವಹಾರಗಳ ವಿರುದ್ಧ ಎಚ್ಚರಿಸುತ್ತದೆ.',
-                "mr": 'मंगळ-राहू सक्रियता आवेगपूर्ण राग, अपघात, कायदेशीर विवाद आणि घाईघाईने व्यवहारांविरुद्ध चेतावणी देते.'}),
+                "mr": 'मंगळ-राहू सक्रियता आवेगपूर्ण राग, अपघात, कायदेशीर विवाद आणि घाईघाईने व्यवहारांविरुद्ध चेतावणी देते.',
+                "ta": 'செவ்வாய்-ராகு செயல்பாடானது திடீர் கோபம், விபத்துகள், சட்ட தகராறுகள் மற்றும் அவசர ஒப்பந்தங்களுக்கு எதிராக எச்சரிக்கிறது.',
+                "te": 'కుజుడు-రాహువు క్రియాశీలత ఆవేశపూరిత కోపం, ప్రమాదాలు, చట్టపరమైన వివాదాలు & తొందరపాటు ఒప్పందాలకు వ్యతిరేకంగా హెచ్చరిస్తుంది.',
+                "bn": 'Mars-Rahu activation warns against impulsive anger, accidents, legal disputes & hasty deals.',
+                "ml": 'Mars-Rahu activation warns against impulsive anger, accidents, legal disputes & hasty deals.',
+                "pa": 'Mars-Rahu activation warns against impulsive anger, accidents, legal disputes & hasty deals.'}),
 
 
 
@@ -3452,7 +3637,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "2-8 Vish (Stress) Yoga", "hi": "2-8 विष (मानसिक तनाव) योग", "gu": "2-8 વિષ (માનસિક તણાવ) યોગ",
 
                 "kn": '2-8 ವಿಷ (ಒತ್ತಡ) ಯೋಗ',
-                "mr": '2-8 विष (ताण) योग'}, {
+                "mr": '2-8 विष (ताण) योग',
+                "ta": '2-8 விஷ (மன அழுத்தம்) யோகா',
+                "te": '2-8 విష్ (ఒత్తిడి) యోగా',
+                "bn": '2-8 Vish (Stress) Yoga',
+                "ml": '2-8 Vish (Stress) Yoga',
+                "pa": '2-8 Vish (Stress) Yoga'}, {
 
 
 
@@ -3467,7 +3657,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "ચંદ્ર-શનિ યોગથી માનસિક ચિંતા, ભાવનાત્મક દબાણ અને વિલંબ થઈ શકે — ધીરજ રાખવી.",
 
                 "kn": 'ಚಂದ್ರ-ಶನಿ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಅತಿಯಾಗಿ ಯೋಚಿಸುವುದು, ಭಾವನಾತ್ಮಕ ಭಾರ ಮತ್ತು ನಿಧಾನಗತಿಯ ಪ್ರಗತಿಯನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ - ತಾಳ್ಮೆಯನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ.',
-                "mr": 'चंद्र-शनि सक्रियतेमुळे अतिविचार, भावनिक जडपणा आणि मंद प्रगती होऊ शकते — संयमाचा सराव करा.'}),
+                "mr": 'चंद्र-शनि सक्रियतेमुळे अतिविचार, भावनिक जडपणा आणि मंद प्रगती होऊ शकते — संयमाचा सराव करा.',
+                "ta": 'சந்திரன்-சனி செயல்படுத்துவது அதிக சிந்தனை, உணர்ச்சிகரமான கனம் மற்றும் மெதுவான முன்னேற்றத்தைத் தூண்டும் - பொறுமையைப் பயிற்சி செய்யுங்கள்.',
+                "te": 'మూన్-సాటర్న్ యాక్టివేషన్ అతిగా ఆలోచించడం, భావోద్వేగ భారం మరియు నెమ్మదిగా పురోగతిని ప్రేరేపిస్తుంది - సహనం సాధన.',
+                "bn": 'Moon-Saturn activation can trigger overthinking, emotional heaviness, and slow progress — practice patience.',
+                "ml": 'Moon-Saturn activation can trigger overthinking, emotional heaviness, and slow progress — practice patience.',
+                "pa": 'Moon-Saturn activation can trigger overthinking, emotional heaviness, and slow progress — practice patience.'}),
 
 
 
@@ -3478,7 +3673,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "8-9 Saturn-Mars Friction", "hi": "8-9 शनि-मंगल संघर्ष योग", "gu": "8-9 શનિ-મંગળ સંઘર્ષ યોગ",
 
                 "kn": '8-9 ಶನಿ-ಮಂಗಳ ಘರ್ಷಣೆ',
-                "mr": '8-9 शनि-मंगळ घर्षण'}, {
+                "mr": '8-9 शनि-मंगळ घर्षण',
+                "ta": '8-9 சனி-செவ்வாய் உராய்வு',
+                "te": '8-9 శని-అంగారక రాపిడి',
+                "bn": '8-9 Saturn-Mars Friction',
+                "ml": '8-9 Saturn-Mars Friction',
+                "pa": '8-9 Saturn-Mars Friction'}, {
 
 
 
@@ -3493,7 +3693,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "શનિ-મંગળ યોગ કાર્યક્ષેત્રમાં તણાવ, મિલકત/કાનૂની વિવાદ અને શારીરિક થાક આપી શકે છે.",
 
                 "kn": 'ಶನಿ-ಮಂಗಳ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಕೆಲಸದ ಸ್ಥಳದ ಘರ್ಷಣೆ, ಕಾನೂನು/ಆಸ್ತಿ ಒತ್ತಡ ಮತ್ತು ದೈಹಿಕ ಒತ್ತಡದ ಬಗ್ಗೆ ಎಚ್ಚರಿಸುತ್ತದೆ.',
-                "mr": 'शनि-मंगळ सक्रियता कामाच्या ठिकाणी घर्षण, कायदेशीर/मालमत्ता तणाव आणि शारीरिक ताण याबद्दल चेतावणी देते.'}),
+                "mr": 'शनि-मंगळ सक्रियता कामाच्या ठिकाणी घर्षण, कायदेशीर/मालमत्ता तणाव आणि शारीरिक ताण याबद्दल चेतावणी देते.',
+                "ta": 'சனி-செவ்வாய் செயல்படுவது பணியிட உராய்வு, சட்ட/சொத்து அழுத்தம் மற்றும் உடல் உளைச்சல் ஆகியவற்றை எச்சரிக்கிறது.',
+                "te": 'సాటర్న్-మార్స్ యాక్టివేషన్ కార్యాలయంలో ఘర్షణ, చట్టపరమైన/ఆస్తి ఒత్తిడి మరియు శారీరక ఒత్తిడి గురించి హెచ్చరిస్తుంది.',
+                "bn": 'Saturn-Mars activation warns of workplace friction, legal/property stress, and physical strain.',
+                "ml": 'Saturn-Mars activation warns of workplace friction, legal/property stress, and physical strain.',
+                "pa": 'Saturn-Mars activation warns of workplace friction, legal/property stress, and physical strain.'}),
 
 
 
@@ -3504,7 +3709,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "1-9 Agni / Ego Clash Yoga", "hi": "1-9 अग्नि / अहंकार योग", "gu": "1-9 અગ્નિ / અહંકાર યોગ",
 
                 "kn": '1-9 ಅಗ್ನಿ / ಅಹಂಕಾರದ ಘರ್ಷಣೆ ಯೋಗ',
-                "mr": '1-9 अग्नी / अहंकार संघर्ष योग'}, {
+                "mr": '1-9 अग्नी / अहंकार संघर्ष योग',
+                "ta": '1-9 அக்னி / ஈகோ கிளாஷ் யோகம்',
+                "te": '1-9 అగ్ని / ఇగో క్లాష్ యోగ',
+                "bn": '1-9 Agni / Ego Clash Yoga',
+                "ml": '1-9 Agni / Ego Clash Yoga',
+                "pa": '1-9 Agni / Ego Clash Yoga'}, {
 
 
 
@@ -3519,7 +3729,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "સૂર્ય-મંગળ યોગથી ગુસ્સો, ઉપરી/પરિવાર સાથે અહંકારનો ટકરાવ અને તણાવ વધી શકે છે.",
 
                 "kn": 'ಸೂರ್ಯ-ಮಂಗಳ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಶಾಖವನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಹಿರಿಯರು/ಕುಟುಂಬದೊಂದಿಗೆ ಅಹಂಕಾರ ಘರ್ಷಣೆಗಳು ಮತ್ತು ರಕ್ತದೊತ್ತಡದ ಒತ್ತಡ - ಶಾಂತವಾಗಿರಿ.',
-                "mr": 'सूर्य-मंगळ सक्रियता उष्णता वाढवते, वरिष्ठ/कुटुंबातील अहंकाराचा संघर्ष आणि रक्तदाब तणाव — शांत रहा.'}),
+                "mr": 'सूर्य-मंगळ सक्रियता उष्णता वाढवते, वरिष्ठ/कुटुंबातील अहंकाराचा संघर्ष आणि रक्तदाब तणाव — शांत रहा.',
+                "ta": 'Sun-Mars activation raises heat, ego clashes with seniors/family, and blood-pressure stress — stay calm.',
+                "te": 'సన్-మార్స్ యాక్టివేషన్ వేడిని పెంచుతుంది, సీనియర్లు/కుటుంబంతో అహం ఘర్షణలు మరియు రక్తపోటు ఒత్తిడి - ప్రశాంతంగా ఉండండి.',
+                "bn": 'Sun-Mars activation raises heat, ego clashes with seniors/family, and blood-pressure stress — stay calm.',
+                "ml": 'Sun-Mars activation raises heat, ego clashes with seniors/family, and blood-pressure stress — stay calm.',
+                "pa": 'Sun-Mars activation raises heat, ego clashes with seniors/family, and blood-pressure stress — stay calm.'}),
 
 
 
@@ -3530,7 +3745,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "2-9 Emotional Volatility Yoga", "hi": "2-9 भावनात्मक आवेश योग", "gu": "2-9 ભાવનાત્મક આવેશ યોગ",
 
                 "kn": '2-9 ಭಾವನಾತ್ಮಕ ಚಂಚಲತೆಯ ಯೋಗ',
-                "mr": '2-9 भावनिक अस्थिरता योग'}, {
+                "mr": '2-9 भावनिक अस्थिरता योग',
+                "ta": '2-9 உணர்ச்சி நிலையற்ற யோகா',
+                "te": '2-9 భావోద్వేగ అస్థిరత యోగా',
+                "bn": '2-9 Emotional Volatility Yoga',
+                "ml": '2-9 Emotional Volatility Yoga',
+                "pa": '2-9 Emotional Volatility Yoga'}, {
 
 
 
@@ -3545,7 +3765,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "ચંદ્ર-મંગળ યોગથી આવેશ, ઉગ્ર વાણી અને બેચેની થઈ શકે — વિચારીને બોલવું.",
 
                 "kn": 'ಚಂದ್ರ-ಮಂಗಳ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಮೂಡ್ ಸ್ವಿಂಗ್, ಹಠಾತ್ ಮಾತು ಮತ್ತು ಪ್ರಕ್ಷುಬ್ಧ ನಿದ್ರೆಯನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ - ಪ್ರತಿಕ್ರಿಯಿಸುವ ಮೊದಲು ಯೋಚಿಸಿ.',
-                "mr": 'चंद्र-मंगळ सक्रियता मूड स्विंग, आवेगपूर्ण भाषण आणि अस्वस्थ झोप निर्माण करते — प्रतिक्रिया देण्यापूर्वी विचार करा.'}),
+                "mr": 'चंद्र-मंगळ सक्रियता मूड स्विंग, आवेगपूर्ण भाषण आणि अस्वस्थ झोप निर्माण करते — प्रतिक्रिया देण्यापूर्वी विचार करा.',
+                "ta": 'சந்திரன்-செவ்வாய் செயல்படுவது மனநிலை ஊசலாடுகிறது, ஆவேசமான பேச்சு மற்றும் அமைதியற்ற தூக்கத்தை உருவாக்குகிறது - எதிர்வினையாற்றுவதற்கு முன் சிந்தியுங்கள்.',
+                "te": 'మూన్-మార్స్ యాక్టివేషన్ మూడ్ స్వింగ్స్, హఠాత్తుగా మాట్లాడటం మరియు విరామం లేని నిద్రను సృష్టిస్తుంది - ప్రతిస్పందించే ముందు ఆలోచించండి.',
+                "bn": 'Moon-Mars activation creates mood swings, impulsive speech, and restless sleep — think before reacting.',
+                "ml": 'Moon-Mars activation creates mood swings, impulsive speech, and restless sleep — think before reacting.',
+                "pa": 'Moon-Mars activation creates mood swings, impulsive speech, and restless sleep — think before reacting.'}),
 
 
 
@@ -3556,7 +3781,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "1-8 Authority Clash Yoga", "hi": "1-8 सूर्य-शनि विरोध योग", "gu": "1-8 સૂર્ય-શનિ વિરોધ યોગ",
 
                 "kn": '1-8 ಅಧಿಕಾರ ಘರ್ಷಣೆ ಯೋಗ',
-                "mr": '1-8 अधिकार संघर्ष योग'}, {
+                "mr": '1-8 अधिकार संघर्ष योग',
+                "ta": '1-8 அதிகார மோதல் யோகம்',
+                "te": '1-8 అథారిటీ క్లాష్ యోగా',
+                "bn": '1-8 Authority Clash Yoga',
+                "ml": '1-8 Authority Clash Yoga',
+                "pa": '1-8 Authority Clash Yoga'}, {
 
 
 
@@ -3571,7 +3801,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "સૂર્ય-શનિ યોગથી ઉપરી/પિતા સાથે મતભેદ અને સરકારી નિયમોમાં સાવચેતી જરૂરી છે.",
 
                 "kn": 'ಸೂರ್ಯ-ಶನಿ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಯು ಅಧಿಕಾರಿಗಳು, ತಂದೆ ಅಥವಾ ಸರ್ಕಾರದ ಅನುಸರಣೆಯೊಂದಿಗೆ ಅಹಂಕಾರದ ಘರ್ಷಣೆಯ ವಿರುದ್ಧ ಎಚ್ಚರಿಸುತ್ತದೆ.',
-                "mr": 'सूर्य-शनि सक्रियता अधिकारी, वडील किंवा सरकारी अनुपालनाशी अहंकार घर्षण विरुद्ध चेतावणी देते.'}),
+                "mr": 'सूर्य-शनि सक्रियता अधिकारी, वडील किंवा सरकारी अनुपालनाशी अहंकार घर्षण विरुद्ध चेतावणी देते.',
+                "ta": 'சூரியன்-சனி செயல்படுவது அதிகாரிகள், தந்தை அல்லது அரசாங்க இணக்கத்துடன் ஈகோ உராய்வுக்கு எதிராக எச்சரிக்கிறது.',
+                "te": 'సూర్యుడు-శని క్రియాశీలత అధికారులు, తండ్రి లేదా ప్రభుత్వ సమ్మతితో అహం ఘర్షణకు వ్యతిరేకంగా హెచ్చరిస్తుంది.',
+                "bn": 'Sun-Saturn activation warns against ego friction with authorities, father, or government compliance.',
+                "ml": 'Sun-Saturn activation warns against ego friction with authorities, father, or government compliance.',
+                "pa": 'Sun-Saturn activation warns against ego friction with authorities, father, or government compliance.'}),
 
 
 
@@ -3582,7 +3817,12 @@ def calculate_nine_year_grids_and_outlook(
                 "en": "5-4 Contract / Illusion Yoga", "hi": "5-4 बुध-राहु भ्रम योग", "gu": "5-4 બુધ-રાહુ ભ્રમ યોગ",
 
                 "kn": '5-4 ಒಪ್ಪಂದ / ಭ್ರಮೆ ಯೋಗ',
-                "mr": '5-4 करार / भ्रम योग'}, {
+                "mr": '5-4 करार / भ्रम योग',
+                "ta": '5-4 ஒப்பந்தம் / மாயை யோகா',
+                "te": '5-4 ఒప్పందం / భ్రమ యోగా',
+                "bn": '5-4 Contract / Illusion Yoga',
+                "ml": '5-4 Contract / Illusion Yoga',
+                "pa": '5-4 Contract / Illusion Yoga'}, {
 
 
 
@@ -3597,7 +3837,12 @@ def calculate_nine_year_grids_and_outlook(
                 "gu": "બુધ-રાહુ યોગમાં કરારો ધ્યાનથી વાંચવા અને શોર્ટકટ રોકાણથી બચવું.",
 
                 "kn": 'ಬುಧ-ರಾಹು ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆಗೆ ಎರಡು ಬಾರಿ ಪರಿಶೀಲಿಸುವ ಒಪ್ಪಂದಗಳು, ಡಿಜಿಟಲ್ ಭದ್ರತೆ ಮತ್ತು ತ್ವರಿತವಾಗಿ ಶ್ರೀಮಂತರಾಗುವುದನ್ನು ತಪ್ಪಿಸುವ ಅಗತ್ಯವಿದೆ.',
-                "mr": 'बुध-राहू सक्रियतेसाठी करारांची दुहेरी-तपासणी, डिजिटल सुरक्षितता आणि द्रुत-श्रीमंत-सापळे टाळणे आवश्यक आहे.'}),
+                "mr": 'बुध-राहू सक्रियतेसाठी करारांची दुहेरी-तपासणी, डिजिटल सुरक्षितता आणि द्रुत-श्रीमंत-सापळे टाळणे आवश्यक आहे.',
+                "ta": 'புதன்-ராகு செயல்பாட்டிற்கு இருமுறை சரிபார்ப்பு ஒப்பந்தங்கள், டிஜிட்டல் பாதுகாப்பு மற்றும் விரைவான பணக்காரர் பொறிகளைத் தவிர்க்க வேண்டும்.',
+                "te": 'బుధుడు-రాహువు సక్రియం కావడానికి ఒప్పందాలను ఒకటికి రెండుసార్లు తనిఖీ చేయడం, డిజిటల్ భద్రత మరియు త్వరగా ధనవంతులయ్యే ఉచ్చులను నివారించడం అవసరం.',
+                "bn": 'Mercury-Rahu activation requires double-checking contracts, digital security, and avoiding get-rich-quick traps.',
+                "ml": 'Mercury-Rahu activation requires double-checking contracts, digital security, and avoiding get-rich-quick traps.',
+                "pa": 'Mercury-Rahu activation requires double-checking contracts, digital security, and avoiding get-rich-quick traps.'}),
 
 
 
@@ -3621,7 +3866,7 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-                lvl = {"en": "Strong Impact", "hi": "प्रबल प्रभाव", "gu": "પ્રબળ પ્રભાવ", "kn": 'ಬಲವಾದ ಪರಿಣಾಮ', "mr": 'मजबूत प्रभाव'}[lang]
+                lvl = {"en": "Strong Impact", "hi": "प्रबल प्रभाव", "gu": "પ્રબળ પ્રભાવ", "kn": 'ಬಲವಾದ ಪರಿಣಾಮ', "mr": 'मजबूत प्रभाव', "ta": 'வலுவான தாக்கம்', "te": 'బలమైన ప్రభావం', "bn": 'Strong Impact', "ml": 'Strong Impact', "pa": 'Strong Impact'}[lang]
 
 
 
@@ -3640,7 +3885,12 @@ def calculate_nine_year_grids_and_outlook(
                     "gu": f" (કુલ પાવર: {tot_p}% — આ વર્ષે જીવન પર પ્રબળ અસર.)",
 
                     "kn": f"(ಸಂಯೋಜಿತ ಶಕ್ತಿ: {tot_p} % - ಈ ವರ್ಷ ಜೀವನದ ಮೇಲೆ ಬಲವಾದ ಪರಿಣಾಮ.)",
-                    "mr": f"(एकत्रित शक्ती: {tot_p} % — या वर्षी जीवनावर जोरदार प्रभाव.)"
+                    "mr": f"(एकत्रित शक्ती: {tot_p} % — या वर्षी जीवनावर जोरदार प्रभाव.)",
+                    "ta": f"(ஒருங்கிணைந்த சக்தி: {tot_p} % - இந்த ஆண்டு வாழ்க்கையில் வலுவான தாக்கம்.)",
+                    "te": f"(కంబైన్డ్ పవర్: {tot_p} % — ఈ సంవత్సరం జీవితంపై బలమైన ప్రభావం.)",
+                    "bn": f"(সম্মিলিত শক্তি: {tot_p} % — এই বছর জীবনের উপর শক্তিশালী প্রভাব।)",
+                    "ml": f"(Combined Power: {tot_p} % — Strong Impact on life this year.)",
+                    "pa": f"(Combined Power: {tot_p} % — Strong Impact on life this year.)"
 
 
 
@@ -3652,7 +3902,7 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-                lvl = {"en": "Moderate Impact", "hi": "मध्यम प्रभाव", "gu": "મધ્યમ પ્રભાવ", "kn": 'ಮಧ್ಯಮ ಪರಿಣಾಮ', "mr": 'मध्यम प्रभाव'}[lang]
+                lvl = {"en": "Moderate Impact", "hi": "मध्यम प्रभाव", "gu": "મધ્યમ પ્રભાવ", "kn": 'ಮಧ್ಯಮ ಪರಿಣಾಮ', "mr": 'मध्यम प्रभाव', "ta": 'மிதமான தாக்கம்', "te": 'మితమైన ప్రభావం', "bn": 'Moderate Impact', "ml": 'Moderate Impact', "pa": 'Moderate Impact'}[lang]
 
 
 
@@ -3671,7 +3921,12 @@ def calculate_nine_year_grids_and_outlook(
                     "gu": f" (કુલ પાવર: {tot_p}% — આ વર્ષે મધ્યમ અસર.)",
 
                     "kn": f"(ಸಂಯೋಜಿತ ಶಕ್ತಿ: {tot_p} % - ಈ ವರ್ಷ ಮಧ್ಯಮ ಪರಿಣಾಮ.)",
-                    "mr": f"(एकत्रित शक्ती: {tot_p} % — या वर्षी मध्यम प्रभाव.)"
+                    "mr": f"(एकत्रित शक्ती: {tot_p} % — या वर्षी मध्यम प्रभाव.)",
+                    "ta": f"(ஒருங்கிணைந்த சக்தி: {tot_p} % - இந்த ஆண்டு மிதமான தாக்கம்.)",
+                    "te": f"(కంబైన్డ్ పవర్: {tot_p} % — ఈ సంవత్సరం మితమైన ప్రభావం.)",
+                    "bn": f"(সম্মিলিত শক্তি: {tot_p} % — এই বছর মাঝারি প্রভাব৷)",
+                    "ml": f"(Combined Power: {tot_p} % — Moderate Impact this year.)",
+                    "pa": f"(Combined Power: {tot_p} % — Moderate Impact this year.)"
 
 
 
@@ -3683,7 +3938,7 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-                lvl = {"en": "Mild / Low Impact", "hi": "हल्का प्रभाव", "gu": "હળવો પ્રભાવ", "kn": 'ಸೌಮ್ಯ / ಕಡಿಮೆ ಪರಿಣಾಮ', "mr": 'सौम्य / कमी प्रभाव'}[lang]
+                lvl = {"en": "Mild / Low Impact", "hi": "हल्का प्रभाव", "gu": "હળવો પ્રભાવ", "kn": 'ಸೌಮ್ಯ / ಕಡಿಮೆ ಪರಿಣಾಮ', "mr": 'सौम्य / कमी प्रभाव', "ta": 'லேசான / குறைந்த தாக்கம்', "te": 'తేలికపాటి / తక్కువ ప్రభావం', "bn": 'Mild / Low Impact', "ml": 'Mild / Low Impact', "pa": 'Mild / Low Impact'}[lang]
 
 
 
@@ -3702,7 +3957,12 @@ def calculate_nine_year_grids_and_outlook(
                     "gu": f" (કુલ પાવર: {tot_p}% — હળવી અસર કારણ કે તેમાં મૂળાંક/ભાગ્યાંક નથી.)",
 
                     "kn": f"(ಸಂಯೋಜಿತ ಶಕ್ತಿ: {tot_p} % - ಸೌಮ್ಯ / ಕಡಿಮೆ ಪರಿಣಾಮ ಏಕೆಂದರೆ ಎರಡೂ ಸಂಖ್ಯೆಗಳು ರೂಟ್/ಡೆಸ್ಟಿನಿ ಅಲ್ಲ.)",
-                    "mr": f"(एकत्रित शक्ती: {tot_p} % — सौम्य/कमी प्रभाव कारण दोन्हीही संख्या रूट/डेस्टिनी नाही.)"
+                    "mr": f"(एकत्रित शक्ती: {tot_p} % — सौम्य/कमी प्रभाव कारण दोन्हीही संख्या रूट/डेस्टिनी नाही.)",
+                    "ta": f"(ஒருங்கிணைந்த சக்தி: {tot_p} % — லேசான / குறைந்த தாக்கம், ஏனெனில் எந்த எண்ணும் ரூட்/டெஸ்டினி அல்ல.)",
+                    "te": f"(కంబైన్డ్ పవర్: {tot_p} % — తేలికపాటి / తక్కువ ప్రభావం ఎందుకంటే ఏ సంఖ్య రూట్/డెస్టినీ కాదు.)",
+                    "bn": f"(Combined Power: {tot_p} % — Mild / Low Impact because neither number is Root/Destiny.)",
+                    "ml": f"(Combined Power: {tot_p} % — Mild / Low Impact because neither number is Root/Destiny.)",
+                    "pa": f"(Combined Power: {tot_p} % — Mild / Low Impact because neither number is Root/Destiny.)"
 
 
 
@@ -3766,11 +4026,11 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-                    "title": {"en": "6-2 Emotional Sensitivity (222+)", "hi": "6-2 भावनात्मक संवेदनशीलता", "gu": "6-2 ભાવનાત્મક સંવેદનશીલતા", "kn": '6-2 ಭಾವನಾತ್ಮಕ ಸೂಕ್ಷ್ಮತೆ (222+)', "mr": '६-२ भावनिक संवेदनशीलता (२२२+)'}[lang],
+                    "title": {"en": "6-2 Emotional Sensitivity (222+)", "hi": "6-2 भावनात्मक संवेदनशीलता", "gu": "6-2 ભાવનાત્મક સંવેદનશીલતા", "kn": '6-2 ಭಾವನಾತ್ಮಕ ಸೂಕ್ಷ್ಮತೆ (222+)', "mr": '६-२ भावनिक संवेदनशीलता (२२२+)', "ta": '6-2 உணர்ச்சி உணர்திறன் (222+)', "te": '6-2 Emotional Sensitivity (222+)', "bn": '6-2 Emotional Sensitivity (222+)', "ml": '6-2 Emotional Sensitivity (222+)', "pa": '6-2 Emotional Sensitivity (222+)'}[lang],
 
 
 
-                    "desc": {"en": "Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.", "hi": "शुक्र + अधिक चंद्र (222+) से भावनात्मक अस्थिरता और घरेलू संवेदनशीलता बढ़ सकती है।", "gu": "શુક્ર + વધુ ચંદ્ર (222+) થી ભાવનાત્મક અસ્થિરતા અને ઘરેલું સંવેદનશીલતા વધી શકે છે.", "kn": 'ಶುಕ್ರ + ಓವರ್\u200cಲೋಡ್ ಮಾಡಿದ ಚಂದ್ರ (222+) ಭಾವನಾತ್ಮಕ ಅತಿಯಾದ ಬಾಂಧವ್ಯ, ಚಿತ್ತಸ್ಥಿತಿ ಅಥವಾ ದೇಶೀಯ ಘರ್ಷಣೆಗೆ ಕಾರಣವಾಗಬಹುದು.', "mr": 'शुक्र + अतिभारित चंद्र (222+) भावनिक अति-संलग्नता, मूडनेस किंवा घरगुती घर्षण होऊ शकते.'}[lang] + ynote,
+                    "desc": {"en": "Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.", "hi": "शुक्र + अधिक चंद्र (222+) से भावनात्मक अस्थिरता और घरेलू संवेदनशीलता बढ़ सकती है।", "gu": "શુક્ર + વધુ ચંદ્ર (222+) થી ભાવનાત્મક અસ્થિરતા અને ઘરેલું સંવેદનશીલતા વધી શકે છે.", "kn": 'ಶುಕ್ರ + ಓವರ್\u200cಲೋಡ್ ಮಾಡಿದ ಚಂದ್ರ (222+) ಭಾವನಾತ್ಮಕ ಅತಿಯಾದ ಬಾಂಧವ್ಯ, ಚಿತ್ತಸ್ಥಿತಿ ಅಥವಾ ದೇಶೀಯ ಘರ್ಷಣೆಗೆ ಕಾರಣವಾಗಬಹುದು.', "mr": 'शुक्र + अतिभारित चंद्र (222+) भावनिक अति-संलग्नता, मूडनेस किंवा घरगुती घर्षण होऊ शकते.', "ta": 'வீனஸ் + ஓவர்லோட் சந்திரன் (222+) உணர்ச்சி மிகுந்த பற்றுதல், மனநிலை அல்லது உள்நாட்டு உராய்வை ஏற்படுத்தலாம்.', "te": 'Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.', "bn": 'Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.', "ml": 'Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.', "pa": 'Venus + overloaded Moon (222+) can cause emotional over-attachment, moodiness, or domestic friction.'}[lang] + ynote,
 
 
 
@@ -3838,11 +4098,11 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-                    "title": {"en": f"Amplified {str(n)*comb_counts[n]} Energy", "hi": f"तीव्र {str(n)*comb_counts[n]} प्रभाव", "gu": f"તીવ્ર {str(n)*comb_counts[n]} પ્રભાવ", "kn": f"ವರ್ಧಿತ {str(n)*comb_counts[n]} ಶಕ್ತಿ", "mr": f"विस्तारित {str(n)*comb_counts[n]} ऊर्जा"}[lang],
+                    "title": {"en": f"Amplified {str(n)*comb_counts[n]} Energy", "hi": f"तीव्र {str(n)*comb_counts[n]} प्रभाव", "gu": f"તીવ્ર {str(n)*comb_counts[n]} પ્રભાવ", "kn": f"ವರ್ಧಿತ {str(n)*comb_counts[n]} ಶಕ್ತಿ", "mr": f"विस्तारित {str(n)*comb_counts[n]} ऊर्जा", "ta": f"பெருக்கப்பட்ட {str(n)*comb_counts[n]} ஆற்றல்", "te": f"విస్తరించిన {str(n)*comb_counts[n]} శక్తి", "bn": f"Amplified {str(n)*comb_counts[n]} Energy", "ml": f"Amplified {str(n)*comb_counts[n]} Energy", "pa": f"Amplified {str(n)*comb_counts[n]} Energy"}[lang],
 
 
 
-                    "desc": {"en": f"MD/AD pushes Number {n} ({PLANET_INFO[n][lang]['planet']}) to {comb_counts[n]}x repetition — avoid excess of this planet's traits.", "hi": f"MD/AD से अंक {n} की {comb_counts[n]} बार आवृत्ति — संतुलन बनाए रखें।", "gu": f"MD/AD થી અંક {n} ની {comb_counts[n]} વખત આવૃત્તિ — સંતુલન જાળવવું.", "kn": f"MD/AD ಸಂಖ್ಯೆ {n} ( {PLANET_INFO[n][lang]['planet']} ) ಅನ್ನು {comb_counts[n]} x ಪುನರಾವರ್ತನೆಗೆ ತಳ್ಳುತ್ತದೆ - ಈ ಗ್ರಹದ ಗುಣಲಕ್ಷಣಗಳ ಹೆಚ್ಚಿನದನ್ನು ತಪ್ಪಿಸಿ.", "mr": f"MD/AD संख्या {n} ( {PLANET_INFO[n][lang]['planet']} ) ला {comb_counts[n]} x पुनरावृत्तीवर ढकलते — या ग्रहाच्या वैशिष्ट्यांचा जास्त प्रमाणात वापर टाळा."}[lang] + ynote,
+                    "desc": {"en": f"MD/AD pushes Number {n} ({PLANET_INFO[n][lang]['planet']}) to {comb_counts[n]}x repetition — avoid excess of this planet's traits.", "hi": f"MD/AD से अंक {n} की {comb_counts[n]} बार आवृत्ति — संतुलन बनाए रखें।", "gu": f"MD/AD થી અંક {n} ની {comb_counts[n]} વખત આવૃત્તિ — સંતુલન જાળવવું.", "kn": f"MD/AD ಸಂಖ್ಯೆ {n} ( {PLANET_INFO[n][lang]['planet']} ) ಅನ್ನು {comb_counts[n]} x ಪುನರಾವರ್ತನೆಗೆ ತಳ್ಳುತ್ತದೆ - ಈ ಗ್ರಹದ ಗುಣಲಕ್ಷಣಗಳ ಹೆಚ್ಚಿನದನ್ನು ತಪ್ಪಿಸಿ.", "mr": f"MD/AD संख्या {n} ( {PLANET_INFO[n][lang]['planet']} ) ला {comb_counts[n]} x पुनरावृत्तीवर ढकलते — या ग्रहाच्या वैशिष्ट्यांचा जास्त प्रमाणात वापर टाळा.", "ta": f"MD/AD ஆனது {n} ( {PLANET_INFO[n][lang]['planet']} ) எண்ணை {comb_counts[n]} x மீண்டும் மீண்டும் மாற்றுகிறது - இந்த கிரகத்தின் பண்புகளை அதிகமாக தவிர்க்கவும்.", "te": f"MD/AD సంఖ్యను {n} ( {PLANET_INFO[n][lang]['planet']} ) నుండి {comb_counts[n]} x పునరావృతానికి నెట్టివేస్తుంది — ఈ గ్రహం యొక్క అదనపు లక్షణాలను నివారించండి.", "bn": f"MD/AD pushes Number {n} ( {PLANET_INFO[n][lang]['planet']} ) to {comb_counts[n]} x repetition — avoid excess of this planet's traits.", "ml": f"MD/AD pushes Number {n} ( {PLANET_INFO[n][lang]['planet']} ) to {comb_counts[n]} x repetition — avoid excess of this planet's traits.", "pa": f"MD/AD pushes Number {n} ( {PLANET_INFO[n][lang]['planet']} ) to {comb_counts[n]} x repetition — avoid excess of this planet's traits."}[lang] + ynote,
 
 
 
@@ -3882,39 +4142,39 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-            1: {"en": "Leadership/Career", "hi": "नेतृत्व/करियर", "gu": "નેતૃત્વ/કરિયર", "kn": 'ನಾಯಕತ್ವ/ವೃತ್ತಿ', "mr": 'नेतृत्व/करिअर'},
+            1: {"en": "Leadership/Career", "hi": "नेतृत्व/करियर", "gu": "નેતૃત્વ/કરિયર", "kn": 'ನಾಯಕತ್ವ/ವೃತ್ತಿ', "mr": 'नेतृत्व/करिअर', "ta": 'தலைமைத்துவம்/தொழில்', "te": 'నాయకత్వం/కెరీర్', "bn": 'নেতৃত্ব/ক্যারিয়ার', "ml": 'Leadership/Career', "pa": 'Leadership/Career'},
 
 
 
-            2: {"en": "Peace/Intuition", "hi": "शांति/संबंध", "gu": "શાંતિ/સંબંધ", "kn": 'ಶಾಂತಿ / ಅಂತಃಪ್ರಜ್ಞೆ', "mr": 'शांतता/अंतर्ज्ञान'},
+            2: {"en": "Peace/Intuition", "hi": "शांति/संबंध", "gu": "શાંતિ/સંબંધ", "kn": 'ಶಾಂತಿ / ಅಂತಃಪ್ರಜ್ಞೆ', "mr": 'शांतता/अंतर्ज्ञान', "ta": 'அமைதி/உள்ளுணர்வு', "te": 'శాంతి / అంతర్ దృష్టి', "bn": 'Peace/Intuition', "ml": 'Peace/Intuition', "pa": 'Peace/Intuition'},
 
 
 
-            3: {"en": "Wisdom/Growth", "hi": "ज्ञान/वृद्धि", "gu": "જ્ઞાન/વૃદ્ધિ", "kn": 'ಬುದ್ಧಿವಂತಿಕೆ/ಬೆಳವಣಿಗೆ', "mr": 'शहाणपण/वाढ'},
+            3: {"en": "Wisdom/Growth", "hi": "ज्ञान/वृद्धि", "gu": "જ્ઞાન/વૃદ્ધિ", "kn": 'ಬುದ್ಧಿವಂತಿಕೆ/ಬೆಳವಣಿಗೆ', "mr": 'शहाणपण/वाढ', "ta": 'ஞானம்/வளர்ச்சி', "te": 'Wisdom/Growth', "bn": 'Wisdom/Growth', "ml": 'Wisdom/Growth', "pa": 'Wisdom/Growth'},
 
 
 
-            4: {"en": "Hard Work/Tech", "hi": "मेहनत/तकनीक", "gu": "મહેનત/ટેકનિક", "kn": 'ಹಾರ್ಡ್ ವರ್ಕ್/ಟೆಕ್', "mr": 'कठोर परिश्रम/टेक'},
+            4: {"en": "Hard Work/Tech", "hi": "मेहनत/तकनीक", "gu": "મહેનત/ટેકનિક", "kn": 'ಹಾರ್ಡ್ ವರ್ಕ್/ಟೆಕ್', "mr": 'कठोर परिश्रम/टेक', "ta": 'கடின உழைப்பு/தொழில்நுட்பம்', "te": 'హార్డ్ వర్క్/టెక్', "bn": 'Hard Work/Tech', "ml": 'Hard Work/Tech', "pa": 'Hard Work/Tech'},
 
 
 
-            5: {"en": "Business/Cashflow", "hi": "व्यापार/धन", "gu": "વેપાર/ધન", "kn": 'ವ್ಯಾಪಾರ/ನಗದು ಹರಿವು', "mr": 'व्यवसाय/रोख प्रवाह'},
+            5: {"en": "Business/Cashflow", "hi": "व्यापार/धन", "gu": "વેપાર/ધન", "kn": 'ವ್ಯಾಪಾರ/ನಗದು ಹರಿವು', "mr": 'व्यवसाय/रोख प्रवाह', "ta": 'வணிகம்/பணப்புழக்கம்', "te": 'వ్యాపారం/నగదు ప్రవాహం', "bn": 'ব্যবসা/নগদ প্রবাহ', "ml": 'Business/Cashflow', "pa": 'Business/Cashflow'},
 
 
 
-            6: {"en": "Luxury/Family", "hi": "सुख/परिवार", "gu": "સુખ/પરિવાર", "kn": 'ಐಷಾರಾಮಿ/ಕುಟುಂಬ', "mr": 'लक्झरी/कुटुंब'},
+            6: {"en": "Luxury/Family", "hi": "सुख/परिवार", "gu": "સુખ/પરિવાર", "kn": 'ಐಷಾರಾಮಿ/ಕುಟುಂಬ', "mr": 'लक्झरी/कुटुंब', "ta": 'ஆடம்பர/குடும்பம்', "te": 'లగ్జరీ/కుటుంబం', "bn": 'Luxury/Family', "ml": 'Luxury/Family', "pa": 'Luxury/Family'},
 
 
 
-            7: {"en": "Spiritual/Research", "hi": "अध्यात्म/शोध", "gu": "અધ્યાત્મ/સંશોધન", "kn": 'ಆಧ್ಯಾತ್ಮಿಕ/ಸಂಶೋಧನೆ', "mr": 'अध्यात्मिक/संशोधन'},
+            7: {"en": "Spiritual/Research", "hi": "अध्यात्म/शोध", "gu": "અધ્યાત્મ/સંશોધન", "kn": 'ಆಧ್ಯಾತ್ಮಿಕ/ಸಂಶೋಧನೆ', "mr": 'अध्यात्मिक/संशोधन', "ta": 'ஆன்மீகம்/ஆராய்ச்சி', "te": 'ఆధ్యాత్మికం/పరిశోధన', "bn": 'Spiritual/Research', "ml": 'Spiritual/Research', "pa": 'Spiritual/Research'},
 
 
 
-            8: {"en": "Assets/Authority", "hi": "संपत्ति/अधिकार", "gu": "મિલકત/સત્તા", "kn": 'ಸ್ವತ್ತುಗಳು/ಪ್ರಾಧಿಕಾರ', "mr": 'मालमत्ता/अधिकारी'},
+            8: {"en": "Assets/Authority", "hi": "संपत्ति/अधिकार", "gu": "મિલકત/સત્તા", "kn": 'ಸ್ವತ್ತುಗಳು/ಪ್ರಾಧಿಕಾರ', "mr": 'मालमत्ता/अधिकारी', "ta": 'சொத்துக்கள்/அதிகாரம்', "te": 'ఆస్తులు/అధికారం', "bn": 'Assets/Authority', "ml": 'Assets/Authority', "pa": 'Assets/Authority'},
 
 
 
-            9: {"en": "Courage/Action", "hi": "साहस/ऊर्जा", "gu": "સાહસ/ઊર્જા", "kn": 'ಧೈರ್ಯ/ಆಕ್ಷನ್', "mr": 'धैर्य/कृती'},
+            9: {"en": "Courage/Action", "hi": "साहस/ऊर्जा", "gu": "સાહસ/ઊર્જા", "kn": 'ಧೈರ್ಯ/ಆಕ್ಷನ್', "mr": 'धैर्य/कृती', "ta": 'தைரியம்/செயல்', "te": 'ధైర్యం/చర్య', "bn": 'Courage/Action', "ml": 'Courage/Action', "pa": 'Courage/Action'},
 
 
 
@@ -3926,39 +4186,39 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-            1: {"en": "Ego/Overwork", "hi": "अहंकार/तनाव", "gu": "અહંકાર/તણાવ", "kn": 'ಅಹಂ / ಅತಿಯಾದ ಕೆಲಸ', "mr": 'अहंकार / जास्त काम'},
+            1: {"en": "Ego/Overwork", "hi": "अहंकार/तनाव", "gu": "અહંકાર/તણાવ", "kn": 'ಅಹಂ / ಅತಿಯಾದ ಕೆಲಸ', "mr": 'अहंकार / जास्त काम', "ta": 'ஈகோ/அதிக வேலை', "te": 'అహం/అధిక పని', "bn": 'অহংকার/অতিরিক্ত কাজ', "ml": 'Ego/Overwork', "pa": 'Ego/Overwork'},
 
 
 
-            2: {"en": "Mood/Overthinking", "hi": "भावनात्मक उतार", "gu": "ભાવનાત્મક તણાવ", "kn": 'ಮೂಡ್ / ಅತಿಯಾಗಿ ಯೋಚಿಸುವುದು', "mr": 'मूड/अतिविचार'},
+            2: {"en": "Mood/Overthinking", "hi": "भावनात्मक उतार", "gu": "ભાવનાત્મક તણાવ", "kn": 'ಮೂಡ್ / ಅತಿಯಾಗಿ ಯೋಚಿಸುವುದು', "mr": 'मूड/अतिविचार', "ta": 'மனநிலை/அதிக சிந்தனை', "te": 'మూడ్/అతిగా ఆలోచించడం', "bn": 'মেজাজ/অতিরিক্ত চিন্তা', "ml": 'Mood/Overthinking', "pa": 'Mood/Overthinking'},
 
 
 
-            3: {"en": "Overspending/Ego", "hi": "अतिव्यय/दिखावा", "gu": "વધુ ખર્ચ", "kn": 'ಅತಿಯಾದ ಖರ್ಚು/ಅಹಂಕಾರ', "mr": 'जादा खर्च/अहंकार'},
+            3: {"en": "Overspending/Ego", "hi": "अतिव्यय/दिखावा", "gu": "વધુ ખર્ચ", "kn": 'ಅತಿಯಾದ ಖರ್ಚು/ಅಹಂಕಾರ', "mr": 'जादा खर्च/अहंकार', "ta": 'அதிக செலவு/ஈகோ', "te": 'అతిగా ఖర్చు చేయడం/అహం', "bn": 'Overspending/Ego', "ml": 'Overspending/Ego', "pa": 'Overspending/Ego'},
 
 
 
-            4: {"en": "Sudden Hurdles", "hi": "अचानक बाधा", "gu": "અચાનક અવરોધ", "kn": 'ಹಠಾತ್ ಅಡಚಣೆಗಳು', "mr": 'अचानक अडथळे'},
+            4: {"en": "Sudden Hurdles", "hi": "अचानक बाधा", "gu": "અચાનક અવરોધ", "kn": 'ಹಠಾತ್ ಅಡಚಣೆಗಳು', "mr": 'अचानक अडथळे', "ta": 'திடீர் தடைகள்', "te": 'ఆకస్మిక అడ్డంకులు', "bn": 'আকস্মিক বাধা', "ml": 'Sudden Hurdles', "pa": 'Sudden Hurdles'},
 
 
 
-            5: {"en": "Restlessness", "hi": "अस्थिरता", "gu": "અસ્થિરતા", "kn": 'ಚಡಪಡಿಕೆ', "mr": 'अस्वस्थता'},
+            5: {"en": "Restlessness", "hi": "अस्थिरता", "gu": "અસ્થિરતા", "kn": 'ಚಡಪಡಿಕೆ', "mr": 'अस्वस्थता', "ta": 'அமைதியின்மை', "te": 'అశాంతి', "bn": 'Restlessness', "ml": 'Restlessness', "pa": 'Restlessness'},
 
 
 
-            6: {"en": "Domestic Friction", "hi": "घरेलू मतभेद", "gu": "ઘરેલું મતભેદ", "kn": 'ದೇಶೀಯ ಘರ್ಷಣೆ', "mr": 'घरगुती घर्षण'},
+            6: {"en": "Domestic Friction", "hi": "घरेलू मतभेद", "gu": "ઘરેલું મતભેદ", "kn": 'ದೇಶೀಯ ಘರ್ಷಣೆ', "mr": 'घरगुती घर्षण', "ta": 'உள்நாட்டு உராய்வு', "te": 'దేశీయ ఘర్షణ', "bn": 'Domestic Friction', "ml": 'Domestic Friction', "pa": 'Domestic Friction'},
 
 
 
-            7: {"en": "Isolation/Doubt", "hi": "भ्रम/एकांत", "gu": "ભ્રમ/ચિંતા", "kn": 'ಪ್ರತ್ಯೇಕತೆ/ಅನುಮಾನ', "mr": 'अलगाव/शंका'},
+            7: {"en": "Isolation/Doubt", "hi": "भ्रम/एकांत", "gu": "ભ્રમ/ચિંતા", "kn": 'ಪ್ರತ್ಯೇಕತೆ/ಅನುಮಾನ', "mr": 'अलगाव/शंका', "ta": 'தனிமைப்படுத்தல்/சந்தேகம்', "te": 'ఐసోలేషన్/అనుమానం', "bn": 'Isolation/Doubt', "ml": 'Isolation/Doubt', "pa": 'Isolation/Doubt'},
 
 
 
-            8: {"en": "Delays/Pressure", "hi": "देरी/दबाव", "gu": "વિલંબ/દબાણ", "kn": 'ವಿಳಂಬಗಳು/ಒತ್ತಡ', "mr": 'विलंब/दबाव'},
+            8: {"en": "Delays/Pressure", "hi": "देरी/दबाव", "gu": "વિલંબ/દબાણ", "kn": 'ವಿಳಂಬಗಳು/ಒತ್ತಡ', "mr": 'विलंब/दबाव', "ta": 'தாமதங்கள்/அழுத்தம்', "te": 'Delays/Pressure', "bn": 'Delays/Pressure', "ml": 'Delays/Pressure', "pa": 'Delays/Pressure'},
 
 
 
-            9: {"en": "Anger/Disputes", "hi": "क्रोध/विवाद", "gu": "ગુસ્સો/વિવાદ", "kn": 'ಕೋಪ/ವಿವಾದಗಳು', "mr": 'राग/विवाद'},
+            9: {"en": "Anger/Disputes", "hi": "क्रोध/विवाद", "gu": "ગુસ્સો/વિવાદ", "kn": 'ಕೋಪ/ವಿವಾದಗಳು', "mr": 'राग/विवाद', "ta": 'கோபம்/சச்சரவுகள்', "te": 'కోపం/వివాదాలు', "bn": 'রাগ/বিবাদ', "ml": 'Anger/Disputes', "pa": 'Anger/Disputes'},
 
 
 
@@ -3990,7 +4250,7 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-            good_tags.append({"en": "Property", "hi": "संपत्ति", "gu": "મિલકત", "kn": 'ಆಸ್ತಿ', "mr": 'मालमत्ता'}[lang])
+            good_tags.append({"en": "Property", "hi": "संपत्ति", "gu": "મિલકત", "kn": 'ಆಸ್ತಿ', "mr": 'मालमत्ता', "ta": 'சொத்து', "te": 'ఆస్తి', "bn": 'Property', "ml": 'Property', "pa": 'Property'}[lang])
 
 
 
@@ -3998,11 +4258,11 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-            good_tags.append({"en": "Travel", "hi": "यात्रा", "gu": "પ્રવાસ", "kn": 'ಪ್ರಯಾಣ', "mr": 'प्रवास'}[lang])
+            good_tags.append({"en": "Travel", "hi": "यात्रा", "gu": "પ્રવાસ", "kn": 'ಪ್ರಯಾಣ', "mr": 'प्रवास', "ta": 'பயணம்', "te": 'ప్రయాణం', "bn": 'Travel', "ml": 'Travel', "pa": 'Travel'}[lang])
 
 
 
-        good_summary = ", ".join(good_tags[:3]) if good_tags else {"en": "Neutral transit — focus on routine", "hi": "सामान्य गोचर वर्ष", "gu": "સામાન્ય ગોચર વર્ષ", "kn": 'ತಟಸ್ಥ ಸಾರಿಗೆ - ದಿನಚರಿಯ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಿ', "mr": 'तटस्थ पारगमन - नित्यक्रमावर लक्ष केंद्रित करा'}[lang]
+        good_summary = ", ".join(good_tags[:3]) if good_tags else {"en": "Neutral transit — focus on routine", "hi": "सामान्य गोचर वर्ष", "gu": "સામાન્ય ગોચર વર્ષ", "kn": 'ತಟಸ್ಥ ಸಾರಿಗೆ - ದಿನಚರಿಯ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಿ', "mr": 'तटस्थ पारगमन - नित्यक्रमावर लक्ष केंद्रित करा', "ta": 'நடுநிலை போக்குவரத்து — வழக்கமான கவனம்', "te": 'తటస్థ రవాణా — దినచర్యపై దృష్టి పెట్టండి', "bn": 'Neutral transit — focus on routine', "ml": 'Neutral transit — focus on routine', "pa": 'Neutral transit — focus on routine'}[lang]
 
 
 
@@ -4030,7 +4290,7 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-            bad_tags.append({"en": "Disputes", "hi": "विवाद", "gu": "વિવાદ", "kn": 'ವಿವಾದಗಳು', "mr": 'वाद'}[lang])
+            bad_tags.append({"en": "Disputes", "hi": "विवाद", "gu": "વિવાદ", "kn": 'ವಿವಾದಗಳು', "mr": 'वाद', "ta": 'சர்ச்சைகள்', "te": 'వివాదాలు', "bn": 'Disputes', "ml": 'Disputes', "pa": 'Disputes'}[lang])
 
 
 
@@ -4038,11 +4298,11 @@ def calculate_nine_year_grids_and_outlook(
 
 
 
-            bad_tags.append({"en": f"Health ({health[1]})", "hi": f"स्वास्थ्य ({health[1]})", "gu": f"સ્વાસ્થ્ય ({health[1]})", "kn": f"ಆರೋಗ್ಯ ( {health[1]} )", "mr": f"आरोग्य ( {health[1]} )"}[lang])
+            bad_tags.append({"en": f"Health ({health[1]})", "hi": f"स्वास्थ्य ({health[1]})", "gu": f"સ્વાસ્થ્ય ({health[1]})", "kn": f"ಆರೋಗ್ಯ ( {health[1]} )", "mr": f"आरोग्य ( {health[1]} )", "ta": f"உடல்நலம் ( {health[1]} )", "te": f"ఆరోగ్యం ( {health[1]} )", "bn": f"Health ( {health[1]} )", "ml": f"Health ( {health[1]} )", "pa": f"Health ( {health[1]} )"}[lang])
 
 
 
-        bad_summary = ", ".join(bad_tags[:3]) if bad_tags else {"en": "Smooth & balanced MD/AD", "hi": "संतुलित एवं शांत MD/AD", "gu": "સંતુલિત અને શાંત MD/AD", "kn": 'ಸ್ಮೂತ್ ಮತ್ತು ಸಮತೋಲಿತ MD/AD', "mr": 'गुळगुळीत आणि संतुलित MD/AD'}[lang]
+        bad_summary = ", ".join(bad_tags[:3]) if bad_tags else {"en": "Smooth & balanced MD/AD", "hi": "संतुलित एवं शांत MD/AD", "gu": "સંતુલિત અને શાંત MD/AD", "kn": 'ಸ್ಮೂತ್ ಮತ್ತು ಸಮತೋಲಿತ MD/AD', "mr": 'गुळगुळीत आणि संतुलित MD/AD', "ta": 'மென்மையான மற்றும் சமநிலையான MD/AD', "te": 'స్మూత్ & బ్యాలెన్స్\u200cడ్ MD/AD', "bn": 'Smooth & balanced MD/AD', "ml": 'Smooth & balanced MD/AD', "pa": 'Smooth & balanced MD/AD'}[lang]
 
 
 
@@ -4201,7 +4461,12 @@ def detect_active_yogas(counts: Dict[int, int], vibrations: Dict[int, str], lang
             "gu": "સામ્રાજ્ય રાજયોગ (સર્વોચ્ચ ગ્રહીય કૃપા અને સત્તા)",
 
             "kn": 'ಇಂಪೀರಿಯಲ್ ರಾಜ್ ಯೋಗ್ (ಸರ್ವೋಚ್ಚ ಸಾರ್ವಭೌಮ ಅನುಗ್ರಹ)',
-            "mr": 'शाही राजयोग (सर्वोच्च सार्वभौम कृपा)'
+            "mr": 'शाही राजयोग (सर्वोच्च सार्वभौम कृपा)',
+            "ta": 'இம்பீரியல் ராஜ் யோக் (உச்ச இறையாண்மை)',
+            "te": 'ఇంపీరియల్ రాజ్ యోగ్ (సుప్రీం సార్వభౌమ దయ)',
+            "bn": 'Imperial Raj Yog (Supreme Sovereign Grace)',
+            "ml": 'Imperial Raj Yog (Supreme Sovereign Grace)',
+            "pa": 'Imperial Raj Yog (Supreme Sovereign Grace)'
 
 
 
@@ -4224,7 +4489,12 @@ def detect_active_yogas(counts: Dict[int, int], vibrations: Dict[int, str], lang
             "gu": "રાજયોગ સાર્વભૌમત્વ • સર્વોચ્ચ શુભતા",
 
             "kn": 'ಸಾಮ್ರಾಜ್ಯಶಾಹಿ ಸಾರ್ವಭೌಮತ್ವ • ಸರ್ವೋಚ್ಚ ಮಂಗಳಕರ',
-            "mr": 'शाही सार्वभौमत्व • सर्वोच्च शुभता'
+            "mr": 'शाही सार्वभौमत्व • सर्वोच्च शुभता',
+            "ta": 'ஏகாதிபத்திய இறையாண்மை • உச்ச சுபத்துவம்',
+            "te": 'సామ్రాజ్య సార్వభౌమాధికారం • సర్వోన్నతమైన శుభం',
+            "bn": 'সাম্রাজ্যিক সার্বভৌমত্ব • সর্বোচ্চ মঙ্গল',
+            "ml": 'Imperial Sovereignty • Supreme Auspiciousness',
+            "pa": 'Imperial Sovereignty • Supreme Auspiciousness'
 
 
 
@@ -4247,7 +4517,12 @@ def detect_active_yogas(counts: Dict[int, int], vibrations: Dict[int, str], lang
             "gu": "જન્મ કુંડળીમાં રાજયોગનું નિર્માણ જાતકને સમાજમાં ઉચ્ચ મોભો, વહીવટી સત્તા અને સાનુકૂળ દશાઓમાં ભવ્ય ઐશ્વર્ય તથા સંપત્તિ પ્રદાન કરે છે.",
 
             "kn": 'ಅಪರೂಪದ ಇಂಪೀರಿಯಲ್ ರಾಜ್ ಯೋಗ್ ಜೋಡಣೆಯು ಉನ್ನತ ಸಾಮಾಜಿಕ ಗೌರವ, ಮಣಿಯದ ಆಡಳಿತಾತ್ಮಕ ಅಧಿಕಾರ ಮತ್ತು ಅನುಕೂಲಕರ ದಶಾ ಚಕ್ರಗಳಲ್ಲಿ ಅಪಾರ ಐಷಾರಾಮಿಗಳನ್ನು ನೀಡುತ್ತದೆ.',
-            "mr": 'दुर्मिळ इम्पीरियल राज योग संरेखन उन्नत सामाजिक सन्मान, अथक प्रशासकीय अधिकार आणि अनुकूल दशा चक्रादरम्यान प्रचंड लक्झरी प्रदान करते.'
+            "mr": 'दुर्मिळ इम्पीरियल राज योग संरेखन उन्नत सामाजिक सन्मान, अथक प्रशासकीय अधिकार आणि अनुकूल दशा चक्रादरम्यान प्रचंड लक्झरी प्रदान करते.',
+            "ta": 'அரிய இம்பீரியல் ராஜ் யோக் சீரமைப்பு உயர்ந்த சமூக மரியாதை, வளைந்து கொடுக்காத நிர்வாக அதிகாரம் மற்றும் சாதகமான தசா சுழற்சிகளின் போது மகத்தான ஆடம்பரத்தை வழங்குகிறது.',
+            "te": 'అరుదైన ఇంపీరియల్ రాజ్ యోగ్ అలైన్\u200cమెంట్ అనుకూలమైన దశ చక్రాల సమయంలో ఉన్నతమైన సామాజిక గౌరవం, లొంగని పరిపాలనా అధికారం మరియు అపారమైన విలాసాలను మంజూరు చేస్తుంది.',
+            "bn": 'বিরল ইম্পেরিয়াল রাজ যোগ প্রান্তিককরণ উন্নত সামাজিক সম্মান, অদম্য প্রশাসনিক কর্তৃত্ব, এবং অনুকূল দশা চক্রের সময় প্রচুর বিলাসিতা প্রদান করে।',
+            "ml": 'Rare Imperial Raj Yog alignment grants elevated societal honor, unyielding administrative authority, and immense luxury during favorable Dasha cycles.',
+            "pa": 'Rare Imperial Raj Yog alignment grants elevated societal honor, unyielding administrative authority, and immense luxury during favorable Dasha cycles.'
 
 
 
@@ -5705,6 +5980,16 @@ def generate_life_predictions(
 
     elif lang == "mr":
         edu_desc = f"करिअर आणि व्यावसायिक दिशा नेहमीच डेस्टिनी नंबर {dn} द्वारे मार्गदर्शन केले जाते (कारण डेस्टिनी नंबर करिअर आणि फायनान्ससाठी कधीही नकारात्मक नसतो), तुमच्या रूट क्रमांक {bn} मानसिकतेद्वारे समर्थित. सर्वोत्तम संरेखित करिअर आणि व्यवसाय क्षेत्र: {edu_prof}"
+    elif lang == "ta":
+        edu_desc = f"Career & professional direction is always guided by Destiny Number {dn} (as Destiny Number is never negative for Career & Finance), supported by your Root Number {bn} mindset. Best aligned career & business fields: {edu_prof}"
+    elif lang == "te":
+        edu_desc = f"Career & professional direction is always guided by Destiny Number {dn} (as Destiny Number is never negative for Career & Finance), supported by your Root Number {bn} mindset. Best aligned career & business fields: {edu_prof}"
+    elif lang == "bn":
+        edu_desc = f"Career & professional direction is always guided by Destiny Number {dn} (as Destiny Number is never negative for Career & Finance), supported by your Root Number {bn} mindset. Best aligned career & business fields: {edu_prof}"
+    elif lang == "ml":
+        edu_desc = f"Career & professional direction is always guided by Destiny Number {dn} (as Destiny Number is never negative for Career & Finance), supported by your Root Number {bn} mindset. Best aligned career & business fields: {edu_prof}"
+    elif lang == "pa":
+        edu_desc = f"Career & professional direction is always guided by Destiny Number {dn} (as Destiny Number is never negative for Career & Finance), supported by your Root Number {bn} mindset. Best aligned career & business fields: {edu_prof}"
     else:
 
 
@@ -6103,6 +6388,16 @@ def generate_life_predictions(
 
     elif lang == "mr":
         rel_desc = 'जेव्हा अहंकार (-१) आणि अत्याधिक वर्कहोलिझम (-८) घरात जाणीवपूर्वक बाजूला ठेवला जातो तेव्हा घरगुती सुसंवाद वाढतो. मुक्त संवाद जोपासणे, तुमच्या जोडीदाराच्या भावनिक दृष्टीकोनाचे कौतुक करणे आणि शुक्राचा सन्मान करणे (6) परस्पर प्रेम आणि वैवाहिक दीर्घायुष्याचे रक्षण करते.'
+    elif lang == "ta":
+        rel_desc = "Domestic harmony thrives when ego assertions (-1) and excessive workaholism (-8) are consciously set aside at home. Cultivating open communication, appreciating your spouse's emotional perspective, and honoring Venus (6) safeguards mutual love and marital longevity."
+    elif lang == "te":
+        rel_desc = "Domestic harmony thrives when ego assertions (-1) and excessive workaholism (-8) are consciously set aside at home. Cultivating open communication, appreciating your spouse's emotional perspective, and honoring Venus (6) safeguards mutual love and marital longevity."
+    elif lang == "bn":
+        rel_desc = "Domestic harmony thrives when ego assertions (-1) and excessive workaholism (-8) are consciously set aside at home. Cultivating open communication, appreciating your spouse's emotional perspective, and honoring Venus (6) safeguards mutual love and marital longevity."
+    elif lang == "ml":
+        rel_desc = "Domestic harmony thrives when ego assertions (-1) and excessive workaholism (-8) are consciously set aside at home. Cultivating open communication, appreciating your spouse's emotional perspective, and honoring Venus (6) safeguards mutual love and marital longevity."
+    elif lang == "pa":
+        rel_desc = "Domestic harmony thrives when ego assertions (-1) and excessive workaholism (-8) are consciously set aside at home. Cultivating open communication, appreciating your spouse's emotional perspective, and honoring Venus (6) safeguards mutual love and marital longevity."
     else:
 
 
@@ -6143,39 +6438,39 @@ def generate_life_predictions(
 
 
 
-        1: {"en": "Heart, eyes, blood pressure, vitality, headaches, spinal vertebrae.", "hi": "हृदय, नेत्र ज्योति, रक्तचाप, जीवन शक्ति, सिरदर्द एवं रीढ़ की हड्डी।", "gu": "હૃદય, આંખોનું તેજ, બ્લડ પ્રેશર, જીવનશક્તિ, માથાનો દુખાવો, કરોડરજ્જુ.", "kn": 'ಹೃದಯ, ಕಣ್ಣುಗಳು, ರಕ್ತದೊತ್ತಡ, ಹುರುಪು, ತಲೆನೋವು, ಬೆನ್ನುಮೂಳೆಯ ಕಶೇರುಖಂಡಗಳು.', "mr": 'हृदय, डोळे, रक्तदाब, चैतन्य, डोकेदुखी, पाठीच्या कशेरुका.'},
+        1: {"en": "Heart, eyes, blood pressure, vitality, headaches, spinal vertebrae.", "hi": "हृदय, नेत्र ज्योति, रक्तचाप, जीवन शक्ति, सिरदर्द एवं रीढ़ की हड्डी।", "gu": "હૃદય, આંખોનું તેજ, બ્લડ પ્રેશર, જીવનશક્તિ, માથાનો દુખાવો, કરોડરજ્જુ.", "kn": 'ಹೃದಯ, ಕಣ್ಣುಗಳು, ರಕ್ತದೊತ್ತಡ, ಹುರುಪು, ತಲೆನೋವು, ಬೆನ್ನುಮೂಳೆಯ ಕಶೇರುಖಂಡಗಳು.', "mr": 'हृदय, डोळे, रक्तदाब, चैतन्य, डोकेदुखी, पाठीच्या कशेरुका.', "ta": 'இதயம், கண்கள், இரத்த அழுத்தம், உயிர்ச்சக்தி, தலைவலி, முதுகெலும்பு முதுகெலும்பு.', "te": 'గుండె, కళ్ళు, రక్తపోటు, తేజము, తలనొప్పి, వెన్నెముక వెన్నుపూస.', "bn": 'হৃৎপিণ্ড, চোখ, রক্তচাপ, প্রাণশক্তি, মাথাব্যথা, মেরুদণ্ডের কশেরুকা।', "ml": 'Heart, eyes, blood pressure, vitality, headaches, spinal vertebrae.', "pa": 'Heart, eyes, blood pressure, vitality, headaches, spinal vertebrae.'},
 
 
 
-        2: {"en": "Stomach, digestive tracts, water retention, insomnia, mental anxiety.", "hi": "आमाशय (पेट), पाचन क्रिया, जल संतुलन, अनिद्रा, मानसिक चिंता व अवसाद।", "gu": "હોજરી, પાચનક્રિયા, જળ સંતુલન, અનિદ્રા, માનસિક ચિંતા અને મૂડ સ્વિંગ્સ.", "kn": 'ಹೊಟ್ಟೆ, ಜೀರ್ಣಾಂಗಗಳು, ನೀರಿನ ಧಾರಣ, ನಿದ್ರಾಹೀನತೆ, ಮಾನಸಿಕ ಆತಂಕ.', "mr": 'पोट, पचनसंस्था, पाणी टिकून राहणे, निद्रानाश, मानसिक चिंता.'},
+        2: {"en": "Stomach, digestive tracts, water retention, insomnia, mental anxiety.", "hi": "आमाशय (पेट), पाचन क्रिया, जल संतुलन, अनिद्रा, मानसिक चिंता व अवसाद।", "gu": "હોજરી, પાચનક્રિયા, જળ સંતુલન, અનિદ્રા, માનસિક ચિંતા અને મૂડ સ્વિંગ્સ.", "kn": 'ಹೊಟ್ಟೆ, ಜೀರ್ಣಾಂಗಗಳು, ನೀರಿನ ಧಾರಣ, ನಿದ್ರಾಹೀನತೆ, ಮಾನಸಿಕ ಆತಂಕ.', "mr": 'पोट, पचनसंस्था, पाणी टिकून राहणे, निद्रानाश, मानसिक चिंता.', "ta": 'வயிறு, செரிமானப் பாதை, நீர் தேக்கம், தூக்கமின்மை, மனக் கவலை.', "te": 'కడుపు, జీర్ణవ్యవస్థ, నీరు నిలుపుదల, నిద్రలేమి, మానసిక ఆందోళన.', "bn": 'Stomach, digestive tracts, water retention, insomnia, mental anxiety.', "ml": 'Stomach, digestive tracts, water retention, insomnia, mental anxiety.', "pa": 'Stomach, digestive tracts, water retention, insomnia, mental anxiety.'},
 
 
 
-        3: {"en": "Liver, gallbladder, arterial blood circulation, diabetes, cholesterol.", "hi": "यकृत (लिवर), पित्ताशय, धमनियों का रक्त प्रवाह, मधुमेह एवं कोलेस्ट्रॉल।", "gu": "લીવર, પિત્તાશય, લોહીનું ભ્રમણ, ડાયાબિટીસ અને કોલેસ્ટ્રોલ.", "kn": 'ಯಕೃತ್ತು, ಪಿತ್ತಕೋಶ, ಅಪಧಮನಿಯ ರಕ್ತ ಪರಿಚಲನೆ, ಮಧುಮೇಹ, ಕೊಲೆಸ್ಟ್ರಾಲ್.', "mr": 'यकृत, पित्ताशय, धमनी रक्त परिसंचरण, मधुमेह, कोलेस्ट्रॉल.'},
+        3: {"en": "Liver, gallbladder, arterial blood circulation, diabetes, cholesterol.", "hi": "यकृत (लिवर), पित्ताशय, धमनियों का रक्त प्रवाह, मधुमेह एवं कोलेस्ट्रॉल।", "gu": "લીવર, પિત્તાશય, લોહીનું ભ્રમણ, ડાયાબિટીસ અને કોલેસ્ટ્રોલ.", "kn": 'ಯಕೃತ್ತು, ಪಿತ್ತಕೋಶ, ಅಪಧಮನಿಯ ರಕ್ತ ಪರಿಚಲನೆ, ಮಧುಮೇಹ, ಕೊಲೆಸ್ಟ್ರಾಲ್.', "mr": 'यकृत, पित्ताशय, धमनी रक्त परिसंचरण, मधुमेह, कोलेस्ट्रॉल.', "ta": 'கல்லீரல், பித்தப்பை, தமனி இரத்த ஓட்டம், நீரிழிவு, கொலஸ்ட்ரால்.', "te": 'కాలేయం, పిత్తాశయం, ధమనుల రక్త ప్రసరణ, మధుమేహం, కొలెస్ట్రాల్.', "bn": 'Liver, gallbladder, arterial blood circulation, diabetes, cholesterol.', "ml": 'Liver, gallbladder, arterial blood circulation, diabetes, cholesterol.', "pa": 'Liver, gallbladder, arterial blood circulation, diabetes, cholesterol.'},
 
 
 
-        4: {"en": "Sudden ailments, respiratory organs, knees, nervous tension, unexplained fatigue.", "hi": "अचानक होने वाले रोग, श्वसन तंत्र, घुटने, स्नायु तनाव व रहस्यमयी कमजोरी।", "gu": "અચાનક થતા રોગો, શ્વસનતંત્ર, ઢીંચણ, સ્નાયુબદ્ધ તણાવ અને અજાણી નબળાઈ.", "kn": 'ಹಠಾತ್ ಕಾಯಿಲೆಗಳು, ಉಸಿರಾಟದ ಅಂಗಗಳು, ಮೊಣಕಾಲುಗಳು, ನರಗಳ ಒತ್ತಡ, ವಿವರಿಸಲಾಗದ ಆಯಾಸ.', "mr": 'अचानक होणारे आजार, श्वसनाचे अवयव, गुडघे, चिंताग्रस्त ताण, अस्पष्ट थकवा.'},
+        4: {"en": "Sudden ailments, respiratory organs, knees, nervous tension, unexplained fatigue.", "hi": "अचानक होने वाले रोग, श्वसन तंत्र, घुटने, स्नायु तनाव व रहस्यमयी कमजोरी।", "gu": "અચાનક થતા રોગો, શ્વસનતંત્ર, ઢીંચણ, સ્નાયુબદ્ધ તણાવ અને અજાણી નબળાઈ.", "kn": 'ಹಠಾತ್ ಕಾಯಿಲೆಗಳು, ಉಸಿರಾಟದ ಅಂಗಗಳು, ಮೊಣಕಾಲುಗಳು, ನರಗಳ ಒತ್ತಡ, ವಿವರಿಸಲಾಗದ ಆಯಾಸ.', "mr": 'अचानक होणारे आजार, श्वसनाचे अवयव, गुडघे, चिंताग्रस्त ताण, अस्पष्ट थकवा.', "ta": 'திடீர் கோளாறுகள், சுவாச உறுப்புகள், முழங்கால்கள், நரம்பு பதற்றம், விவரிக்க முடியாத சோர்வு.', "te": 'ఆకస్మిక వ్యాధులు, శ్వాసకోశ అవయవాలు, మోకాలు, నాడీ ఉద్రిక్తత, వివరించలేని అలసట.', "bn": 'হঠাৎ অসুস্থতা, শ্বাসযন্ত্রের অঙ্গ, হাঁটু, স্নায়বিক উত্তেজনা, অব্যক্ত ক্লান্তি।', "ml": 'Sudden ailments, respiratory organs, knees, nervous tension, unexplained fatigue.', "pa": 'Sudden ailments, respiratory organs, knees, nervous tension, unexplained fatigue.'},
 
 
 
-        5: {"en": "Nervous system, speech organs, skin allergies, mental restlessness, stammering.", "hi": "तंत्रिका तंत्र, वाक् इंद्रियां, त्वचा संबंधी संवेदनशीलता, मानसिक चंचलता।", "gu": "ચેતાતંત્ર (નર્વસ સિસ્ટમ), વાણીના અંગો, ચામડીની એલર્જી, અજંપો.", "kn": 'ನರಮಂಡಲ, ಮಾತಿನ ಅಂಗಗಳು, ಚರ್ಮದ ಅಲರ್ಜಿಗಳು, ಮಾನಸಿಕ ಚಡಪಡಿಕೆ, ತೊದಲುವಿಕೆ.', "mr": 'मज्जासंस्था, बोलण्याचे अवयव, त्वचेची ऍलर्जी, मानसिक अस्वस्थता, स्तब्धता.'},
+        5: {"en": "Nervous system, speech organs, skin allergies, mental restlessness, stammering.", "hi": "तंत्रिका तंत्र, वाक् इंद्रियां, त्वचा संबंधी संवेदनशीलता, मानसिक चंचलता।", "gu": "ચેતાતંત્ર (નર્વસ સિસ્ટમ), વાણીના અંગો, ચામડીની એલર્જી, અજંપો.", "kn": 'ನರಮಂಡಲ, ಮಾತಿನ ಅಂಗಗಳು, ಚರ್ಮದ ಅಲರ್ಜಿಗಳು, ಮಾನಸಿಕ ಚಡಪಡಿಕೆ, ತೊದಲುವಿಕೆ.', "mr": 'मज्जासंस्था, बोलण्याचे अवयव, त्वचेची ऍलर्जी, मानसिक अस्वस्थता, स्तब्धता.', "ta": 'நரம்பு மண்டலம், பேச்சு உறுப்புகள், தோல் ஒவ்வாமை, மன அமைதியின்மை, தடுமாற்றம்.', "te": 'Nervous system, speech organs, skin allergies, mental restlessness, stammering.', "bn": 'Nervous system, speech organs, skin allergies, mental restlessness, stammering.', "ml": 'Nervous system, speech organs, skin allergies, mental restlessness, stammering.', "pa": 'Nervous system, speech organs, skin allergies, mental restlessness, stammering.'},
 
 
 
-        6: {"en": "Kidneys, urinary tract, reproductive vitality, throat, throat vocal cords, diabetes.", "hi": "वृक्क (किडनी), मूत्र मार्ग, प्रजनन प्रणाली, गला, स्वर तंत्र एवं मधुमेह।", "gu": "કિડની, મૂત્રાશય, પ્રજનન તંત્ર, ગળું, વોકલ કોર્ડ્સ અને ડાયાબિટીસ.", "kn": 'ಮೂತ್ರಪಿಂಡಗಳು, ಮೂತ್ರನಾಳ, ಸಂತಾನೋತ್ಪತ್ತಿ ಹುರುಪು, ಗಂಟಲು, ಗಂಟಲು ಧ್ವನಿ ಹಗ್ಗಗಳು, ಮಧುಮೇಹ.', "mr": 'मूत्रपिंड, मूत्रमार्ग, पुनरुत्पादक जीवनशक्ती, घसा, घशातील स्वर, मधुमेह.'},
+        6: {"en": "Kidneys, urinary tract, reproductive vitality, throat, throat vocal cords, diabetes.", "hi": "वृक्क (किडनी), मूत्र मार्ग, प्रजनन प्रणाली, गला, स्वर तंत्र एवं मधुमेह।", "gu": "કિડની, મૂત્રાશય, પ્રજનન તંત્ર, ગળું, વોકલ કોર્ડ્સ અને ડાયાબિટીસ.", "kn": 'ಮೂತ್ರಪಿಂಡಗಳು, ಮೂತ್ರನಾಳ, ಸಂತಾನೋತ್ಪತ್ತಿ ಹುರುಪು, ಗಂಟಲು, ಗಂಟಲು ಧ್ವನಿ ಹಗ್ಗಗಳು, ಮಧುಮೇಹ.', "mr": 'मूत्रपिंड, मूत्रमार्ग, पुनरुत्पादक जीवनशक्ती, घसा, घशातील स्वर, मधुमेह.', "ta": 'சிறுநீரகங்கள், சிறுநீர் பாதை, இனப்பெருக்க உயிர், தொண்டை, தொண்டை குரல் நாண்கள், நீரிழிவு நோய்.', "te": 'కిడ్నీలు, మూత్ర నాళాలు, పునరుత్పత్తి శక్తి, గొంతు, గొంతు స్వర తంతువులు, మధుమేహం.', "bn": 'কিডনি, মূত্রনালী, প্রজনন জীবনীশক্তি, গলা, গলার কণ্ঠনালী, ডায়াবেটিস।', "ml": 'Kidneys, urinary tract, reproductive vitality, throat, throat vocal cords, diabetes.', "pa": 'Kidneys, urinary tract, reproductive vitality, throat, throat vocal cords, diabetes.'},
 
 
 
-        7: {"en": "Skin allergies, psychic sensitivity, lymphatic circulation, unexplained fevers.", "hi": "त्वचा विकार, मानसिक संवेदनशीलता, लसिका तंत्र (लिम्फैटिक), अकारण थकान।", "gu": "ચામડીની તકલીફો, માનસિક સંવેદનશીલતા, લસિકા તંત્ર, અકારણ થાક.", "kn": 'ಚರ್ಮದ ಅಲರ್ಜಿಗಳು, ಅತೀಂದ್ರಿಯ ಸೂಕ್ಷ್ಮತೆ, ದುಗ್ಧರಸ ಪರಿಚಲನೆ, ವಿವರಿಸಲಾಗದ ಜ್ವರಗಳು.', "mr": 'त्वचेची ऍलर्जी, मानसिक संवेदनशीलता, लिम्फॅटिक रक्ताभिसरण, अस्पष्ट ताप.'},
+        7: {"en": "Skin allergies, psychic sensitivity, lymphatic circulation, unexplained fevers.", "hi": "त्वचा विकार, मानसिक संवेदनशीलता, लसिका तंत्र (लिम्फैटिक), अकारण थकान।", "gu": "ચામડીની તકલીફો, માનસિક સંવેદનશીલતા, લસિકા તંત્ર, અકારણ થાક.", "kn": 'ಚರ್ಮದ ಅಲರ್ಜಿಗಳು, ಅತೀಂದ್ರಿಯ ಸೂಕ್ಷ್ಮತೆ, ದುಗ್ಧರಸ ಪರಿಚಲನೆ, ವಿವರಿಸಲಾಗದ ಜ್ವರಗಳು.', "mr": 'त्वचेची ऍलर्जी, मानसिक संवेदनशीलता, लिम्फॅटिक रक्ताभिसरण, अस्पष्ट ताप.', "ta": 'தோல் ஒவ்வாமை, மனநோய் உணர்திறன், நிணநீர் சுழற்சி, விவரிக்க முடியாத காய்ச்சல்.', "te": 'చర్మ అలెర్జీలు, మానసిక సున్నితత్వం, శోషరస ప్రసరణ, వివరించలేని జ్వరాలు.', "bn": 'Skin allergies, psychic sensitivity, lymphatic circulation, unexplained fevers.', "ml": 'Skin allergies, psychic sensitivity, lymphatic circulation, unexplained fevers.', "pa": 'Skin allergies, psychic sensitivity, lymphatic circulation, unexplained fevers.'},
 
 
 
-        8: {"en": "Joints, knees, bones, teeth, chronic rheumatism, back stiffness, paralysis risk.", "hi": "जोड़, घुटने, अस्थि तंत्र (हड्डियां), दांत, वात रोग, पीठ दर्द एवं जकड़न।", "gu": "સાંધા, ઢીંચણ, હાડકાં, દાંત, વાયુ (સંધિવા), કમરનો દુખાવો અને જકડન.", "kn": 'ಕೀಲುಗಳು, ಮೊಣಕಾಲುಗಳು, ಮೂಳೆಗಳು, ಹಲ್ಲುಗಳು, ದೀರ್ಘಕಾಲದ ಸಂಧಿವಾತ, ಬೆನ್ನಿನ ಬಿಗಿತ, ಪಾರ್ಶ್ವವಾಯು ಅಪಾಯ.', "mr": 'सांधे, गुडघे, हाडे, दात, जुनाट संधिवात, पाठ कडक होणे, अर्धांगवायूचा धोका.'},
+        8: {"en": "Joints, knees, bones, teeth, chronic rheumatism, back stiffness, paralysis risk.", "hi": "जोड़, घुटने, अस्थि तंत्र (हड्डियां), दांत, वात रोग, पीठ दर्द एवं जकड़न।", "gu": "સાંધા, ઢીંચણ, હાડકાં, દાંત, વાયુ (સંધિવા), કમરનો દુખાવો અને જકડન.", "kn": 'ಕೀಲುಗಳು, ಮೊಣಕಾಲುಗಳು, ಮೂಳೆಗಳು, ಹಲ್ಲುಗಳು, ದೀರ್ಘಕಾಲದ ಸಂಧಿವಾತ, ಬೆನ್ನಿನ ಬಿಗಿತ, ಪಾರ್ಶ್ವವಾಯು ಅಪಾಯ.', "mr": 'सांधे, गुडघे, हाडे, दात, जुनाट संधिवात, पाठ कडक होणे, अर्धांगवायूचा धोका.', "ta": 'மூட்டுகள், முழங்கால்கள், எலும்புகள், பற்கள், நாள்பட்ட வாத நோய், முதுகு விறைப்பு, பக்கவாதம் ஆபத்து.', "te": 'కీళ్లు, మోకాలు, ఎముకలు, దంతాలు, దీర్ఘకాలిక రుమాటిజం, వెన్ను దృఢత్వం, పక్షవాతం ప్రమాదం.', "bn": 'জয়েন্ট, হাঁটু, হাড়, দাঁত, দীর্ঘস্থায়ী বাত, পিঠ শক্ত হয়ে যাওয়া, পক্ষাঘাতের ঝুঁকি।', "ml": 'Joints, knees, bones, teeth, chronic rheumatism, back stiffness, paralysis risk.', "pa": 'Joints, knees, bones, teeth, chronic rheumatism, back stiffness, paralysis risk.'},
 
 
 
-        9: {"en": "Blood purity, high blood pressure, cuts, burns, surgeries, piles, inflammations.", "hi": "रक्त विकार, उच्च रक्तचाप, चोट, जलन, शल्य चिकित्सा (सर्जरी), बवासीर व सूजन।", "gu": "લોહીની અશુદ્ધિ, હાઇ બ્લડ પ્રેશર, કાપા-ઈજા, દાઝવું, સર્જરીનો યોગ, બવાસીર.", "kn": 'ರಕ್ತದ ಶುದ್ಧತೆ, ಅಧಿಕ ರಕ್ತದೊತ್ತಡ, ಕಡಿತ, ಸುಟ್ಟಗಾಯಗಳು, ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗಳು, ಪೈಲ್ಸ್, ಉರಿಯೂತಗಳು.', "mr": 'रक्त शुद्धता, उच्च रक्तदाब, कट, भाजणे, शस्त्रक्रिया, मूळव्याध, जळजळ.'}
+        9: {"en": "Blood purity, high blood pressure, cuts, burns, surgeries, piles, inflammations.", "hi": "रक्त विकार, उच्च रक्तचाप, चोट, जलन, शल्य चिकित्सा (सर्जरी), बवासीर व सूजन।", "gu": "લોહીની અશુદ્ધિ, હાઇ બ્લડ પ્રેશર, કાપા-ઈજા, દાઝવું, સર્જરીનો યોગ, બવાસીર.", "kn": 'ರಕ್ತದ ಶುದ್ಧತೆ, ಅಧಿಕ ರಕ್ತದೊತ್ತಡ, ಕಡಿತ, ಸುಟ್ಟಗಾಯಗಳು, ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗಳು, ಪೈಲ್ಸ್, ಉರಿಯೂತಗಳು.', "mr": 'रक्त शुद्धता, उच्च रक्तदाब, कट, भाजणे, शस्त्रक्रिया, मूळव्याध, जळजळ.', "ta": 'இரத்த தூய்மை, உயர் இரத்த அழுத்தம், வெட்டுக்கள், தீக்காயங்கள், அறுவை சிகிச்சைகள், குவியல்கள், வீக்கம்.', "te": 'రక్త స్వచ్ఛత, అధిక రక్తపోటు, కోతలు, కాలిన గాయాలు, శస్త్రచికిత్సలు, పైల్స్, మంటలు.', "bn": 'রক্তের বিশুদ্ধতা, উচ্চ রক্তচাপ, কাটা, পোড়া, অস্ত্রোপচার, পাইলস, প্রদাহ।', "ml": 'Blood purity, high blood pressure, cuts, burns, surgeries, piles, inflammations.', "pa": 'Blood purity, high blood pressure, cuts, burns, surgeries, piles, inflammations.'}
 
 
 
@@ -6850,7 +7145,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ સૂર્ય ({active_md_planet}) ની 1-વર્ષીય મહાદશામાંથી પસાર થઈ રહ્યા છો. આ ઉચ્ચ વહીવટી પ્રતિષ્ઠા, સરકારી લાભ અને જીવનમાં નવી સિદ્ધિઓ હાંસલ કરવાનો સુવર્ણ કાળ છે. પદોન્નતિ અને સામાજિક સન્માન વધશે. અહંકાર ટાળવો.",
 
             "kn": f"ನೀವು ಸೂರ್ಯನ 1-ವರ್ಷದ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ವೃತ್ತಿಜೀವನದ ಉನ್ನತಿ, ಸರ್ವೋಚ್ಚ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಧಿಕಾರ ಮತ್ತು ಹೊಸ ಜೀವನ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಸ್ಥಾಪಿಸಲು ಇದು ಸುವರ್ಣ ಮ್ಯಾಕ್ರೋ ಅವಧಿಯಾಗಿದೆ. ಸರ್ಕಾರಿ ಸಂಬಂಧಗಳು, ಬಡ್ತಿಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಮನ್ನಣೆಗಳು ಹೆಚ್ಚು ಒಲವು ಹೊಂದಿವೆ. ಉದಾತ್ತತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ ಮತ್ತು ಅಹಂಕಾರದ ಘರ್ಷಣೆಯಿಂದ ರಕ್ಷಿಸಿ.",
-            "mr": f"तुम्ही सूर्याच्या 1 वर्षाच्या महादशा ( {active_md_planet} ) पार करत आहात. करिअरची उन्नती, सर्वोच्च कार्यकारी अधिकार आणि नवीन जीवनातील टप्पे गाठण्यासाठी हा सुवर्णकाळ आहे. सरकारी संबंध, पदोन्नती आणि सार्वजनिक मान्यता यांना मोठ्या प्रमाणात पसंती दिली जाते. मोठेपणा राखा आणि अहंकाराच्या संघर्षापासून सावध रहा."
+            "mr": f"तुम्ही सूर्याच्या 1 वर्षाच्या महादशा ( {active_md_planet} ) पार करत आहात. करिअरची उन्नती, सर्वोच्च कार्यकारी अधिकार आणि नवीन जीवनातील टप्पे गाठण्यासाठी हा सुवर्णकाळ आहे. सरकारी संबंध, पदोन्नती आणि सार्वजनिक मान्यता यांना मोठ्या प्रमाणात पसंती दिली जाते. मोठेपणा राखा आणि अहंकाराच्या संघर्षापासून सावध रहा.",
+            "ta": f"நீங்கள் சூரியனின் 1-வருட மகாதசையை கடந்து வருகிறீர்கள் ( {active_md_planet} ). இது தொழில் உயர்வு, உச்ச நிர்வாக அதிகாரம் மற்றும் புதிய வாழ்க்கை மைல்கற்களை நிறுவுவதற்கான பொன்னான மேக்ரோ காலம். அரசாங்க உறவுகள், பதவி உயர்வுகள் மற்றும் பொது அங்கீகாரம் ஆகியவை பெரிதும் விரும்பப்படுகின்றன. பெருந்தன்மையைப் பேணுங்கள் மற்றும் ஈகோ மோதலிலிருந்து பாதுகாக்கவும்.",
+            "te": f"మీరు సూర్యుని 1-సంవత్సర మహాదశ ( {active_md_planet} )ను దాటుతున్నారు. కెరీర్ ఎలివేషన్, సుప్రీం ఎగ్జిక్యూటివ్ అథారిటీ మరియు కొత్త జీవిత మైలురాళ్లను స్థాపించడానికి ఇది బంగారు స్థూల కాలం. ప్రభుత్వ సంబంధాలు, పదోన్నతులు మరియు ప్రజల గుర్తింపు ఎక్కువగా ఉంటాయి. ఉదారతను కాపాడుకోండి మరియు అహం ఘర్షణ నుండి రక్షణ పొందండి.",
+            "bn": f"You are traversing the 1-Year Mahadasha of Sun ( {active_md_planet} ). This is a golden macro period for career elevation, supreme executive authority, and founding new life milestones. Government relations, promotions, and public recognition are heavily favored. Maintain magnanimity and guard against ego clash.",
+            "ml": f"You are traversing the 1-Year Mahadasha of Sun ( {active_md_planet} ). This is a golden macro period for career elevation, supreme executive authority, and founding new life milestones. Government relations, promotions, and public recognition are heavily favored. Maintain magnanimity and guard against ego clash.",
+            "pa": f"You are traversing the 1-Year Mahadasha of Sun ( {active_md_planet} ). This is a golden macro period for career elevation, supreme executive authority, and founding new life milestones. Government relations, promotions, and public recognition are heavily favored. Maintain magnanimity and guard against ego clash."
 
 
 
@@ -6873,7 +7173,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ ચંદ્ર ({active_md_planet}) ની 2-વર્ષીય મહાદશામાં છો. આ સમયગાળો કૌટુંબિક સુખ, ભાગીદારી, કલા અને માતાના આશીર્વાદનો છે. મનોબળ સ્થિર રાખવા અને અનિદ્રા ટાળવા રોજેરોજ ધ્યાન અને પ્રાણાયામ કરવા.",
 
             "kn": f"ನೀವು ಚಂದ್ರನ 2-ವರ್ಷದ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ಈ ಅವಧಿಯು ದೇಶೀಯ ಶಾಂತಿ, ಭಾವನಾತ್ಮಕ ಪಾಲುದಾರಿಕೆಗಳು, ಸೃಜನಶೀಲ ಕಲೆಗಳು ಮತ್ತು ತಾಯಿಯ ಆಶೀರ್ವಾದವನ್ನು ಒತ್ತಿಹೇಳುತ್ತದೆ. ಅಂತಃಪ್ರಜ್ಞೆ ಮತ್ತು ಸಹಾನುಭೂತಿಯ ನಾಯಕತ್ವವು ಪ್ರವರ್ಧಮಾನಕ್ಕೆ ಬರುತ್ತದೆ. ಭಾವನಾತ್ಮಕ ಸ್ಥಿರತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ಧ್ಯಾನ ಮತ್ತು ದೈನಂದಿನ ಪ್ರಾಣಾಯಾಮವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ.",
-            "mr": f"तुम्ही चंद्राच्या 2-वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. हा कालावधी घरगुती शांतता, भावनिक भागीदारी, सर्जनशील कला आणि मातृ आशीर्वाद यावर जोर देतो. अंतर्ज्ञान आणि सहानुभूतीशील नेतृत्व फुलते. भावनिक स्थिरता राखण्यासाठी ध्यान आणि रोजच्या प्राणायामाचा सराव करा."
+            "mr": f"तुम्ही चंद्राच्या 2-वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. हा कालावधी घरगुती शांतता, भावनिक भागीदारी, सर्जनशील कला आणि मातृ आशीर्वाद यावर जोर देतो. अंतर्ज्ञान आणि सहानुभूतीशील नेतृत्व फुलते. भावनिक स्थिरता राखण्यासाठी ध्यान आणि रोजच्या प्राणायामाचा सराव करा.",
+            "ta": f"நீங்கள் சந்திரனின் 2-வருட மகாதசாவை ( {active_md_planet} ) கடந்து வருகிறீர்கள். இந்த காலகட்டம் உள்நாட்டு அமைதி, உணர்வுபூர்வமான கூட்டாண்மை, படைப்பு கலைகள் மற்றும் தாய்வழி ஆசீர்வாதங்களை வலியுறுத்துகிறது. உள்ளுணர்வு மற்றும் பச்சாதாபமான தலைமைத்துவம் வளரும். உணர்ச்சி நிலைத்தன்மையை பராமரிக்க தியானம் மற்றும் தினசரி பிராணயாமா பயிற்சி செய்யுங்கள்.",
+            "te": f"మీరు చంద్రుని 2-సంవత్సరాల మహాదశ ( {active_md_planet} )లో ప్రయాణిస్తున్నారు. ఈ కాలం గృహ శాంతి, భావోద్వేగ భాగస్వామ్యాలు, సృజనాత్మక కళలు మరియు మాతృ ఆశీర్వాదాలను నొక్కి చెబుతుంది. అంతర్ దృష్టి మరియు సానుభూతిగల నాయకత్వం అభివృద్ధి చెందుతాయి. భావోద్వేగ స్థిరత్వాన్ని కాపాడుకోవడానికి ధ్యానం మరియు రోజువారీ ప్రాణాయామం సాధన చేయండి.",
+            "bn": f"You are traversing the 2-Year Mahadasha of Moon ( {active_md_planet} ). This period emphasizes domestic peace, emotional partnerships, creative arts, and maternal blessings. Intuition and empathetic leadership flourish. Practice meditation and daily pranayama to maintain emotional stability.",
+            "ml": f"You are traversing the 2-Year Mahadasha of Moon ( {active_md_planet} ). This period emphasizes domestic peace, emotional partnerships, creative arts, and maternal blessings. Intuition and empathetic leadership flourish. Practice meditation and daily pranayama to maintain emotional stability.",
+            "pa": f"You are traversing the 2-Year Mahadasha of Moon ( {active_md_planet} ). This period emphasizes domestic peace, emotional partnerships, creative arts, and maternal blessings. Intuition and empathetic leadership flourish. Practice meditation and daily pranayama to maintain emotional stability."
 
 
 
@@ -6896,7 +7201,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ દેવગુરુ બૃહસ્પતિ ({active_md_planet}) ની 3-વર્ષીય મહાદશામાં છો. આ સમય જ્ઞાન, શિક્ષણ, સંતાન સુખ અને અઢળક ધન સંચય માટે અતિ ઉત્તમ છે. સમાજમાં આપનું માન વધશે અને પ્રામાણિક વેપારમાં ભારે સફળતા મળશે.",
 
             "kn": f"ನೀವು ಗುರುಗ್ರಹದ 3-ವರ್ಷದ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ಬುದ್ಧಿಶಕ್ತಿ, ಸಲಹಾ ಪಾತ್ರಗಳು, ಮಕ್ಕಳ ಸಮೃದ್ಧಿ ಮತ್ತು ಆರ್ಥಿಕ ಸಂಚಯಕ್ಕೆ ಅಸಾಧಾರಣವಾದ ಮಂಗಳಕರ ಅವಧಿ. ನಿಮ್ಮ ಸಲಹೆಯನ್ನು ಹುಡುಕಲಾಗುತ್ತದೆ ಮತ್ತು ನೈತಿಕ ವ್ಯಾಪಾರ ಉದ್ಯಮಗಳು ಗಣನೀಯ ದೀರ್ಘಾವಧಿಯ ಸಂಪತ್ತನ್ನು ನೀಡುತ್ತವೆ.",
-            "mr": f"तुम्ही बृहस्पति ( {active_md_planet} ) च्या ३ वर्षांच्या महादशा पार करत आहात. बुद्धी, सल्लागार भूमिका, मुलांची भरभराट आणि आर्थिक जमा होण्यासाठी एक विलक्षण शुभ काळ. तुमचा सल्ला घेतला जाईल आणि नैतिक व्यवसाय उपक्रमांमुळे दीर्घकालीन संपत्ती मिळते."
+            "mr": f"तुम्ही बृहस्पति ( {active_md_planet} ) च्या ३ वर्षांच्या महादशा पार करत आहात. बुद्धी, सल्लागार भूमिका, मुलांची भरभराट आणि आर्थिक जमा होण्यासाठी एक विलक्षण शुभ काळ. तुमचा सल्ला घेतला जाईल आणि नैतिक व्यवसाय उपक्रमांमुळे दीर्घकालीन संपत्ती मिळते.",
+            "ta": f"நீங்கள் வியாழனின் 3-வருட மகாதசாவை ( {active_md_planet} ) கடந்து வருகிறீர்கள். அறிவுத்திறன், ஆலோசனைப் பாத்திரங்கள், குழந்தைகளின் செழிப்பு மற்றும் நிதிக் குவிப்பு ஆகியவற்றிற்கு ஒரு அசாதாரணமான மங்களகரமான காலம். உங்கள் ஆலோசனையைப் பெறுவீர்கள், மேலும் நெறிமுறை வணிக முயற்சிகள் கணிசமான நீண்ட கால செல்வத்தை அளிக்கும்.",
+            "te": f"You are traversing the 3-Year Mahadasha of Jupiter ( {active_md_planet} ). An extraordinarily auspicious period for intellect, advisory roles, children's prosperity, and financial accumulation. Your counsel will be sought after, and ethical business ventures yield substantial long-term wealth.",
+            "bn": f"You are traversing the 3-Year Mahadasha of Jupiter ( {active_md_planet} ). An extraordinarily auspicious period for intellect, advisory roles, children's prosperity, and financial accumulation. Your counsel will be sought after, and ethical business ventures yield substantial long-term wealth.",
+            "ml": f"You are traversing the 3-Year Mahadasha of Jupiter ( {active_md_planet} ). An extraordinarily auspicious period for intellect, advisory roles, children's prosperity, and financial accumulation. Your counsel will be sought after, and ethical business ventures yield substantial long-term wealth.",
+            "pa": f"You are traversing the 3-Year Mahadasha of Jupiter ( {active_md_planet} ). An extraordinarily auspicious period for intellect, advisory roles, children's prosperity, and financial accumulation. Your counsel will be sought after, and ethical business ventures yield substantial long-term wealth."
 
 
 
@@ -6919,7 +7229,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ રાહુ ({active_md_planet}) ની 4-વર્ષીય મહાદશામાં છો. આ અણધાર્યા ફેરફારો, વિદેશી સંપર્કો, ટેકનોલોજી અને વિશેષ આવકનો ગાળો છે. કાનૂની દસ્તાવેજોમાં ચકાસણી રાખવી અને મિલકત ફક્ત પોતાના એકલા નામે ન લેવી.",
 
             "kn": f"ನೀವು ರಾಹುವಿನ 4-ವರ್ಷದ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ನಾಟಕೀಯ ಪಲ್ಲಟಗಳ ಅವಧಿ, ಪೆಟ್ಟಿಗೆಯ ಹೊರಗೆ ಚಿಂತನೆ, ತಾಂತ್ರಿಕ ಪ್ರಗತಿಗಳು ಮತ್ತು ಅಸಾಂಪ್ರದಾಯಿಕ ಸಂಪತ್ತು ಮಾರ್ಗಗಳು. ಎಲ್ಲಾ ಒಪ್ಪಂದಗಳನ್ನು ಕಾನೂನುಬದ್ಧವಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿದೆಯೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ; ನಿಮ್ಮ ಸ್ವಂತ ಹೆಸರಿನಲ್ಲಿ ಆಸ್ತಿಯನ್ನು ಖರೀದಿಸುವುದನ್ನು ತಡೆಯಿರಿ.",
-            "mr": f"तुम्ही राहूच्या ४ वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. नाट्यमय बदलांचा, आउट-ऑफ-द-बॉक्स विचारांचा, तांत्रिक प्रगतीचा आणि अपारंपरिक संपत्तीच्या मार्गांचा कालावधी. सर्व करारांची कायदेशीर छाननी केली असल्याचे सुनिश्चित करा; केवळ तुमच्या स्वतःच्या नावावर मालमत्ता खरेदी करणे टाळा."
+            "mr": f"तुम्ही राहूच्या ४ वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. नाट्यमय बदलांचा, आउट-ऑफ-द-बॉक्स विचारांचा, तांत्रिक प्रगतीचा आणि अपारंपरिक संपत्तीच्या मार्गांचा कालावधी. सर्व करारांची कायदेशीर छाननी केली असल्याचे सुनिश्चित करा; केवळ तुमच्या स्वतःच्या नावावर मालमत्ता खरेदी करणे टाळा.",
+            "ta": f"நீங்கள் ராகுவின் 4 வருட மகாதசையை கடந்து வருகிறீர்கள் ( {active_md_planet} ). வியத்தகு மாற்றங்கள், அவுட்-ஆஃப்-பாக்ஸ் சிந்தனை, தொழில்நுட்ப முன்னேற்றங்கள் மற்றும் வழக்கத்திற்கு மாறான செல்வம் வழிகள் ஆகியவற்றின் காலம். அனைத்து ஒப்பந்தங்களும் சட்டப்பூர்வமாக ஆராயப்படுவதை உறுதிசெய்யவும்; உங்கள் சொந்த பெயரில் பிரத்தியேகமாக சொத்து வாங்குவதைத் தவிர்க்கவும்.",
+            "te": f"మీరు రాహువు ( {active_md_planet} ) యొక్క 4 సంవత్సరాల మహాదశలో ప్రయాణిస్తున్నారు. నాటకీయ మార్పులు, వెలుపల ఆలోచనలు, సాంకేతిక పురోగతులు మరియు సంప్రదాయేతర సంపద మార్గాల కాలం. అన్ని ఒప్పందాలు చట్టబద్ధంగా పరిశీలించబడ్డాయని నిర్ధారించుకోండి; మీ స్వంత పేరుతో ప్రత్యేకంగా ఆస్తిని కొనుగోలు చేయడం మానుకోండి.",
+            "bn": f"You are traversing the 4-Year Mahadasha of Rahu ( {active_md_planet} ). A period of dramatic shifts, out-of-the-box thinking, technological breakthroughs, and unconventional wealth avenues. Ensure all contracts are legally scrutinized; refrain from purchasing property exclusively in your own name.",
+            "ml": f"You are traversing the 4-Year Mahadasha of Rahu ( {active_md_planet} ). A period of dramatic shifts, out-of-the-box thinking, technological breakthroughs, and unconventional wealth avenues. Ensure all contracts are legally scrutinized; refrain from purchasing property exclusively in your own name.",
+            "pa": f"You are traversing the 4-Year Mahadasha of Rahu ( {active_md_planet} ). A period of dramatic shifts, out-of-the-box thinking, technological breakthroughs, and unconventional wealth avenues. Ensure all contracts are legally scrutinized; refrain from purchasing property exclusively in your own name."
 
 
 
@@ -6942,7 +7257,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ બુધ ({active_md_planet}) ની 5-વર્ષીય મહાદશામાં છો. આ વેપાર-ધંધાનો વ્યાપ વધારવાનો, શેરબજાર/રોકાણ અને પ્રચુર નાણાકીય પ્રવાહનો સમય છે. આપની કુશાગ્ર બુદ્ધિથી અટકેલા નાણાં છૂટા થશે.",
 
             "kn": f"ನೀವು ಬುಧದ 5 ವರ್ಷಗಳ ಮಹಾದಶಾ ( {active_md_planet} ) ಅನ್ನು ದಾಟುತ್ತಿರುವಿರಿ. ವಾಣಿಜ್ಯ ವ್ಯಾಪಾರ, ಮಾರ್ಕೆಟಿಂಗ್, ಬೌದ್ಧಿಕ ಹೂಡಿಕೆಗಳು ಮತ್ತು ಕ್ಷಿಪ್ರ ಆರ್ಥಿಕ ದ್ರವ್ಯತೆಗಾಗಿ ಒಂದು ಶಕ್ತಿಶಾಲಿ ಹಂತ. ಸಂವಹನ ಮತ್ತು ಒಪ್ಪಂದದ ಮಾತುಕತೆಗಳು ಗರಿಷ್ಠ ಚುರುಕುತನದಲ್ಲಿ ನಡೆಯುತ್ತವೆ. ಹಣದ ಹರಿವು ಹೇರಳವಾಗಿ ಉಳಿಯುತ್ತದೆ.",
-            "mr": f"तुम्ही बुध ग्रहाच्या ५ वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. व्यावसायिक व्यापार, विपणन, बौद्धिक गुंतवणूक आणि जलद आर्थिक तरलता यासाठी एक पॉवरहाऊस टप्पा. संप्रेषण आणि डील वाटाघाटी शिखर चपळतेने चालतील. रोख प्रवाह मुबलक राहतो."
+            "mr": f"तुम्ही बुध ग्रहाच्या ५ वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. व्यावसायिक व्यापार, विपणन, बौद्धिक गुंतवणूक आणि जलद आर्थिक तरलता यासाठी एक पॉवरहाऊस टप्पा. संप्रेषण आणि डील वाटाघाटी शिखर चपळतेने चालतील. रोख प्रवाह मुबलक राहतो.",
+            "ta": f"நீங்கள் புதனின் 5-வருட மகாதசையை கடந்து வருகிறீர்கள் ( {active_md_planet} ). வணிக வர்த்தகம், சந்தைப்படுத்தல், அறிவுசார் முதலீடுகள் மற்றும் விரைவான நிதி பணப்புழக்கத்திற்கான ஒரு ஆற்றல்மிக்க கட்டம். தொடர்பு மற்றும் ஒப்பந்த பேச்சுவார்த்தைகள் உச்ச சுறுசுறுப்பில் இயங்கும். பணப்புழக்கம் அதிகமாக இருக்கும்.",
+            "te": f"మీరు మెర్క్యురీ ( {active_md_planet} ) యొక్క 5 సంవత్సరాల మహాదశను దాటుతున్నారు. వాణిజ్య వాణిజ్యం, మార్కెటింగ్, మేధోపరమైన పెట్టుబడులు మరియు వేగవంతమైన ఆర్థిక ద్రవ్యత కోసం పవర్‌హౌస్ దశ. కమ్యూనికేషన్ మరియు డీల్ చర్చలు గరిష్ట చురుకుదనంతో నడుస్తాయి. నగదు ప్రవాహం సమృద్ధిగా ఉంటుంది.",
+            "bn": f"You are traversing the 5-Year Mahadasha of Mercury ( {active_md_planet} ). A powerhouse phase for commercial trading, marketing, intellectual investments, and rapid financial liquidity. Communication and deal negotiations will run at peak agility. Cash flow remains abundant.",
+            "ml": f"You are traversing the 5-Year Mahadasha of Mercury ( {active_md_planet} ). A powerhouse phase for commercial trading, marketing, intellectual investments, and rapid financial liquidity. Communication and deal negotiations will run at peak agility. Cash flow remains abundant.",
+            "pa": f"You are traversing the 5-Year Mahadasha of Mercury ( {active_md_planet} ). A powerhouse phase for commercial trading, marketing, intellectual investments, and rapid financial liquidity. Communication and deal negotiations will run at peak agility. Cash flow remains abundant."
 
 
 
@@ -6965,7 +7285,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ શુક્ર ({active_md_planet}) ની 6-વર્ષીય મહાદશામાં છો. આ ભૌતિક સુખ-સગવડો, નવા વાહન, દાંપત્ય સુખ અને વૈભવી જીવનશૈલીનો સમય છે. કલા, ફેશન, આભૂષણો અને સુંદરતાના ક્ષેત્રમાં અપ્રતિમ લાભ થશે.",
 
             "kn": f"ನೀವು ಶುಕ್ರನ 6-ವರ್ಷದ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ಲೌಕಿಕ ಐಷಾರಾಮಿ, ವಾಹನಗಳು, ವೈವಾಹಿಕ ಆನಂದ, ಕಲಾತ್ಮಕ ಸೊಬಗು ಮತ್ತು ಶ್ರೀಮಂತ ಸೌಕರ್ಯಗಳ ಅದ್ಭುತ ಬಹು-ವರ್ಷದ ಚಕ್ರ. ಜೀವನಶೈಲಿ, ಆತಿಥ್ಯ ಮತ್ತು ಐಷಾರಾಮಿ ಸರಕುಗಳಲ್ಲಿನ ವ್ಯಾಪಾರವು ಘಾತೀಯ ವಿಸ್ತರಣೆಯನ್ನು ಅನುಭವಿಸುತ್ತದೆ.",
-            "mr": f"तुम्ही शुक्राच्या 6 वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. ऐहिक सुखसोयी, वाहने, वैवाहिक आनंद, कलात्मक अभिजातता आणि खानदानी सुखसोयींचे एक बहु-वर्षीय चक्र. जीवनशैली, आदरातिथ्य आणि लक्झरी वस्तूंमधला व्यवसाय घातांकीय विस्तार अनुभवतो."
+            "mr": f"तुम्ही शुक्राच्या 6 वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. ऐहिक सुखसोयी, वाहने, वैवाहिक आनंद, कलात्मक अभिजातता आणि खानदानी सुखसोयींचे एक बहु-वर्षीय चक्र. जीवनशैली, आदरातिथ्य आणि लक्झरी वस्तूंमधला व्यवसाय घातांकीय विस्तार अनुभवतो.",
+            "ta": f"நீங்கள் சுக்கிரனின் 6 வருட மகாதசையை கடந்து வருகிறீர்கள் ( {active_md_planet} ). உலக ஆடம்பரங்கள், வாகனங்கள், திருமண இன்பம், கலை நேர்த்தி மற்றும் பிரபுத்துவ வசதிகள் ஆகியவற்றின் அற்புதமான பல்லாண்டு சுழற்சி. வாழ்க்கை முறை, விருந்தோம்பல் மற்றும் ஆடம்பரப் பொருட்களில் வணிகம் அதிவேக விரிவாக்கத்தை அனுபவிக்கிறது.",
+            "te": f"మీరు శుక్రుని యొక్క 6-సంవత్సరాల మహాదశను ( {active_md_planet} ) దాటుతున్నారు. ప్రాపంచిక విలాసాలు, వాహనాలు, వైవాహిక ఆనందం, కళాత్మక గాంభీర్యం మరియు కులీన సౌఖ్యాల యొక్క అద్భుతమైన బహుళ-సంవత్సరాల చక్రం. జీవనశైలి, ఆతిథ్యం మరియు విలాసవంతమైన వస్తువుల వ్యాపారం విపరీతమైన విస్తరణను అనుభవిస్తుంది.",
+            "bn": f"You are traversing the 6-Year Mahadasha of Venus ( {active_md_planet} ). A splendid multi-year cycle of worldly luxuries, vehicles, marital bliss, artistic elegance, and aristocratic comforts. Business in lifestyle, hospitality, and luxury goods experiences exponential expansion.",
+            "ml": f"You are traversing the 6-Year Mahadasha of Venus ( {active_md_planet} ). A splendid multi-year cycle of worldly luxuries, vehicles, marital bliss, artistic elegance, and aristocratic comforts. Business in lifestyle, hospitality, and luxury goods experiences exponential expansion.",
+            "pa": f"You are traversing the 6-Year Mahadasha of Venus ( {active_md_planet} ). A splendid multi-year cycle of worldly luxuries, vehicles, marital bliss, artistic elegance, and aristocratic comforts. Business in lifestyle, hospitality, and luxury goods experiences exponential expansion."
 
 
 
@@ -6988,7 +7313,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ કેતુ ({active_md_planet}) ની 7-વર્ષીય મહાદશામાં છો. આ આધ્યાત્મિક સાધના, સંશોધન, રહસ્ય વિદ્યાઓ અને વિદેશ વસવાટનો પ્રબળ કાળ છે. આપની આંતરિક પ્રેરણા આપને યોગ્ય માર્ગ બતાવશે.",
 
             "kn": f"ನೀವು ಕೇತುವಿನ 7-ವರ್ಷದ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ಆಧ್ಯಾತ್ಮಿಕ ಸಾಕ್ಷಾತ್ಕಾರ, ಸಂಶೋಧನೆ, ತಾತ್ವಿಕ ಪಾಂಡಿತ್ಯ ಮತ್ತು ದೂರದ ಪ್ರಯಾಣ ಅಥವಾ ವಿದೇಶಿ ವಸಾಹತುಗಾಗಿ ಆಳವಾದ ಅಧ್ಯಾಯ. ಉನ್ನತ ಅಂತಃಪ್ರಜ್ಞೆಯು ನಿಮ್ಮನ್ನು ಪ್ರತಿಕೂಲತೆಯಿಂದ ರಕ್ಷಿಸುತ್ತದೆ. ನಿಸ್ವಾರ್ಥ ಪರೋಪಕಾರವನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ.",
-            "mr": f"तुम्ही केतूच्या ७ वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. अध्यात्मिक अनुभूती, संशोधन, तात्विक प्रभुत्व आणि लांब पल्ल्याच्या प्रवासासाठी किंवा परदेशी सेटलमेंटसाठी एक गहन अध्याय. उच्च अंतर्ज्ञान तुम्हाला संकटांपासून वाचवते. निःस्वार्थ परोपकाराचा सराव करा."
+            "mr": f"तुम्ही केतूच्या ७ वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. अध्यात्मिक अनुभूती, संशोधन, तात्विक प्रभुत्व आणि लांब पल्ल्याच्या प्रवासासाठी किंवा परदेशी सेटलमेंटसाठी एक गहन अध्याय. उच्च अंतर्ज्ञान तुम्हाला संकटांपासून वाचवते. निःस्वार्थ परोपकाराचा सराव करा.",
+            "ta": f"நீங்கள் கேதுவின் 7 வருட மகாதசையை கடந்து வருகிறீர்கள் ( {active_md_planet} ). ஆன்மீக உணர்தல், ஆராய்ச்சி, தத்துவ தேர்ச்சி மற்றும் நீண்ட தூர பயணம் அல்லது வெளிநாட்டு குடியேற்றத்திற்கான ஆழமான அத்தியாயம். உயர் உள்ளுணர்வு உங்களை துன்பங்களிலிருந்து பாதுகாக்கிறது. தன்னலமற்ற தொண்டு செய்யுங்கள்.",
+            "te": f"మీరు కేతువు ( {active_md_planet} ) యొక్క 7 సంవత్సరాల మహాదశలో ప్రయాణిస్తున్నారు. ఆధ్యాత్మిక సాక్షాత్కారం, పరిశోధన, తాత్విక పాండిత్యం మరియు సుదూర ప్రయాణం లేదా విదేశీ సెటిల్‌మెంట్ కోసం లోతైన అధ్యాయం. అధిక అంతర్ దృష్టి మిమ్మల్ని ప్రతికూలతల నుండి రక్షిస్తుంది. నిస్వార్థ పరోపకారాన్ని అభ్యసించండి.",
+            "bn": f"You are traversing the 7-Year Mahadasha of Ketu ( {active_md_planet} ). A profound chapter for spiritual realization, research, philosophical mastery, and long-distance travel or foreign settlement. High intuition protects you from adversities. Practice selfless philanthropy.",
+            "ml": f"You are traversing the 7-Year Mahadasha of Ketu ( {active_md_planet} ). A profound chapter for spiritual realization, research, philosophical mastery, and long-distance travel or foreign settlement. High intuition protects you from adversities. Practice selfless philanthropy.",
+            "pa": f"You are traversing the 7-Year Mahadasha of Ketu ( {active_md_planet} ). A profound chapter for spiritual realization, research, philosophical mastery, and long-distance travel or foreign settlement. High intuition protects you from adversities. Practice selfless philanthropy."
 
 
 
@@ -7011,7 +7341,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ શનિદેવ ({active_md_planet}) ની 8-વર્ષીય મહાદશામાં છો. આ કર્મ ફળ, અથાક પરિશ્રમ, સ્થાવર મિલકતો અને કાયમી સામ્રાજ્ય રચવાનો ગાળો છે. શોર્ટકટ ટાળવા અને ધીરજ રાખવાથી અનંત સફળતા મળશે.",
 
             "kn": f"ನೀವು ಶನಿಯ 8 ವರ್ಷಗಳ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ಪರಿಶ್ರಮ, ಕರ್ಮ ನ್ಯಾಯ, ಘನ ಸಂಪತ್ತಿನ ಅಡಿಪಾಯ ಮತ್ತು ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಬಲವರ್ಧನೆಯ ಮಹಾ ಚಕ್ರ. ಕಠಿಣ ಪರಿಶ್ರಮವು ಮುರಿಯಲಾಗದ ಸಾಮ್ರಾಜ್ಯದ ಕಟ್ಟಡವಾಗಿ ಅನುವಾದಿಸುತ್ತದೆ. ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ತಪ್ಪಿಸಿ ಮತ್ತು ಶಿಸ್ತನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ.",
-            "mr": f"तुम्ही शनीच्या 8-वर्षीय महादशा ( {active_md_planet} ) पार करत आहात. चिकाटी, कर्म न्याय, भक्कम संपत्ती पाया आणि रिअल इस्टेट एकत्रीकरणाचे भव्य चक्र. कठोर परिश्रमाचे भाषांतर अटूट साम्राज्याच्या उभारणीत होते. शॉर्टकट टाळा आणि शिस्त ठेवा."
+            "mr": f"तुम्ही शनीच्या 8-वर्षीय महादशा ( {active_md_planet} ) पार करत आहात. चिकाटी, कर्म न्याय, भक्कम संपत्ती पाया आणि रिअल इस्टेट एकत्रीकरणाचे भव्य चक्र. कठोर परिश्रमाचे भाषांतर अटूट साम्राज्याच्या उभारणीत होते. शॉर्टकट टाळा आणि शिस्त ठेवा.",
+            "ta": f"நீங்கள் சனியின் 8 வருட மகாதசையை கடந்து வருகிறீர்கள் ( {active_md_planet} ). விடாமுயற்சி, கர்ம நீதி, உறுதியான செல்வ அடித்தளங்கள் மற்றும் ரியல் எஸ்டேட் ஒருங்கிணைப்பு ஆகியவற்றின் பெரும் சுழற்சி. கடின உழைப்பு என்பது உடைக்க முடியாத பேரரசு கட்டிடமாக மாறுகிறது. குறுக்குவழிகளைத் தவிர்த்து ஒழுக்கத்தைப் பேணுங்கள்.",
+            "te": f"మీరు శని ( {active_md_planet} ) యొక్క 8 సంవత్సరాల మహాదశను దాటుతున్నారు. పట్టుదల, కర్మ న్యాయం, ఘన సంపద పునాదులు మరియు రియల్ ఎస్టేట్ ఏకీకరణ యొక్క గొప్ప చక్రం. హార్డ్ వర్క్ అన్ బ్రేకబుల్ ఎంపైర్ బిల్డింగ్‌గా మారుతుంది. సత్వరమార్గాలను నివారించండి మరియు క్రమశిక్షణను కొనసాగించండి.",
+            "bn": f"You are traversing the 8-Year Mahadasha of Saturn ( {active_md_planet} ). The grand cycle of perseverance, karmic justice, solid wealth foundations, and real estate consolidation. Hard work translates into unbreakable empire building. Avoid shortcuts and maintain discipline.",
+            "ml": f"You are traversing the 8-Year Mahadasha of Saturn ( {active_md_planet} ). The grand cycle of perseverance, karmic justice, solid wealth foundations, and real estate consolidation. Hard work translates into unbreakable empire building. Avoid shortcuts and maintain discipline.",
+            "pa": f"You are traversing the 8-Year Mahadasha of Saturn ( {active_md_planet} ). The grand cycle of perseverance, karmic justice, solid wealth foundations, and real estate consolidation. Hard work translates into unbreakable empire building. Avoid shortcuts and maintain discipline."
 
 
 
@@ -7034,7 +7369,12 @@ def generate_three_tier_predictions(
             "gu": f"આપ મંગળ ({active_md_planet}) ની 9-વર્ષીય મહાદશામાં છો. આ અદમ્ય ઉત્સાહ, સાહસ, જમીન-મિલકતના સોદા અને વહીવટી નેતૃત્વનો સમય છે. ઉતાવળિયો ગુસ્સો ટાળીને લીધેલા નિર્ણયો વિજય અપાવશે.",
 
             "kn": f"ನೀವು ಮಂಗಳ ಗ್ರಹದ 9 ವರ್ಷಗಳ ಮಹಾದಶಾವನ್ನು ( {active_md_planet} ) ದಾಟುತ್ತಿರುವಿರಿ. ಶೌರ್ಯ, ಭೌತಿಕ ಚಾಲನೆ, ಸ್ಪರ್ಧಾತ್ಮಕ ಪ್ರಾಬಲ್ಯ, ರಿಯಲ್ ಎಸ್ಟೇಟ್ ವ್ಯವಹಾರಗಳು ಮತ್ತು ಕಾರ್ಯನಿರ್ವಾಹಕ ಆಜ್ಞೆಯ ಕ್ರಿಯಾತ್ಮಕ ಅವಧಿ. ದಿಟ್ಟ ನಡೆಗಳು ನಿರ್ಣಾಯಕ ವಿಜಯಗಳನ್ನು ತರುತ್ತವೆ. ಹಠಾತ್ ಕೋಪ ಮತ್ತು ರಕ್ತದೊತ್ತಡವನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ನಿರ್ವಹಿಸಿ.",
-            "mr": f"तुम्ही मंगळाच्या 9-वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. शौर्य, भौतिक चालना, स्पर्धात्मक वर्चस्व, रिअल इस्टेट सौदे आणि कार्यकारी आदेश यांचा गतिशील कालावधी. धाडसी चाली निर्णायक विजय मिळवतात. आवेगपूर्ण राग आणि रक्तदाब काटेकोरपणे नियंत्रित ठेवा."
+            "mr": f"तुम्ही मंगळाच्या 9-वर्षांच्या महादशा ( {active_md_planet} ) पार करत आहात. शौर्य, भौतिक चालना, स्पर्धात्मक वर्चस्व, रिअल इस्टेट सौदे आणि कार्यकारी आदेश यांचा गतिशील कालावधी. धाडसी चाली निर्णायक विजय मिळवतात. आवेगपूर्ण राग आणि रक्तदाब काटेकोरपणे नियंत्रित ठेवा.",
+            "ta": f"நீங்கள் செவ்வாய் கிரகத்தின் 9 வருட மகாதசையை ( {active_md_planet} ) கடந்து வருகிறீர்கள். வீரம், உடல் இயக்கம், போட்டி ஆதிக்கம், ரியல் எஸ்டேட் ஒப்பந்தங்கள் மற்றும் நிர்வாகக் கட்டளை ஆகியவற்றின் மாறும் காலம். துணிச்சலான நகர்வுகள் தீர்க்கமான வெற்றிகளைத் தரும். மனக்கிளர்ச்சி கோபத்தையும் இரத்த அழுத்தத்தையும் கண்டிப்பாக நிர்வகிக்கவும்.",
+            "te": f"మీరు అంగారకుడి 9-సంవత్సరాల మహాదశను ( {active_md_planet} ) దాటుతున్నారు. శౌర్యం, భౌతిక డ్రైవ్, పోటీ ఆధిపత్యం, రియల్ ఎస్టేట్ ఒప్పందాలు మరియు ఎగ్జిక్యూటివ్ కమాండ్ యొక్క డైనమిక్ కాలం. సాహసోపేతమైన ఎత్తుగడలు నిర్ణయాత్మక విజయాలను అందిస్తాయి. ఉద్రేకపూరిత కోపం మరియు రక్తపోటును ఖచ్చితంగా నిర్వహించండి.",
+            "bn": f"আপনি মঙ্গল গ্রহের 9-বছরের মহাদশা অতিক্রম করছেন ( {active_md_planet} )। বীরত্ব, শারীরিক ড্রাইভ, প্রতিযোগিতামূলক আধিপত্য, রিয়েল এস্টেট ডিল এবং এক্সিকিউটিভ কমান্ডের একটি গতিশীল সময়। সাহসী পদক্ষেপগুলি সিদ্ধান্তমূলক বিজয় নিয়ে আসে। আবেগপ্রবণ রাগ এবং রক্তচাপ কঠোরভাবে নিয়ন্ত্রণে রাখুন।",
+            "ml": f"You are traversing the 9-Year Mahadasha of Mars ( {active_md_planet} ). A dynamic period of valor, physical drive, competitive dominance, real estate deals, and executive command. Bold moves bring decisive victories. Keep impulsive anger and blood pressure strictly managed.",
+            "pa": f"You are traversing the 9-Year Mahadasha of Mars ( {active_md_planet} ). A dynamic period of valor, physical drive, competitive dominance, real estate deals, and executive command. Bold moves bring decisive victories. Keep impulsive anger and blood pressure strictly managed."
 
 
 
@@ -7085,7 +7425,12 @@ def generate_three_tier_predictions(
             "gu": "અધિકાર અને નવી શરૂઆતનું વર્ષ: ઉચ્ચ પદ, પ્રમોશન, નેતૃત્વની તકો અને સરકારી કાર્યોમાં વિશેષ યશ.",
 
             "kn": 'ಅಧಿಕಾರದ ವರ್ಷ ಮತ್ತು ಹೊಸ ವೃತ್ತಿಜೀವನದ ಪ್ರಗತಿಗಳು: ಹೆಚ್ಚಿನ ಗುರುತಿಸುವಿಕೆ, ಪ್ರಚಾರ, ನಾಯಕತ್ವದ ಕಾರ್ಯಯೋಜನೆಗಳು ಮತ್ತು ಆಡಳಿತಾತ್ಮಕ ವಿಜಯಗಳು.',
-            "mr": 'प्राधिकरणाचे वर्ष आणि नवीन कारकीर्दीतील प्रगती: उच्च मान्यता, पदोन्नती, नेतृत्व असाइनमेंट आणि प्रशासकीय विजय.'
+            "mr": 'प्राधिकरणाचे वर्ष आणि नवीन कारकीर्दीतील प्रगती: उच्च मान्यता, पदोन्नती, नेतृत्व असाइनमेंट आणि प्रशासकीय विजय.',
+            "ta": 'அதிகாரம் பெற்ற ஆண்டு & புதிய தொழில் முன்னேற்றங்கள்: உயர் அங்கீகாரம், பதவி உயர்வு, தலைமைப் பணிகள் மற்றும் நிர்வாக வெற்றிகள்.',
+            "te": 'అధికారం సంవత్సరం & కొత్త కెరీర్ పురోగతి: అధిక గుర్తింపు, ప్రమోషన్, నాయకత్వ అసైన్\u200cమెంట్\u200cలు మరియు అడ్మినిస్ట్రేటివ్ విజయాలు.',
+            "bn": 'Year of Authority & New Career Breakthroughs: High recognition, promotion, leadership assignments, and administrative triumphs.',
+            "ml": 'Year of Authority & New Career Breakthroughs: High recognition, promotion, leadership assignments, and administrative triumphs.',
+            "pa": 'Year of Authority & New Career Breakthroughs: High recognition, promotion, leadership assignments, and administrative triumphs.'
 
 
 
@@ -7108,7 +7453,12 @@ def generate_three_tier_predictions(
             "gu": "ભાગીદારી અને રચનાત્મક સંતુલનનું વર્ષ: સંયુક્ત વેપાર, કરારો અને કલા ક્ષેત્રે ઉત્તમ પરિણામો આપશે.",
 
             "kn": 'ಭಾವನಾತ್ಮಕ ಪಾಲುದಾರಿಕೆಗಳು ಮತ್ತು ಸೃಜನಾತ್ಮಕ ಸಮತೋಲನದ ವರ್ಷ: ಜಂಟಿ ಉದ್ಯಮಗಳು, ರಾಜತಾಂತ್ರಿಕ ಮಾತುಕತೆಗಳು ಮತ್ತು ಕಲಾತ್ಮಕ ಅಭಿವ್ಯಕ್ತಿಗಳಿಗೆ ಮಂಗಳಕರ.',
-            "mr": 'भावनिक भागीदारी आणि सर्जनशील संतुलनाचे वर्ष: संयुक्त उपक्रम, राजनयिक वाटाघाटी आणि कलात्मक अभिव्यक्तीसाठी शुभ.'
+            "mr": 'भावनिक भागीदारी आणि सर्जनशील संतुलनाचे वर्ष: संयुक्त उपक्रम, राजनयिक वाटाघाटी आणि कलात्मक अभिव्यक्तीसाठी शुभ.',
+            "ta": 'உணர்ச்சி கூட்டாண்மை மற்றும் ஆக்கப்பூர்வமான இருப்பு ஆண்டு: கூட்டு முயற்சிகள், இராஜதந்திர பேச்சுவார்த்தைகள் மற்றும் கலை வெளிப்பாடுகளுக்கு ஏற்றது.',
+            "te": 'భావోద్వేగ భాగస్వామ్యాలు & క్రియేటివ్ బ్యాలెన్స్ సంవత్సరం: జాయింట్ వెంచర్లు, దౌత్య చర్చలు మరియు కళాత్మక వ్యక్తీకరణలకు శుభప్రదం.',
+            "bn": 'Year of Emotional Partnerships & Creative Balance: Auspicious for joint ventures, diplomatic negotiations, and artistic expressions.',
+            "ml": 'Year of Emotional Partnerships & Creative Balance: Auspicious for joint ventures, diplomatic negotiations, and artistic expressions.',
+            "pa": 'Year of Emotional Partnerships & Creative Balance: Auspicious for joint ventures, diplomatic negotiations, and artistic expressions.'
 
 
 
@@ -7131,7 +7481,12 @@ def generate_three_tier_predictions(
             "gu": "જ્ઞાન, પરિવારમાં શુભ પ્રસંગો અને ધનવૃદ્ધિનું વર્ષ: ઉચ્ચ અભ્યાસ, વડીલોના આશીર્વાદ અને નાણાકીય પ્રગતિ.",
 
             "kn": 'ಬುದ್ಧಿವಂತಿಕೆಯ ವರ್ಷ, ಕುಟುಂಬ ವಿಸ್ತರಣೆ ಮತ್ತು ಸಂಪತ್ತಿನ ಗುಣಕ: ಶೈಕ್ಷಣಿಕ ಸಾಧನೆಗಳು, ಗುರು ಮಾರ್ಗದರ್ಶನ, ಹೆಚ್ಚಿನ ಆರ್ಥಿಕ ಲಾಭಗಳು ಮತ್ತು ಕುಟುಂಬ ಆಚರಣೆಗಳು.',
-            "mr": 'शहाणपणाचे वर्ष, कौटुंबिक विस्तार आणि संपत्ती गुणक: शैक्षणिक यश, गुरू मार्गदर्शन, उच्च आर्थिक लाभ आणि कौटुंबिक उत्सव.'
+            "mr": 'शहाणपणाचे वर्ष, कौटुंबिक विस्तार आणि संपत्ती गुणक: शैक्षणिक यश, गुरू मार्गदर्शन, उच्च आर्थिक लाभ आणि कौटुंबिक उत्सव.',
+            "ta": 'ஞானம், குடும்ப விரிவாக்கம் & செல்வம் பெருகும் ஆண்டு: கல்வி சாதனைகள், குரு வழிகாட்டுதல், அதிக நிதி ஆதாயங்கள் மற்றும் குடும்ப கொண்டாட்டங்கள்.',
+            "te": 'జ్ఞానం యొక్క సంవత్సరం, కుటుంబ విస్తరణ & సంపద గుణకం: విద్యావిషయక విజయాలు, గురు మార్గదర్శకత్వం, అధిక ఆర్థిక లాభాలు మరియు కుటుంబ వేడుకలు.',
+            "bn": 'Year of Wisdom, Family Expansion & Wealth Multiplier: Academic achievements, guru guidance, high financial gains, and family celebrations.',
+            "ml": 'Year of Wisdom, Family Expansion & Wealth Multiplier: Academic achievements, guru guidance, high financial gains, and family celebrations.',
+            "pa": 'Year of Wisdom, Family Expansion & Wealth Multiplier: Academic achievements, guru guidance, high financial gains, and family celebrations.'
 
 
 
@@ -7154,7 +7509,12 @@ def generate_three_tier_predictions(
             "gu": "અણધાર્યા ફેરફારો અને ટેકનિકલ પ્રગતિનું વર્ષ: નવીન તકો, વિદેશી સંપર્કો; લખાણો અને વાહનોમાં સાવચેતી રાખવી.",
 
             "kn": 'ಹಠಾತ್ ಬದಲಾವಣೆಗಳು ಮತ್ತು ತಾಂತ್ರಿಕ ನಾವೀನ್ಯತೆಗಳ ವರ್ಷ: ಅಸಾಂಪ್ರದಾಯಿಕ ಅವಕಾಶಗಳು, ವಿದೇಶಿ ಸಂಪರ್ಕಗಳು; ಕಟ್ಟುನಿಟ್ಟಾದ ಒಪ್ಪಂದದ ಜಾಗರೂಕತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಿ.',
-            "mr": 'अचानक बदल आणि तांत्रिक नवकल्पना: अपारंपरिक संधी, परदेशी कनेक्शन; कडक कंत्राटी दक्षता ठेवा.'
+            "mr": 'अचानक बदल आणि तांत्रिक नवकल्पना: अपारंपरिक संधी, परदेशी कनेक्शन; कडक कंत्राटी दक्षता ठेवा.',
+            "ta": 'திடீர் மாற்றங்கள் மற்றும் தொழில்நுட்ப கண்டுபிடிப்புகளின் ஆண்டு: வழக்கத்திற்கு மாறான வாய்ப்புகள், வெளிநாட்டு தொடர்புகள்; கடுமையான ஒப்பந்த விழிப்புணர்வை பராமரிக்கவும்.',
+            "te": 'ఆకస్మిక మార్పులు & సాంకేతిక ఆవిష్కరణల సంవత్సరం: సంప్రదాయేతర అవకాశాలు, విదేశీ కనెక్షన్లు; కఠినమైన ఒప్పంద విజిలెన్స్ నిర్వహించండి.',
+            "bn": 'Year of Sudden Shifts & Technical Innovation: Unconventional opportunities, foreign connections; maintain strict contractual vigilance.',
+            "ml": 'Year of Sudden Shifts & Technical Innovation: Unconventional opportunities, foreign connections; maintain strict contractual vigilance.',
+            "pa": 'Year of Sudden Shifts & Technical Innovation: Unconventional opportunities, foreign connections; maintain strict contractual vigilance.'
 
 
 
@@ -7177,7 +7537,12 @@ def generate_three_tier_predictions(
             "gu": "વેપાર વૃદ્ધિ અને પ્રચુર ધનલાભનું વર્ષ: નવા કરારો, માર્કેટિંગમાં સફળતા, મુસાફરી અને ઉત્તમ રોકડ પ્રવાહ.",
 
             "kn": 'ವಾಣಿಜ್ಯ ವಿಸ್ತರಣೆ ಮತ್ತು ಹೆಚ್ಚಿನ ಲಿಕ್ವಿಡಿಟಿಯ ವರ್ಷ: ಲಾಭದಾಯಕ ವ್ಯಾಪಾರ ವ್ಯಾಪಾರ, ತ್ವರಿತ ವ್ಯವಹಾರ ವಹಿವಾಟು, ಪ್ರಯಾಣ ಮತ್ತು ಬಲವಾದ ನಗದು ಹರಿವು.',
-            "mr": 'व्यावसायिक विस्ताराचे वर्ष आणि उच्च तरलता: आकर्षक व्यवसाय व्यापार, झटपट व्यवहार, प्रवास आणि मजबूत रोख प्रवाह.'
+            "mr": 'व्यावसायिक विस्ताराचे वर्ष आणि उच्च तरलता: आकर्षक व्यवसाय व्यापार, झटपट व्यवहार, प्रवास आणि मजबूत रोख प्रवाह.',
+            "ta": 'வணிக விரிவாக்கம் மற்றும் அதிக பணப்புழக்கம் ஆண்டு: இலாபகரமான வணிக வர்த்தகம், விரைவான ஒப்பந்த விற்றுமுதல், பயணம் மற்றும் வலுவான பணப்புழக்கம்.',
+            "te": 'వాణిజ్య విస్తరణ & అధిక లిక్విడిటీ సంవత్సరం: లాభదాయకమైన వ్యాపార వ్యాపారం, త్వరిత డీల్ టర్నోవర్, ప్రయాణం మరియు బలమైన నగదు ప్రవాహం.',
+            "bn": 'Year of Commercial Expansion & High Liquidity: Lucrative business trading, quick deal turnover, travel, and strong cash flow.',
+            "ml": 'Year of Commercial Expansion & High Liquidity: Lucrative business trading, quick deal turnover, travel, and strong cash flow.',
+            "pa": 'Year of Commercial Expansion & High Liquidity: Lucrative business trading, quick deal turnover, travel, and strong cash flow.'
 
 
 
@@ -7200,7 +7565,12 @@ def generate_three_tier_predictions(
             "gu": "વૈભવ, દાંપત્ય સુખ અને વાહન-મિલકતનું વર્ષ: નવા વાહનની ખરીદી, ઘર સુશોભન અને સંબધોમાં મધુરતા.",
 
             "kn": 'ಐಷಾರಾಮಿ ವರ್ಷ, ವೈವಾಹಿಕ ಆನಂದ ಮತ್ತು ಆಸ್ತಿ ಸೌಕರ್ಯಗಳು: ಐಷಾರಾಮಿ ವಾಹನಗಳ ಖರೀದಿ, ಮನೆ ಸುಂದರೀಕರಣ, ಸಾಮರಸ್ಯ ಸಂಬಂಧಗಳು ಮತ್ತು ಸ್ತ್ರೀ ಬೆಂಬಲ.',
-            "mr": 'चैनीचे वर्ष, वैवाहिक आनंद आणि मालमत्ता सोई: आलिशान वाहनांची खरेदी, घराचे सुशोभीकरण, सुसंवादी संबंध आणि महिला समर्थन.'
+            "mr": 'चैनीचे वर्ष, वैवाहिक आनंद आणि मालमत्ता सोई: आलिशान वाहनांची खरेदी, घराचे सुशोभीकरण, सुसंवादी संबंध आणि महिला समर्थन.',
+            "ta": 'ஆடம்பரங்கள், திருமண மகிழ்ச்சி மற்றும் சொத்து வசதிகள்: ஆடம்பர வாகனங்கள் வாங்குதல், வீட்டை அழகுபடுத்துதல், இணக்கமான உறவுகள் மற்றும் பெண் ஆதரவு.',
+            "te": 'లగ్జరీల సంవత్సరం, వైవాహిక ఆనందం & ఆస్తి సౌకర్యాలు: విలాసవంతమైన వాహనాల కొనుగోలు, ఇంటి సుందరీకరణ, సామరస్య సంబంధాలు మరియు స్త్రీ మద్దతు.',
+            "bn": 'Year of Luxuries, Marital Bliss & Asset Comforts: Purchase of luxury vehicles, home beautification, harmonious relationships, and female support.',
+            "ml": 'Year of Luxuries, Marital Bliss & Asset Comforts: Purchase of luxury vehicles, home beautification, harmonious relationships, and female support.',
+            "pa": 'Year of Luxuries, Marital Bliss & Asset Comforts: Purchase of luxury vehicles, home beautification, harmonious relationships, and female support.'
 
 
 
@@ -7223,7 +7593,12 @@ def generate_three_tier_predictions(
             "gu": "આધ્યાત્મિક ઉન્નતિ, સંશોધન અને વિદેશ પ્રવાસનું વર્ષ: ઊંડું ચિંતન, યાત્રાઓ અને આંતરિક શાંતિ.",
 
             "kn": 'ಆಧ್ಯಾತ್ಮಿಕ ಜಾಗೃತಿ ಮತ್ತು ದೂರದ ಪ್ರಯಾಣದ ವರ್ಷ: ಆಳವಾದ ಸಂಶೋಧನೆ, ತಾತ್ವಿಕ ಸ್ಪಷ್ಟತೆ, ವಿದೇಶಿ ಪ್ರಯಾಣಗಳು ಮತ್ತು ಶಾಂತಿಯುತ ಆಂತರಿಕ ತೃಪ್ತಿ.',
-            "mr": 'अध्यात्मिक प्रबोधन आणि दूरच्या प्रवासाचे वर्ष: सखोल संशोधन, तात्विक स्पष्टता, परदेशी प्रवास आणि शांत आंतरिक समाधान.'
+            "mr": 'अध्यात्मिक प्रबोधन आणि दूरच्या प्रवासाचे वर्ष: सखोल संशोधन, तात्विक स्पष्टता, परदेशी प्रवास आणि शांत आंतरिक समाधान.',
+            "ta": 'ஆன்மீக விழிப்புணர்வு மற்றும் தொலைதூரப் பயணம்: ஆழ்ந்த ஆராய்ச்சி, தத்துவத் தெளிவு, வெளிநாட்டுப் பயணங்கள் மற்றும் அமைதியான உள் திருப்தி.',
+            "te": 'ఆధ్యాత్మిక మేల్కొలుపు & దూర ప్రయాణ సంవత్సరం: లోతైన పరిశోధన, తాత్విక స్పష్టత, విదేశీ ప్రయాణాలు మరియు శాంతియుత అంతర్గత సంతృప్తి.',
+            "bn": 'Year of Spiritual Awakening & Far Travel: Deep research, philosophical clarity, foreign journeys, and peaceful inner contentment.',
+            "ml": 'Year of Spiritual Awakening & Far Travel: Deep research, philosophical clarity, foreign journeys, and peaceful inner contentment.',
+            "pa": 'Year of Spiritual Awakening & Far Travel: Deep research, philosophical clarity, foreign journeys, and peaceful inner contentment.'
 
 
 
@@ -7246,7 +7621,12 @@ def generate_three_tier_predictions(
             "gu": "કર્મ ફળ અને સ્થાવર મિલકત પ્રાપ્તિનું વર્ષ: મજબૂત વેપાર પાયો, જમીન-મકાન ખરીદી અને ગંભીર સિદ્ધિઓ.",
 
             "kn": 'ಕರ್ಮ ಫಲದ ವರ್ಷ ಮತ್ತು ಘನ ಆಸ್ತಿ ಬಲವರ್ಧನೆ: ಕಾಂಕ್ರೀಟ್ ವ್ಯಾಪಾರ ಅಡಿಪಾಯಗಳು, ದೀರ್ಘಾವಧಿಯ ಹೂಡಿಕೆಗಳು, ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಸ್ವಾಧೀನಗಳು.',
-            "mr": 'कर्मिक फळ आणि ठोस मालमत्ता एकत्रीकरणाचे वर्ष: ठोस व्यवसाय पाया, दीर्घकालीन गुंतवणूक, रिअल इस्टेट अधिग्रहण.'
+            "mr": 'कर्मिक फळ आणि ठोस मालमत्ता एकत्रीकरणाचे वर्ष: ठोस व्यवसाय पाया, दीर्घकालीन गुंतवणूक, रिअल इस्टेट अधिग्रहण.',
+            "ta": 'கர்ம பலன் மற்றும் திடமான சொத்து ஒருங்கிணைப்பு ஆண்டு: கான்கிரீட் வணிக அடித்தளங்கள், நீண்ட கால முதலீடுகள், ரியல் எஸ்டேட் கையகப்படுத்துதல்.',
+            "te": 'కర్మ ఫలాలు & ఘన ఆస్తి ఏకీకరణ సంవత్సరం: కాంక్రీట్ వ్యాపార పునాదులు, దీర్ఘకాలిక పెట్టుబడులు, రియల్ ఎస్టేట్ సముపార్జనలు.',
+            "bn": 'কার্মিক ফল ও সলিড প্রপার্টি একত্রীকরণের বছর: কংক্রিট ব্যবসার ভিত্তি, দীর্ঘমেয়াদী বিনিয়োগ, রিয়েল এস্টেট অধিগ্রহণ।',
+            "ml": 'Year of Karmic Fruition & Solid Property Consolidation: Concrete business foundations, long-term investments, real estate acquisitions.',
+            "pa": 'Year of Karmic Fruition & Solid Property Consolidation: Concrete business foundations, long-term investments, real estate acquisitions.'
 
 
 
@@ -7269,7 +7649,12 @@ def generate_three_tier_predictions(
             "gu": "ઊર્જા, સાહસ અને ધ્યેય પ્રાપ્તિનું વર્ષ: સાહસિક નિર્ણયો, જૂની અડચણોનો અંત; વિવાદો ટાળવા.",
 
             "kn": 'ಡೈನಾಮಿಕ್ ಎನರ್ಜಿ, ಧೈರ್ಯ ಮತ್ತು ದಿಟ್ಟ ವಿಜಯದ ವರ್ಷ: ನಿರ್ಣಾಯಕ ಉಪಕ್ರಮಗಳು, ಹಳೆಯ ಅಡಚಣೆಗಳನ್ನು ತೆರವುಗೊಳಿಸುವುದು, ಆಡಳಿತಾತ್ಮಕ ಆಜ್ಞೆ; ಬಿಸಿಯಾದ ವಿವಾದಗಳನ್ನು ತಪ್ಪಿಸಿ.',
-            "mr": 'डायनॅमिक एनर्जी, साहस आणि धाडसी विजयाचे वर्ष: निर्णायक पुढाकार, जुने अडथळे दूर करणे, प्रशासकीय आदेश; गरम वाद टाळा.'
+            "mr": 'डायनॅमिक एनर्जी, साहस आणि धाडसी विजयाचे वर्ष: निर्णायक पुढाकार, जुने अडथळे दूर करणे, प्रशासकीय आदेश; गरम वाद टाळा.',
+            "ta": 'டைனமிக் ஆற்றல், தைரியம் மற்றும் தைரியமான வெற்றியின் ஆண்டு: தீர்க்கமான முயற்சிகள், பழைய தடைகளை நீக்குதல், நிர்வாக கட்டளை; சூடான சச்சரவுகளைத் தவிர்க்கவும்.',
+            "te": 'డైనమిక్ ఎనర్జీ, ధైర్యం & బోల్డ్ కాంక్వెస్ట్ సంవత్సరం: నిర్ణయాత్మక కార్యక్రమాలు, పాత అడ్డంకులను తొలగించడం, పరిపాలనా ఆదేశం; వేడి వివాదాలను నివారించండి.',
+            "bn": 'গতিশীল শক্তি, সাহস এবং সাহসী বিজয়ের বছর: সিদ্ধান্তমূলক উদ্যোগ, পুরানো বাধা দূর করা, প্রশাসনিক আদেশ; উত্তপ্ত বিরোধ এড়িয়ে চলুন।',
+            "ml": 'Year of Dynamic Energy, Courage & Bold Conquest: Decisive initiatives, clearing old hurdles, administrative command; avoid heated disputes.',
+            "pa": 'Year of Dynamic Energy, Courage & Bold Conquest: Decisive initiatives, clearing old hurdles, administrative command; avoid heated disputes.'
 
 
 
@@ -7312,7 +7697,12 @@ def generate_three_tier_predictions(
                 "gu": ["ઉચ્ચ અધિકારીઓ કે વડીલો સાથે બેઠક કરો", "નવા વહીવટી નિર્ણયો લો", "સવારે સૂર્યને અર્ઘ્ય આપો"],
 
                 "kn": ['ಸರ್ಕಾರಿ ಅಧಿಕಾರಿಗಳು ಅಥವಾ ಹಿರಿಯ ನಿರ್ವಹಣೆಯನ್ನು ಭೇಟಿ ಮಾಡಿ', 'ದಪ್ಪ ಕಾರ್ಯಕಾರಿ ಉಪಕ್ರಮಗಳನ್ನು ಪ್ರಾರಂಭಿಸಿ', 'ಬೆಳಿಗ್ಗೆ ಸೂರ್ಯ ಅರ್ಘ್ಯ ಮಾಡಿ'],
-                "mr": ['सरकारी अधिकारी किंवा वरिष्ठ व्यवस्थापनाला भेटा', 'धाडसी कार्यकारी उपक्रम लाँच करा', 'सकाळी सूर्य अर्घ्य करावे']
+                "mr": ['सरकारी अधिकारी किंवा वरिष्ठ व्यवस्थापनाला भेटा', 'धाडसी कार्यकारी उपक्रम लाँच करा', 'सकाळी सूर्य अर्घ्य करावे'],
+                "ta": ['அரசு அதிகாரிகள் அல்லது மூத்த நிர்வாகத்தை சந்திக்கவும்', 'தைரியமான நிர்வாக முயற்சிகளைத் தொடங்கவும்', 'காலை சூர்ய அர்க்கியம் செய்யவும்'],
+                "te": ['ప్రభుత్వ అధికారులు లేదా సీనియర్ మేనేజ్\u200cమెంట్\u200cను కలవండి', 'సాహసోపేత కార్యనిర్వాహక కార్యక్రమాలను ప్రారంభించండి', 'ఉదయం సూర్య అర్ఘ్యం చేయండి'],
+                "bn": ['Meet government authorities or senior management', 'সাহসী নির্বাহী উদ্যোগ চালু করুন', 'সকালে সূর্য অর্ঘ্য সম্পাদন করুন'],
+                "ml": ['Meet government authorities or senior management', 'Launch bold executive initiatives', 'Perform morning Surya Arghya'],
+                "pa": ['Meet government authorities or senior management', 'Launch bold executive initiatives', 'Perform morning Surya Arghya']
 
 
 
@@ -7335,7 +7725,12 @@ def generate_three_tier_predictions(
                 "gu": ["સાથીદારો સાથે અહંકારનો ટકરાવ ટાળવો", "બ્લડ પ્રેશર બાબતે બેદરકાર ન રહેવું"],
 
                 "kn": ['ಸಹೋದ್ಯೋಗಿಗಳೊಂದಿಗೆ ಅಹಂಕಾರದ ಘರ್ಷಣೆಯನ್ನು ತಪ್ಪಿಸಿ', 'ಹೃದಯರಕ್ತನಾಳದ ಆರೋಗ್ಯ ಅಥವಾ ರಕ್ತದೊತ್ತಡವನ್ನು ನಿರ್ಲಕ್ಷಿಸಬೇಡಿ'],
-                "mr": ['सहकाऱ्यांसोबत अहंकाराचे घर्षण टाळा', 'हृदय व रक्तवाहिन्यासंबंधी आरोग्य किंवा रक्तदाबाकडे दुर्लक्ष करू नका']
+                "mr": ['सहकाऱ्यांसोबत अहंकाराचे घर्षण टाळा', 'हृदय व रक्तवाहिन्यासंबंधी आरोग्य किंवा रक्तदाबाकडे दुर्लक्ष करू नका'],
+                "ta": ['சக ஊழியர்களுடன் ஈகோ உராய்வைத் தவிர்க்கவும்', 'இருதய ஆரோக்கியம் அல்லது இரத்த அழுத்தத்தை புறக்கணிக்காதீர்கள்'],
+                "te": ['సహోద్యోగులతో అహంకార ఘర్షణలకు దూరంగా ఉండండి', 'హృదయనాళ ఆరోగ్యాన్ని లేదా రక్తపోటును విస్మరించవద్దు'],
+                "bn": ['Avoid ego friction with colleagues', 'Do not ignore cardiovascular health or blood pressure'],
+                "ml": ['Avoid ego friction with colleagues', 'Do not ignore cardiovascular health or blood pressure'],
+                "pa": ['Avoid ego friction with colleagues', 'Do not ignore cardiovascular health or blood pressure']
 
 
 
@@ -7366,7 +7761,12 @@ def generate_three_tier_predictions(
                 "gu": ["ભાગીદારીના કરારો પૂરા કરો", "કલાત્મક અને ડિઝાઇનિંગ કાર્યો કરો", "માતાની સેવા-આશીર્વાદ લો"],
 
                 "kn": ['ಪಾಲುದಾರಿಕೆ ಒಪ್ಪಂದಗಳಿಗೆ ಸಹಿ ಮಾಡಿ', 'ಸೃಜನಶೀಲ ವಿನ್ಯಾಸ ಮತ್ತು ಮಾರ್ಕೆಟಿಂಗ್ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಿ', 'ತಾಯಿಯೊಂದಿಗೆ ಗುಣಮಟ್ಟದ ಸಮಯವನ್ನು ಕಳೆಯಿರಿ'],
-                "mr": ['भागीदारी करारांवर स्वाक्षरी करा', 'क्रिएटिव्ह डिझाइन आणि मार्केटिंगवर लक्ष केंद्रित करा', 'आईसोबत दर्जेदार वेळ घालवा']
+                "mr": ['भागीदारी करारांवर स्वाक्षरी करा', 'क्रिएटिव्ह डिझाइन आणि मार्केटिंगवर लक्ष केंद्रित करा', 'आईसोबत दर्जेदार वेळ घालवा'],
+                "ta": ['கூட்டு ஒப்பந்தங்களில் கையெழுத்திடுங்கள்', 'ஆக்கப்பூர்வமான வடிவமைப்பு மற்றும் சந்தைப்படுத்துதலில் கவனம் செலுத்துங்கள்', 'தாயுடன் தரமான நேரத்தை செலவிடுங்கள்'],
+                "te": ['భాగస్వామ్య ఒప్పందాలపై సంతకం చేయండి', 'సృజనాత్మక రూపకల్పన మరియు మార్కెటింగ్\u200cపై దృష్టి పెట్టండి', 'తల్లితో నాణ్యమైన సమయాన్ని గడపండి'],
+                "bn": ['অংশীদারি চুক্তি স্বাক্ষর করুন', 'Focus on creative design and marketing', 'Spend quality time with mother'],
+                "ml": ['Sign partnership agreements', 'Focus on creative design and marketing', 'Spend quality time with mother'],
+                "pa": ['Sign partnership agreements', 'Focus on creative design and marketing', 'Spend quality time with mother']
 
 
 
@@ -7389,7 +7789,12 @@ def generate_three_tier_predictions(
                 "gu": ["મૂડ સ્વિંગ્સ અને વધુ પડતો વિચાર ટાળવો", "મોડી રાત્રે કોઈ મોટો નાણાકીય નિર્ણય ન લેવો"],
 
                 "kn": ['ಮೂಡ್ ಸ್ವಿಂಗ್ ಮತ್ತು ಅತಿಯಾಗಿ ಯೋಚಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ', 'ತಡರಾತ್ರಿಯಲ್ಲಿ ಪ್ರಮುಖ ಹಣಕಾಸಿನ ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದನ್ನು ತಪ್ಪಿಸಿ'],
-                "mr": ['मूड स्विंग आणि अतिविचार टाळा', 'रात्री उशिरा मोठे आर्थिक निर्णय घेणे टाळा']
+                "mr": ['मूड स्विंग आणि अतिविचार टाळा', 'रात्री उशिरा मोठे आर्थिक निर्णय घेणे टाळा'],
+                "ta": ['மனநிலை மாற்றங்கள் மற்றும் அதிக சிந்தனையைத் தவிர்க்கவும்', 'இரவு நேரத்தில் முக்கிய நிதி முடிவுகளை எடுப்பதைத் தவிர்க்கவும்'],
+                "te": ['మానసిక కల్లోలం మరియు అతిగా ఆలోచించడం మానుకోండి', 'అర్థరాత్రి ముఖ్యమైన ఆర్థిక నిర్ణయాలు తీసుకోవడం మానుకోండి'],
+                "bn": ['Avoid mood swings and over-thinking', 'Refrain from taking major financial decisions late at night'],
+                "ml": ['Avoid mood swings and over-thinking', 'Refrain from taking major financial decisions late at night'],
+                "pa": ['Avoid mood swings and over-thinking', 'Refrain from taking major financial decisions late at night']
 
 
 
@@ -7420,7 +7825,12 @@ def generate_three_tier_predictions(
                 "gu": ["ગુરુજનો અને વડીલોના આશીર્વાદ લો", "જ્ઞાનવર્ધક અભ્યાસ કે કોર્સ શરૂ કરો", "ગાયને ચણા-ગોળ અર્પણ કરો"],
 
                 "kn": ['ಮಾರ್ಗದರ್ಶಕರು, ಶಿಕ್ಷಕರು ಮತ್ತು ಗುರುಗಳಿಂದ ಆಶೀರ್ವಾದ ಪಡೆಯಿರಿ', 'ಉನ್ನತ-ಮೌಲ್ಯದ ಶಿಕ್ಷಣ/ಪ್ರಮಾಣೀಕರಣಗಳಲ್ಲಿ ನೋಂದಾಯಿಸಿ', 'ಹಸುಗಳಿಗೆ ಹಳದಿ ಸಿಹಿ/ಚನವನ್ನು ಅರ್ಪಿಸಿ'],
-                "mr": ['गुरू, शिक्षक आणि गुरू यांचे आशीर्वाद घ्या', 'उच्च-मूल्य शिक्षण/प्रमाणपत्रांमध्ये नावनोंदणी करा', 'गायींना पिवळी मिठाई / चणे अर्पण करा']
+                "mr": ['गुरू, शिक्षक आणि गुरू यांचे आशीर्वाद घ्या', 'उच्च-मूल्य शिक्षण/प्रमाणपत्रांमध्ये नावनोंदणी करा', 'गायींना पिवळी मिठाई / चणे अर्पण करा'],
+                "ta": ['வழிகாட்டிகள், ஆசிரியர்கள் மற்றும் குருக்களின் ஆசிகளைப் பெறுங்கள்', 'உயர் மதிப்பு கல்வி/சான்றிதழ்களில் சேரவும்', 'பசுக்களுக்கு மஞ்சள் இனிப்பு/சனா வழங்கவும்'],
+                "te": ['గురువులు, గురువులు మరియు గురువుల నుండి ఆశీర్వాదం తీసుకోండి', 'అధిక-విలువ విద్య/సర్టిఫికేషన్\u200cలలో నమోదు చేసుకోండి', 'ఆవులకు పసుపు మిఠాయిలు/చానా అందించండి'],
+                "bn": ['Take blessings from mentors, teachers, and gurus', 'উচ্চ-মূল্য শিক্ষা/শংসাপত্রে নথিভুক্ত করুন', 'গরুকে হলুদ মিষ্টি/ছানা নিবেদন করুন'],
+                "ml": ['Take blessings from mentors, teachers, and gurus', 'Enroll in high-value education/certifications', 'Offer yellow sweets/chana to cows'],
+                "pa": ['Take blessings from mentors, teachers, and gurus', 'Enroll in high-value education/certifications', 'Offer yellow sweets/chana to cows']
 
 
 
@@ -7443,7 +7853,12 @@ def generate_three_tier_predictions(
                 "gu": ["વેપારની નૈતિકતા સાથે બાંધછોડ ન કરવી", "વધુ પડતો ભારે ખોરાક ટાળવો"],
 
                 "kn": ['ವ್ಯಾಪಾರ ನೀತಿಗಳಲ್ಲಿ ರಾಜಿ ಮಾಡಿಕೊಳ್ಳಬೇಡಿ', 'ಸಿಹಿತಿಂಡಿಗಳು ಅಥವಾ ಭಾರೀ ಆಹಾರವನ್ನು ಅತಿಯಾಗಿ ತಿನ್ನುವುದನ್ನು ತಪ್ಪಿಸಿ'],
-                "mr": ['व्यावसायिक नीतिमत्तेशी तडजोड करू नका', 'मिठाई किंवा जड पदार्थ खाणे टाळा']
+                "mr": ['व्यावसायिक नीतिमत्तेशी तडजोड करू नका', 'मिठाई किंवा जड पदार्थ खाणे टाळा'],
+                "ta": ['வணிக நெறிமுறைகளில் சமரசம் செய்யாதீர்கள்', 'இனிப்புகள் அல்லது கனமான உணவுகளை அதிகமாக சாப்பிடுவதை தவிர்க்கவும்'],
+                "te": ['వ్యాపార నీతి విషయంలో రాజీ పడవద్దు', 'స్వీట్లు లేదా భారీ ఆహారాలు అతిగా తినడం మానుకోండి'],
+                "bn": ['Do not compromise on business ethics', 'অতিরিক্ত মিষ্টি বা ভারী খাবার এড়িয়ে চলুন'],
+                "ml": ['Do not compromise on business ethics', 'Avoid overeating sweets or heavy foods'],
+                "pa": ['Do not compromise on business ethics', 'Avoid overeating sweets or heavy foods']
 
 
 
@@ -7474,7 +7889,12 @@ def generate_three_tier_predictions(
                 "gu": ["નવીન ટેકનોલોજી અને ડિજિટલ સાધનો વાપરો", "વિદેશી સંપર્કો પર કામ કરો", "ભગવાન ગણેશની પૂજા કરો"],
 
                 "kn": ['ಹಾರ್ನೆಸ್ ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಆಧುನಿಕ ಯಾಂತ್ರೀಕೃತಗೊಂಡ ಉಪಕರಣಗಳು', 'ವಿದೇಶಿ ಟೈ-ಅಪ್\u200cಗಳು ಅಥವಾ ಡಿಜಿಟಲ್ ವಿಸ್ತರಣೆಗಳನ್ನು ಅನ್ವೇಷಿಸಿ', 'ಅಡೆತಡೆಗಳನ್ನು ನಿವಾರಿಸಲು ಗಣೇಶನ ಆರಾಧನೆ ಮಾಡಿ'],
-                "mr": ['हार्नेस तंत्रज्ञान आणि आधुनिक ऑटोमेशन साधने', 'परदेशी टाय-अप किंवा डिजिटल विस्तार एक्सप्लोर करा', 'अडथळे दूर करण्यासाठी गणेशाची आराधना करा']
+                "mr": ['हार्नेस तंत्रज्ञान आणि आधुनिक ऑटोमेशन साधने', 'परदेशी टाय-अप किंवा डिजिटल विस्तार एक्सप्लोर करा', 'अडथळे दूर करण्यासाठी गणेशाची आराधना करा'],
+                "ta": ['ஹார்னெஸ் தொழில்நுட்பம் மற்றும் நவீன ஆட்டோமேஷன் கருவிகள்', 'வெளிநாட்டு டை-அப்கள் அல்லது டிஜிட்டல் விரிவாக்கத்தை ஆராயுங்கள்', 'தடைகள் நீங்க விநாயகப் பெருமானை வழிபடவும்'],
+                "te": ['హార్నెస్ టెక్నాలజీ మరియు ఆధునిక ఆటోమేషన్ సాధనాలు', 'విదేశీ టై-అప్\u200cలు లేదా డిజిటల్ విస్తరణను అన్వేషించండి', 'ఆటంకాలు తొలగిపోవాలంటే గణేశుడిని పూజించండి'],
+                "bn": ['Harness technology and modern automation tools', 'Explore foreign tie-ups or digital expansion', 'বাধা দূর করতে গণেশের পূজা করুন'],
+                "ml": ['Harness technology and modern automation tools', 'Explore foreign tie-ups or digital expansion', 'Worship Lord Ganesha to remove obstacles'],
+                "pa": ['Harness technology and modern automation tools', 'Explore foreign tie-ups or digital expansion', 'Worship Lord Ganesha to remove obstacles']
 
 
 
@@ -7497,7 +7917,12 @@ def generate_three_tier_predictions(
                 "gu": ["વાહન ફક્ત પોતાના એકલા નામે ન ખરીદવું", "સટ્ટાકીય કે અજાણી સ્કીમોથી દૂર રહેવું"],
 
                 "kn": ['ವಾಹನ/ಗ್ಯಾಜೆಟ್\u200cಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ವೈಯಕ್ತಿಕ ಹೆಸರಿನಲ್ಲಿ ಖರೀದಿಸಬೇಡಿ', 'ಪರಿಶೀಲಿಸದ ಊಹಾತ್ಮಕ ಯೋಜನೆಗಳನ್ನು ತಪ್ಪಿಸಿ'],
-                "mr": ['निव्वळ वैयक्तिक नावाने वाहन/गॅजेट्स खरेदी करू नका', 'असत्यापित सट्टा योजना टाळा']
+                "mr": ['निव्वळ वैयक्तिक नावाने वाहन/गॅजेट्स खरेदी करू नका', 'असत्यापित सट्टा योजना टाळा'],
+                "ta": ['வாகனம்/கேட்ஜெட்களை முற்றிலும் தனிப்பட்ட பெயரில் வாங்க வேண்டாம்', 'சரிபார்க்கப்படாத ஊக திட்டங்களைத் தவிர்க்கவும்'],
+                "te": ['వాహనం/గాడ్జెట్\u200cలను పూర్తిగా వ్యక్తిగత పేరుతో కొనుగోలు చేయవద్దు', 'ధృవీకరించని ఊహాజనిత పథకాలను నివారించండి'],
+                "bn": ['বিশুদ্ধভাবে ব্যক্তিগত নামে গাড়ি/গ্যাজেট কিনবেন না', 'Avoid unverified speculative schemes'],
+                "ml": ['Do not purchase vehicle/gadgets purely in personal name', 'Avoid unverified speculative schemes'],
+                "pa": ['Do not purchase vehicle/gadgets purely in personal name', 'Avoid unverified speculative schemes']
 
 
 
@@ -7528,7 +7953,12 @@ def generate_three_tier_predictions(
                 "gu": ["વેપારી ડીલ અને ગ્રાહક કરારો પાકા કરો", "બજેટ અને રોકડ વ્યવહારો ગોઠવો", "બુધવારે ગાયને લીલું ઘાસ ખવડાવો"],
 
                 "kn": ['ಮಾರಾಟ ವ್ಯವಹಾರಗಳು ಮತ್ತು ಕ್ಲೈಂಟ್ ಒಪ್ಪಂದಗಳನ್ನು ಮುಚ್ಚಿ', 'ಬಜೆಟ್ ಅನ್ನು ಆಯೋಜಿಸಿ ಮತ್ತು ನಗದು ಹರಿವುಗಳನ್ನು ಉತ್ತಮಗೊಳಿಸಿ', 'ಬುಧವಾರ ಹಸುಗಳಿಗೆ ಹಸಿರು ಮೇವನ್ನು ನೀಡಿ'],
-                "mr": ['विक्री सौदे आणि ग्राहक करार बंद करा', 'बजेट आयोजित करा आणि रोख प्रवाह ऑप्टिमाइझ करा', 'बुधवारी गाईंना हिरवा चारा अर्पण करा']
+                "mr": ['विक्री सौदे आणि ग्राहक करार बंद करा', 'बजेट आयोजित करा आणि रोख प्रवाह ऑप्टिमाइझ करा', 'बुधवारी गाईंना हिरवा चारा अर्पण करा'],
+                "ta": ['விற்பனை ஒப்பந்தங்கள் மற்றும் வாடிக்கையாளர் ஒப்பந்தங்களை மூடவும்', 'பட்ஜெட்டுகளை ஒழுங்கமைத்து பணப்புழக்கங்களை மேம்படுத்தவும்', 'புதன்கிழமை பசுக்களுக்கு பசுந்தீவனம் கொடுங்கள்'],
+                "te": ['విక్రయ ఒప్పందాలు మరియు క్లయింట్ ఒప్పందాలను మూసివేయండి', 'బడ్జెట్\u200cలను నిర్వహించండి మరియు నగదు ప్రవాహాలను ఆప్టిమైజ్ చేయండి', 'బుధవారం ఆవులకు పచ్చి మేత అందించండి'],
+                "bn": ['Close sales deals and client contracts', 'Organize budgets and optimize cash flows', 'Offer green fodder to cows on Wednesday'],
+                "ml": ['Close sales deals and client contracts', 'Organize budgets and optimize cash flows', 'Offer green fodder to cows on Wednesday'],
+                "pa": ['Close sales deals and client contracts', 'Organize budgets and optimize cash flows', 'Offer green fodder to cows on Wednesday']
 
 
 
@@ -7551,7 +7981,12 @@ def generate_three_tier_predictions(
                 "gu": ["કડવી કે કટાક્ષભરી વાણી ટાળવી", "એકસાથે બહુ બધા કામોમાં ધ્યાન ન વહેંચવું"],
 
                 "kn": ['ತೀಕ್ಷ್ಣವಾದ, ಮೊಂಡಾದ ಅಥವಾ ವ್ಯಂಗ್ಯ ಭಾಷಣವನ್ನು ತಪ್ಪಿಸಿ', 'ಹಲವಾರು ಕಾರ್ಯಗಳಲ್ಲಿ ಗಮನವನ್ನು ಹರಡಬೇಡಿ'],
-                "mr": ['तीक्ष्ण, बोथट किंवा व्यंग्यात्मक बोलणे टाळा', 'अनेक कार्यांमध्ये लक्ष केंद्रित करू नका']
+                "mr": ['तीक्ष्ण, बोथट किंवा व्यंग्यात्मक बोलणे टाळा', 'अनेक कार्यांमध्ये लक्ष केंद्रित करू नका'],
+                "ta": ['கூர்மையான, அப்பட்டமான அல்லது கிண்டலான பேச்சைத் தவிர்க்கவும்', 'பல வேலைகளில் கவனம் சிதற வேண்டாம்'],
+                "te": ['పదునైన, మొద్దుబారిన లేదా వ్యంగ్య ప్రసంగాన్ని నివారించండి', 'చాలా పనులపై దృష్టిని మరల్చవద్దు'],
+                "bn": ['Avoid sharp, blunt or sarcastic speech', 'খুব বেশি টাস্ক জুড়ে ফোকাস ছড়িয়ে দেবেন না'],
+                "ml": ['Avoid sharp, blunt or sarcastic speech', 'Do not scatter focus across too many tasks'],
+                "pa": ['Avoid sharp, blunt or sarcastic speech', 'Do not scatter focus across too many tasks']
 
 
 
@@ -7582,7 +8017,12 @@ def generate_three_tier_predictions(
                 "gu": ["નવા વસ્ત્રો, આભૂષણો કે ભેટની ખરીદી કરો", "કૌટુંબિક પ્રસંગોનું આયોજન કરો", "સ્ત્રીઓનું સન્માન અને સહયોગ કરો"],
 
                 "kn": ['ಜೀವನಶೈಲಿ ಸ್ವತ್ತುಗಳು, ಉಡುಗೊರೆಗಳು ಮತ್ತು ಉತ್ತಮ ಉಡುಪುಗಳನ್ನು ಖರೀದಿಸಿ', 'ಸಂಭ್ರಮದ ಸಾಮಾಜಿಕ ಕೂಟಗಳನ್ನು ಆಯೋಜಿಸಿ', 'ಮಹಿಳಾ ಸಹಚರರನ್ನು ಗೌರವಿಸಿ ಮತ್ತು ಬೆಂಬಲಿಸಿ'],
-                "mr": ['जीवनशैली मालमत्ता, भेटवस्तू आणि उत्तम कपडे खरेदी करा', 'उत्सव सामाजिक मेळावे आयोजित करा', 'महिला सहकार्यांचा आदर आणि समर्थन करा']
+                "mr": ['जीवनशैली मालमत्ता, भेटवस्तू आणि उत्तम कपडे खरेदी करा', 'उत्सव सामाजिक मेळावे आयोजित करा', 'महिला सहकार्यांचा आदर आणि समर्थन करा'],
+                "ta": ['வாழ்க்கை முறை சொத்துக்கள், பரிசுகள் மற்றும் சிறந்த ஆடைகளை வாங்கவும்', 'கொண்டாட்டமான சமூகக் கூட்டங்களை நடத்துங்கள்', 'பெண் கூட்டாளிகளுக்கு மரியாதை மற்றும் ஆதரவு'],
+                "te": ['జీవనశైలి ఆస్తులు, బహుమతులు మరియు చక్కటి దుస్తులను కొనుగోలు చేయండి', 'ఉత్సవ సామాజిక సమావేశాలను నిర్వహించండి', 'మహిళా సహచరులను గౌరవించండి మరియు మద్దతు ఇవ్వండి'],
+                "bn": ['জীবনযাত্রার সম্পদ, উপহার এবং সূক্ষ্ম পোশাক কিনুন', 'Host celebratory social gatherings', 'Respect and support female associates'],
+                "ml": ['Purchase lifestyle assets, gifts, and fine clothing', 'Host celebratory social gatherings', 'Respect and support female associates'],
+                "pa": ['Purchase lifestyle assets, gifts, and fine clothing', 'Host celebratory social gatherings', 'Respect and support female associates']
 
 
 
@@ -7605,7 +8045,12 @@ def generate_three_tier_predictions(
                 "gu": ["ખોટા દેખાડા અને ઉડાઉ ખર્ચા ટાળવા", "અનૈતિક આકર્ષણોથી દૂર રહેવું"],
 
                 "kn": ['ವ್ಯರ್ಥವಾದ ಐಷಾರಾಮಿ ಖರ್ಚುಗಳಲ್ಲಿ ತೊಡಗಬೇಡಿ', 'ಕ್ಷುಲ್ಲಕ ಪ್ರಣಯ ತೊಡಕುಗಳನ್ನು ತಪ್ಪಿಸಿ'],
-                "mr": ['फालतू चैनीच्या खर्चात गुंतू नका', 'फालतू रोमँटिक गुंता टाळा']
+                "mr": ['फालतू चैनीच्या खर्चात गुंतू नका', 'फालतू रोमँटिक गुंता टाळा'],
+                "ta": ['வீண் ஆடம்பரச் செலவுகளில் ஈடுபடாதீர்கள்', 'அற்பமான காதல் சிக்கல்களைத் தவிர்க்கவும்'],
+                "te": ['వ్యర్థమైన విలాస వ్యయాలలో మునిగిపోకండి', 'పనికిమాలిన శృంగార చిక్కులను నివారించండి'],
+                "bn": ['অযথা বিলাসবহুল খরচে লিপ্ত হবেন না', 'ফালতু রোমান্টিক জট এড়িয়ে চলুন'],
+                "ml": ['Do not indulge in wasteful luxury expenditures', 'Avoid frivolous romantic entanglements'],
+                "pa": ['Do not indulge in wasteful luxury expenditures', 'Avoid frivolous romantic entanglements']
 
 
 
@@ -7636,7 +8081,12 @@ def generate_three_tier_predictions(
                 "gu": ["મંત્ર સાધના, ધ્યાન અને સંશોધનમાં સમય આપો", "તીર્થયાત્રા કે શાંત સ્થળે પ્રવાસ કરો", "અનાથોને દાન આપો અને અબોલ જીવોને ચણ નાખો"],
 
                 "kn": ['ಆಧ್ಯಾತ್ಮಿಕ ಸಂಶೋಧನೆ, ಮಂತ್ರಗಳು ಮತ್ತು ಯೋಗಕ್ಕೆ ಸಮಯವನ್ನು ಮೀಸಲಿಡಿ', 'ಶಾಂತಿಯುತ ಹಿಮ್ಮೆಟ್ಟುವ ಪ್ರಯಾಣವನ್ನು ಕೈಗೊಳ್ಳಿ', 'ಅನಾಥಾಶ್ರಮಗಳಿಗೆ ದಾನ ಮಾಡಿ ಅಥವಾ ಬೀದಿ ಪ್ರಾಣಿಗಳಿಗೆ ಆಹಾರ ನೀಡಿ'],
-                "mr": ['आध्यात्मिक संशोधन, मंत्र आणि योगासनांना वेळ द्या', 'शांततापूर्ण माघारी प्रवास करा', 'अनाथाश्रमांना देणगी द्या किंवा रस्त्यावरील प्राण्यांना खायला द्या']
+                "mr": ['आध्यात्मिक संशोधन, मंत्र आणि योगासनांना वेळ द्या', 'शांततापूर्ण माघारी प्रवास करा', 'अनाथाश्रमांना देणगी द्या किंवा रस्त्यावरील प्राण्यांना खायला द्या'],
+                "ta": ['ஆன்மீக ஆராய்ச்சி, மந்திரங்கள் மற்றும் யோகாவுக்கு நேரத்தை ஒதுக்குங்கள்', 'அமைதியான பின்வாங்கல் பயணங்களை மேற்கொள்ளுங்கள்', 'அனாதை இல்லங்களுக்கு நன்கொடை அளிக்கவும் அல்லது தெரு விலங்குகளுக்கு உணவளிக்கவும்'],
+                "te": ['ఆధ్యాత్మిక పరిశోధన, మంత్రాలు మరియు యోగా కోసం సమయాన్ని కేటాయించండి', 'ప్రశాంతమైన తిరోగమన ప్రయాణాలు చేపడతారు', 'అనాథాశ్రమాలకు విరాళం ఇవ్వండి లేదా వీధి జంతువులకు ఆహారం ఇవ్వండి'],
+                "bn": ['Dedicate time to spiritual research, mantras, and yoga', 'Undertake peaceful retreat journeys', 'অনাথ আশ্রমে দান করুন বা রাস্তার পশুদের খাওয়ান'],
+                "ml": ['Dedicate time to spiritual research, mantras, and yoga', 'Undertake peaceful retreat journeys', 'Donate to orphanages or feed street animals'],
+                "pa": ['Dedicate time to spiritual research, mantras, and yoga', 'Undertake peaceful retreat journeys', 'Donate to orphanages or feed street animals']
 
 
 
@@ -7659,7 +8109,12 @@ def generate_three_tier_predictions(
                 "gu": ["ભૂતકાળની વાતોનું વધુ વિશ્લેષણ ન કરવું", "બીજા પર અકારણ શંકા ન કરવી"],
 
                 "kn": ['ಹಿಂದಿನ ಘಟನೆಗಳನ್ನು ಅತಿಯಾಗಿ ವಿಶ್ಲೇಷಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ ಅಥವಾ ಆಪ್ತರನ್ನು ಅನುಮಾನಿಸಬೇಡಿ', 'ನಿಮ್ಮನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಪ್ರತ್ಯೇಕಿಸಬೇಡಿ'],
-                "mr": ['भूतकाळातील घटनांचे अतिविश्लेषण करणे किंवा जवळच्या व्यक्तींवर संशय घेणे टाळा', 'स्वतःला पूर्णपणे अलग ठेवू नका']
+                "mr": ['भूतकाळातील घटनांचे अतिविश्लेषण करणे किंवा जवळच्या व्यक्तींवर संशय घेणे टाळा', 'स्वतःला पूर्णपणे अलग ठेवू नका'],
+                "ta": ['கடந்த கால நிகழ்வுகளை அதிகமாக பகுப்பாய்வு செய்வதையோ அல்லது நெருக்கமானவர்களை சந்தேகிப்பதையோ தவிர்க்கவும்', 'உங்களை முழுமையாக தனிமைப்படுத்திக் கொள்ளாதீர்கள்'],
+                "te": ['గత సంఘటనలను ఎక్కువగా విశ్లేషించడం లేదా సన్నిహితులను అనుమానించడం మానుకోండి', 'మిమ్మల్ని మీరు పూర్తిగా ఒంటరిగా ఉంచుకోకండి'],
+                "bn": ['Avoid over-analyzing past events or suspecting close ones', 'Do not isolate yourself completely'],
+                "ml": ['Avoid over-analyzing past events or suspecting close ones', 'Do not isolate yourself completely'],
+                "pa": ['Avoid over-analyzing past events or suspecting close ones', 'Do not isolate yourself completely']
 
 
 
@@ -7690,7 +8145,12 @@ def generate_three_tier_predictions(
                 "gu": ["શિસ્તબદ્ધ અને યોજનાબદ્ધ મહેનત કરો", "લાંબા ગાળાના રોકાણ અને જમીન-મકાન બાબતે આગળ વધો", "શનિવારે શ્રમિકો અને ગરીબોને મદદ કરો"],
 
                 "kn": ['ಕಠಿಣ ದೈಹಿಕ ಮತ್ತು ವೃತ್ತಿಪರ ಕರ್ತವ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ', 'ದೀರ್ಘಾವಧಿಯ ಬ್ಲೂ-ಚಿಪ್ ಸ್ವತ್ತುಗಳು ಮತ್ತು ರಿಯಲ್ ಎಸ್ಟೇಟ್\u200cನಲ್ಲಿ ಹೂಡಿಕೆ ಮಾಡಿ', 'ಶನಿವಾರದಂದು ಕಾರ್ಮಿಕರು ಮತ್ತು ಹಿಂದುಳಿದ ವ್ಯಕ್ತಿಗಳಿಗೆ ಸಹಾಯ ಮಾಡಿ'],
-                "mr": ['कठोर शारीरिक आणि व्यावसायिक कर्तव्ये पार पाडा', 'दीर्घकालीन ब्लू-चिप मालमत्ता आणि रिअल इस्टेटमध्ये गुंतवणूक करा', 'शनिवारी मजूर आणि वंचित व्यक्तींना मदत करा']
+                "mr": ['कठोर शारीरिक आणि व्यावसायिक कर्तव्ये पार पाडा', 'दीर्घकालीन ब्लू-चिप मालमत्ता आणि रिअल इस्टेटमध्ये गुंतवणूक करा', 'शनिवारी मजूर आणि वंचित व्यक्तींना मदत करा'],
+                "ta": ['கடுமையான உடல் மற்றும் தொழில்முறை கடமைகளை நிறைவேற்றவும்', 'நீண்ட கால புளூசிப் சொத்துக்கள் மற்றும் ரியல் எஸ்டேட்டில் முதலீடு செய்யுங்கள்', 'சனிக்கிழமையன்று தொழிலாளர்கள் மற்றும் ஆதரவற்ற நபர்களுக்கு உதவுங்கள்'],
+                "te": ['కఠినమైన శారీరక మరియు వృత్తిపరమైన విధులను నిర్వర్తించండి', 'దీర్ఘకాలిక బ్లూ-చిప్ ఆస్తులు మరియు రియల్ ఎస్టేట్\u200cలో పెట్టుబడి పెట్టండి', 'శనివారం కూలీలు మరియు నిరుపేదలకు సహాయం చేయండి'],
+                "bn": ['কঠোর শারীরিক ও পেশাগত দায়িত্ব পালন করুন', 'Invest in long-term blue-chip assets and real estate', 'Help laborers and underprivileged persons on Saturday'],
+                "ml": ['Execute rigorous physical and professional duties', 'Invest in long-term blue-chip assets and real estate', 'Help laborers and underprivileged persons on Saturday'],
+                "pa": ['Execute rigorous physical and professional duties', 'Invest in long-term blue-chip assets and real estate', 'Help laborers and underprivileged persons on Saturday']
 
 
 
@@ -7713,7 +8173,12 @@ def generate_three_tier_predictions(
                 "gu": ["ઝડપી પૈસા કમાવાના શોર્ટકટ ટાળવા", "શનિવારે લોખંડની ચીજવસ્તુઓ ન ખરીદવી"],
 
                 "kn": ['ತ್ವರಿತ-ಸಮೃದ್ಧ ಶಾರ್ಟ್\u200cಕಟ್\u200cಗಳು ಅಥವಾ ಊಹಾತ್ಮಕ ವ್ಯಾಪಾರವನ್ನು ತಪ್ಪಿಸಿ', 'ಶನಿವಾರದಂದು ಕಬ್ಬಿಣದ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ'],
-                "mr": ['द्रुत-श्रीमंत शॉर्टकट किंवा सट्टा व्यापार टाळा', 'शनिवारी लोखंडी वस्तू खरेदी करणे टाळा']
+                "mr": ['द्रुत-श्रीमंत शॉर्टकट किंवा सट्टा व्यापार टाळा', 'शनिवारी लोखंडी वस्तू खरेदी करणे टाळा'],
+                "ta": ['விரைவான பணக்கார குறுக்குவழிகள் அல்லது ஊக வர்த்தகத்தைத் தவிர்க்கவும்', 'சனிக்கிழமைகளில் இரும்பு பொருட்களை வாங்குவதை தவிர்க்கவும்'],
+                "te": ['శీఘ్ర-రిచ్ షార్ట్\u200cకట్\u200cలు లేదా స్పెక్యులేటివ్ ట్రేడింగ్\u200cను నివారించండి', 'శనివారాల్లో ఇనుము వస్తువులను కొనడం మానుకోండి'],
+                "bn": ['দ্রুত সমৃদ্ধ শর্টকাট বা অনুমানমূলক ট্রেডিং এড়িয়ে চলুন', 'Refrain from buying iron items on Saturdays'],
+                "ml": ['Avoid quick-rich shortcuts or speculative trading', 'Refrain from buying iron items on Saturdays'],
+                "pa": ['Avoid quick-rich shortcuts or speculative trading', 'Refrain from buying iron items on Saturdays']
 
 
 
@@ -7744,7 +8209,12 @@ def generate_three_tier_predictions(
                 "gu": ["સાહસિક અને ત્વરિત નિર્ણયો લો", "જમીન-મિલકતના સોદા અને સ્વાસ્થ્ય પર ધ્યાન આપો", "રોજેરોજ શ્રી હનુમાન ચાલીસાનો પાઠ કરો"],
 
                 "kn": ['ನಿರ್ಣಾಯಕ ಕಾರ್ಯನಿರ್ವಾಹಕ ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ', 'ಶಕ್ತಿಯುತ ಫಿಟ್ನೆಸ್, ಕ್ರೀಡೆಗಳು ಅಥವಾ ಆಸ್ತಿ ವ್ಯವಹಾರಗಳಲ್ಲಿ ತೊಡಗಿಸಿಕೊಳ್ಳಿ', 'ಪ್ರತಿದಿನ ಹನುಮಾನ್ ಚಾಲೀಸಾ ಪಠಿಸಿ'],
-                "mr": ['निर्णायक कार्यकारी निर्णय घ्या', 'उत्साही फिटनेस, खेळ किंवा मालमत्ता सौद्यांमध्ये व्यस्त रहा', 'रोज हनुमान चालिसाचा पाठ करा']
+                "mr": ['निर्णायक कार्यकारी निर्णय घ्या', 'उत्साही फिटनेस, खेळ किंवा मालमत्ता सौद्यांमध्ये व्यस्त रहा', 'रोज हनुमान चालिसाचा पाठ करा'],
+                "ta": ['தீர்க்கமான நிர்வாக முடிவுகளை எடுங்கள்', 'ஆற்றல்மிக்க உடற்பயிற்சி, விளையாட்டு அல்லது சொத்து ஒப்பந்தங்களில் ஈடுபடுங்கள்', 'அனுமன் சாலிசாவை தினமும் பாராயணம் செய்யுங்கள்'],
+                "te": ['నిర్ణయాత్మక కార్యనిర్వాహక నిర్ణయాలు తీసుకోండి', 'శక్తివంతమైన ఫిట్\u200cనెస్, క్రీడలు లేదా ఆస్తి ఒప్పందాలలో పాల్గొనండి', 'రోజూ హనుమాన్ చాలీసా పఠించండి'],
+                "bn": ['নিষ্পত্তিমূলক নির্বাহী সিদ্ধান্ত নিন', 'Engage in energetic fitness, sports, or property deals', 'Recite Hanuman Chalisa daily'],
+                "ml": ['Take decisive executive decisions', 'Engage in energetic fitness, sports, or property deals', 'Recite Hanuman Chalisa daily'],
+                "pa": ['Take decisive executive decisions', 'Engage in energetic fitness, sports, or property deals', 'Recite Hanuman Chalisa daily']
 
 
 
@@ -7767,7 +8237,12 @@ def generate_three_tier_predictions(
                 "gu": ["ઉગ્ર બોલાચાલી અને ઝડપી વાહન ચલાવવું ટાળવું", "મંગળવારે મીઠાનું સેવન ઓછું કરવું"],
 
                 "kn": ['ಬಿಸಿ-ತಲೆಯ ವಾದಗಳನ್ನು ಮತ್ತು ದುಡುಕಿನ ಚಾಲನೆಯನ್ನು ತಪ್ಪಿಸಿ', 'ರಕ್ತದೊತ್ತಡವನ್ನು ನಿಯಂತ್ರಿಸಿ ಮತ್ತು ಮಂಗಳವಾರ ಹೆಚ್ಚುವರಿ ಉಪ್ಪನ್ನು ತಪ್ಪಿಸಿ'],
-                "mr": ['डोक्यातले वाद आणि रॅश ड्रायव्हिंग टाळा', 'मंगळवारी रक्तदाब नियंत्रित ठेवा आणि जास्त मीठ टाळा']
+                "mr": ['डोक्यातले वाद आणि रॅश ड्रायव्हिंग टाळा', 'मंगळवारी रक्तदाब नियंत्रित ठेवा आणि जास्त मीठ टाळा'],
+                "ta": ['பரபரப்பான வாக்குவாதங்கள் மற்றும் அவசரமாக வாகனம் ஓட்டுவதைத் தவிர்க்கவும்', 'இரத்த அழுத்தத்தைக் கட்டுப்படுத்தவும், செவ்வாய்க் கிழமை அதிக உப்பை தவிர்க்கவும்'],
+                "te": ['తీవ్రమైన వాదనలు మరియు ర్యాష్ డ్రైవింగ్\u200cను నివారించండి', 'Control blood pressure and avoid excess salt on Tuesday'],
+                "bn": ['মাথা গরম তর্ক এবং তাড়াহুড়া ড্রাইভিং এড়িয়ে চলুন', 'Control blood pressure and avoid excess salt on Tuesday'],
+                "ml": ['Avoid hot-headed arguments and rash driving', 'Control blood pressure and avoid excess salt on Tuesday'],
+                "pa": ['Avoid hot-headed arguments and rash driving', 'Control blood pressure and avoid excess salt on Tuesday']
 
 
 
@@ -8258,6 +8733,51 @@ def attach_domain_timing_windows(
         "none_ad": 'पुढील 10 वर्षांमध्ये तटस्थ आधाररेखा',
         "lit_note": 'सावधगिरीच्या खिडक्या',
         "hlth_note": 'वॉच-आउट / काळजी खिडक्या'
+    },
+        "ta": {
+        "pd": 'இந்த ஆண்டு (பிரத்யந்தர் மாதங்கள்)',
+        "ad": 'வரவிருக்கும் ஆண்டுகள் (MD/AD)',
+        "md": 'மகாதாஷா சுழற்சி',
+        "none_pd": 'நிலையான அடிப்படை (இந்த ஆண்டு கூர்மையான ஸ்பைக் இல்லை)',
+        "none_ad": 'அடுத்த 10 ஆண்டுகளில் நடுநிலை அடிப்படை',
+        "lit_note": 'எச்சரிக்கை ஜன்னல்கள்',
+        "hlth_note": 'கண்காணிப்பு / பராமரிப்பு ஜன்னல்கள்'
+    },
+        "te": {
+        "pd": 'ఈ సంవత్సరం (ప్రత్యంతర్ మాసాలు)',
+        "ad": 'రాబోయే సంవత్సరాలు (MD/AD)',
+        "md": 'మహాదశ చక్రం',
+        "none_pd": 'స్థిరమైన బేస్\u200cలైన్ (ఈ సంవత్సరం పదునైన స్పైక్ లేదు)',
+        "none_ad": 'తదుపరి 10 సంవత్సరాలలో తటస్థ బేస్\u200cలైన్',
+        "lit_note": 'జాగ్రత్త విండోస్',
+        "hlth_note": 'వాచ్ అవుట్ / కేర్ విండోస్'
+    },
+        "bn": {
+        "pd": 'This Year (Pratyantar Months)',
+        "ad": 'আসন্ন বছর (MD/AD)',
+        "md": 'Mahadasha Cycle',
+        "none_pd": 'স্থির বেসলাইন (এই বছর কোন তীক্ষ্ণ স্পাইক নেই)',
+        "none_ad": 'Neutral baseline across next 10 years',
+        "lit_note": 'সতর্কতা জানালা',
+        "hlth_note": 'Watch-out / care windows'
+    },
+        "ml": {
+        "pd": 'This Year (Pratyantar Months)',
+        "ad": 'Upcoming Years (MD/AD)',
+        "md": 'Mahadasha Cycle',
+        "none_pd": 'Steady baseline (no sharp spike this year)',
+        "none_ad": 'Neutral baseline across next 10 years',
+        "lit_note": 'Caution windows',
+        "hlth_note": 'Watch-out / care windows'
+    },
+        "pa": {
+        "pd": 'This Year (Pratyantar Months)',
+        "ad": 'Upcoming Years (MD/AD)',
+        "md": 'Mahadasha Cycle',
+        "none_pd": 'Steady baseline (no sharp spike this year)',
+        "none_ad": 'Neutral baseline across next 10 years',
+        "lit_note": 'Caution windows',
+        "hlth_note": 'Watch-out / care windows'
     }
 
 
@@ -8534,7 +9054,7 @@ def attach_domain_timing_windows(
 
 
 
-                {"en": "High", "hi": "प्रबल", "gu": "પ્રબળ", "kn": 'ಹೆಚ್ಚು', "mr": 'उच्च'}[lang]
+                {"en": "High", "hi": "प्रबल", "gu": "પ્રબળ", "kn": 'ಹೆಚ್ಚು', "mr": 'उच्च', "ta": 'உயர்', "te": 'అధిక', "bn": 'উচ্চ', "ml": 'High', "pa": 'High'}[lang]
 
 
 
@@ -8542,7 +9062,7 @@ def attach_domain_timing_windows(
 
 
 
-                ({"en": "Moderate", "hi": "मध्यम", "gu": "મધ્યમ", "kn": 'ಮಧ್ಯಮ', "mr": 'मध्यम'}[lang] if w >= 15 else {"en": "Mild", "hi": "हल्का", "gu": "હળવો", "kn": 'ಸೌಮ್ಯ', "mr": 'सौम्य'}[lang])
+                ({"en": "Moderate", "hi": "मध्यम", "gu": "મધ્યમ", "kn": 'ಮಧ್ಯಮ', "mr": 'मध्यम', "ta": 'மிதமான', "te": 'మితమైన', "bn": 'পরিমিত', "ml": 'Moderate', "pa": 'Moderate'}[lang] if w >= 15 else {"en": "Mild", "hi": "हल्का", "gu": "હળવો", "kn": 'ಸೌಮ್ಯ', "mr": 'सौम्य', "ta": 'லேசான', "te": 'తేలికపాటి', "bn": 'Mild', "ml": 'Mild', "pa": 'Mild'}[lang])
 
 
 
@@ -8558,7 +9078,7 @@ def attach_domain_timing_windows(
 
 
 
-                {"en": "Positive", "hi": "शुभ", "gu": "શુભ", "kn": 'ಧನಾತ್ಮಕ', "mr": 'सकारात्मक'}[lang]
+                {"en": "Positive", "hi": "शुभ", "gu": "શુભ", "kn": 'ಧನಾತ್ಮಕ', "mr": 'सकारात्मक', "ta": 'நேர்மறை', "te": 'సానుకూలమైనది', "bn": 'ইতিবাচক', "ml": 'Positive', "pa": 'Positive'}[lang]
 
 
 
@@ -8566,7 +9086,7 @@ def attach_domain_timing_windows(
 
 
 
-                {"en": "Caution", "hi": "सावधानी", "gu": "સાવચેતી", "kn": 'ಎಚ್ಚರಿಕೆ', "mr": 'खबरदारी'}[lang]
+                {"en": "Caution", "hi": "सावधानी", "gu": "સાવચેતી", "kn": 'ಎಚ್ಚರಿಕೆ', "mr": 'खबरदारी', "ta": 'எச்சரிக்கை', "te": 'జాగ్రత్త', "bn": 'Caution', "ml": 'Caution', "pa": 'Caution'}[lang]
 
 
 
@@ -8625,7 +9145,12 @@ def attach_domain_timing_windows(
                     "gu": f" [પાવર પ્રભાવ: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) · ભાગ્યાંક {dn} ({dn_p}%) કરિયર અને નાણાં માટે હંમેશા શુભ (કુલ {cf_p}% અનુકૂળ).]",
 
                     "kn": f"[ಪವರ್ ಇಂಪ್ಯಾಕ್ಟ್: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · ಡೆಸ್ಟಿನಿ ಸಂಖ್ಯೆ",
-                    "mr": f"[पॉवर इम्पॅक्ट: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · डेस्टिनी क्र. {dn} ( {dn_p} %) करिअर आणि फायनान्ससाठी नेहमीच सकारात्मक असतो — एकूणच {cf_p} % सहाय्यक.]"
+                    "mr": f"[पॉवर इम्पॅक्ट: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · डेस्टिनी क्र. {dn} ( {dn_p} %) करिअर आणि फायनान्ससाठी नेहमीच सकारात्मक असतो — एकूणच {cf_p} % सहाय्यक.]",
+                    "ta": f"[பவர் தாக்கம்: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · விதி எண்",
+                    "te": f"[పవర్ ఇంపాక్ట్: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · విధి సంఖ్య",
+                    "bn": f"[Power Impact: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · Destiny No. {dn} ( {dn_p} %) is always positive for Career & Finance — overall {cf_p} % supportive.]",
+                    "ml": f"[Power Impact: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · Destiny No. {dn} ( {dn_p} %) is always positive for Career & Finance — overall {cf_p} % supportive.]",
+                    "pa": f"[Power Impact: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) · Destiny No. {dn} ( {dn_p} %) is always positive for Career & Finance — overall {cf_p} % supportive.]"
 
 
 
@@ -8652,7 +9177,12 @@ def attach_domain_timing_windows(
                     "gu": f" [પાવર પ્રભાવ: MD {act_md} ({md_tag}), AD {act_ad} ({ad_tag}) — ઓછા પાવરની અસર હળવી અને વધુ પાવરની અસર પ્રબળ રહે છે.]",
 
                     "kn": f"[ಪವರ್ ಇಂಪ್ಯಾಕ್ಟ್: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) - ಕಡಿಮೆ ಶಕ್ತಿ ಎಂದರೆ ಸೌಮ್ಯ ಪರಿಣಾಮ, ಹೆಚ್ಚಿನ ಶಕ್ತಿ ಎಂದರೆ ಬಲವಾದ ಪರಿಣಾಮ.]",
-                    "mr": f"[पॉवर इम्पॅक्ट: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — लोअर पॉवर म्हणजे सौम्य प्रभाव, जास्त पॉवर म्हणजे मजबूत प्रभाव.]"
+                    "mr": f"[पॉवर इम्पॅक्ट: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — लोअर पॉवर म्हणजे सौम्य प्रभाव, जास्त पॉवर म्हणजे मजबूत प्रभाव.]",
+                    "ta": f"[பவர் தாக்கம்: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — குறைந்த சக்தி என்றால் லேசான விளைவு, அதிக சக்தி என்றால் வலுவான விளைவு.]",
+                    "te": f"[పవర్ ఇంపాక్ట్: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — తక్కువ శక్తి అంటే తేలికపాటి ప్రభావం, అధిక శక్తి అంటే బలమైన ప్రభావం.]",
+                    "bn": f"[Power Impact: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — lower power means milder effect, higher power means stronger effect.]",
+                    "ml": f"[Power Impact: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — lower power means milder effect, higher power means stronger effect.]",
+                    "pa": f"[Power Impact: MD {act_md} ( {md_tag} ), AD {act_ad} ( {ad_tag} ) — lower power means milder effect, higher power means stronger effect.]"
 
 
 
@@ -8683,7 +9213,12 @@ def attach_domain_timing_windows(
                 "gu": f" હાલની મહાદશા {act_md}, અંતર્દશા {act_ad} અને પ્રત્યંતર દશા {act_pd} દરમિયાન શિસ્તબદ્ધ બચત, જોખમી રોકાણથી બચાવ અને નિયમિત નાણાકીય આયોજનથી સ્થિર સમૃદ્ધિ મળશે." + (f" મુખ્ય શુભ સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
 
                 "kn": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
-                "mr": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else "")
+                "mr": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ta": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "te": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "bn": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ml": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "pa": f" Currently under Mahadasha {act_md}, Antardasha {act_ad}, and Pratyantardasha {act_pd}, financial momentum rewards disciplined budgeting, avoiding impulsive speculative bets, and keeping liquid reserves steady." + (f" Key growth windows open around {top_pd or top_ad}." if (top_pd or top_ad) else "")
 
 
 
@@ -8706,7 +9241,12 @@ def attach_domain_timing_windows(
                 "gu": f" હાલના MD {act_md} / AD {act_ad} ચક્રમાં મિલકતના દસ્તાવેજોની પૂરી ચકાસણી, વાસ્તુ દિશાનું ધ્યાન અને ઉતાવળિયા નિર્ણયોથી બચવું લાભદાયી રહેશે." + (f" અનુકૂળ મિલકત યોગ: {top_ad or top_pd}." if (top_ad or top_pd) else ""),
 
                 "kn": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
-                "mr": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else "")
+                "mr": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "ta": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "te": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "bn": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "ml": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "pa": f" In the current MD {act_md} / AD {act_ad} cycle, verify title deeds, Vastu orientation (North-East/East light), and avoid rushed commitments." + (f" Favorable property alignment activates around {top_ad or top_pd}." if (top_ad or top_pd) else "")
 
 
 
@@ -8729,7 +9269,12 @@ def attach_domain_timing_windows(
                 "gu": f" સક્રિય PD {act_pd} માં તમારા મિત્ર અંકના સરવાળા વાળો વાહન નંબર પસંદ કરવો, નિયમિત સર્વિસ કરાવવી અને શાંત ડ્રાઇવિંગ જાળવવું." + (f" વાહન ખરીદી માટે શુભ સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
 
                 "kn": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
-                "mr": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else "")
+                "mr": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ta": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "te": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "bn": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ml": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "pa": f" Under active PD {act_pd}, choose vehicle registration digits summing to your friendly numbers, keep regular servicing, and follow calm driving habits." + (f" Smooth purchase/upgrade timing: {top_pd or top_ad}." if (top_pd or top_ad) else "")
 
 
 
@@ -8752,7 +9297,12 @@ def attach_domain_timing_windows(
                 "gu": f" હાલનો MD {act_md} / AD {act_ad} / PD {act_pd} તબક્કો નિયમિત અભ્યાસ, નવી કુશળતા વિકાસ અને વિશ્લેષણાત્મક વિષયોમાં પ્રગતિ માટે અનુકૂળ છે.",
 
                 "kn": f"ನಿಮ್ಮ ಪ್ರಸ್ತುತ MD {act_md} / AD {act_ad} / PD {act_pd} ಹಂತವು ಸ್ಥಿರವಾದ ದೈನಂದಿನ ಅಧ್ಯಯನದ ದಿನಚರಿಗಳೊಂದಿಗೆ ಜೋಡಿಸಿದಾಗ ರಚನಾತ್ಮಕ ಕೌಶಲ್ಯ-ನಿರ್ಮಾಣ, ಪ್ರಮಾಣೀಕರಣಗಳು ಮತ್ತು ವಿಶ್ಲೇಷಣಾತ್ಮಕ ಪಾಂಡಿತ್ಯವನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.",
-                "mr": f"तुमचा सध्याचा MD {act_md} / AD {act_ad} / PD {act_pd} टप्पा सुसंगत दैनंदिन अभ्यासाच्या दिनचर्येसह जोडलेले असताना संरचित कौशल्य-निर्माण, प्रमाणपत्रे आणि विश्लेषणात्मक प्रभुत्व यांना समर्थन देतो."
+                "mr": f"तुमचा सध्याचा MD {act_md} / AD {act_ad} / PD {act_pd} टप्पा सुसंगत दैनंदिन अभ्यासाच्या दिनचर्येसह जोडलेले असताना संरचित कौशल्य-निर्माण, प्रमाणपत्रे आणि विश्लेषणात्मक प्रभुत्व यांना समर्थन देतो.",
+                "ta": f"உங்கள் தற்போதைய MD {act_md} / AD {act_ad} / PD {act_pd} கட்டம், நிலையான தினசரி ஆய்வு நடைமுறைகளுடன் இணைக்கப்படும் போது கட்டமைக்கப்பட்ட திறன்-கட்டமைப்பு, சான்றிதழ்கள் மற்றும் பகுப்பாய்வு தேர்ச்சி ஆகியவற்றை ஆதரிக்கிறது.",
+                "te": f"మీ ప్రస్తుత MD {act_md} / AD {act_ad} / PD {act_pd} దశ స్థిరమైన రోజువారీ అధ్యయన దినచర్యలతో జత చేసినప్పుడు నిర్మాణాత్మక నైపుణ్యం-నిర్మాణం, ధృవపత్రాలు మరియు విశ్లేషణాత్మక నైపుణ్యానికి మద్దతు ఇస్తుంది.",
+                "bn": f"আপনার বর্তমান MD {act_md} / AD {act_ad} / PD {act_pd} ফেজ সুসংগত দৈনিক অধ্যয়নের রুটিনের সাথে যুক্ত হলে কাঠামোগত দক্ষতা-নির্মাণ, সার্টিফিকেশন এবং বিশ্লেষণাত্মক দক্ষতা সমর্থন করে।",
+                "ml": f"Your current MD {act_md} / AD {act_ad} / PD {act_pd} phase supports structured skill-building, certifications, and analytical mastery when paired with consistent daily study routines.",
+                "pa": f"Your current MD {act_md} / AD {act_ad} / PD {act_pd} phase supports structured skill-building, certifications, and analytical mastery when paired with consistent daily study routines."
 
 
 
@@ -8775,7 +9325,12 @@ def attach_domain_timing_windows(
                 "gu": f" MD {act_md} / AD {act_ad} દરમિયાન વ્યાપારિક કે આધ્યાત્મિક મુસાફરીનું અગાઉથી આયોજન અને દસ્તાવેજોની સુરક્ષા રાખવી." + (f" મુખ્ય મુસાફરી સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
 
                 "kn": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
-                "mr": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else "")
+                "mr": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ta": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "te": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "bn": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ml": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "pa": f" During MD {act_md} / AD {act_ad}, plan purposeful business or spiritual journeys with advance bookings and clear documentation." + (f" Notable travel activation appears around {top_pd or top_ad}." if (top_pd or top_ad) else "")
 
 
 
@@ -8798,7 +9353,12 @@ def attach_domain_timing_windows(
                 "gu": f" MD {act_md} / AD {act_ad} / PD {act_pd} માં તમામ કરારો લેખિત અને સ્પષ્ટ રાખવા, ત્રાહિત વ્યક્તિની જામીનગીરી ટાળવી અને વિવાદો શાંતિથી ઉકેલવા." + (f" ખાસ સાવચેતીનો સમય: {top_ad or top_pd}." if (top_ad or top_pd) else ""),
 
                 "kn": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
-                "mr": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else "")
+                "mr": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "ta": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "te": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "bn": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "ml": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else ""),
+                "pa": f" In MD {act_md} / AD {act_ad} / PD {act_pd}, maintain written clarity in agreements, avoid verbal guarantees or third-party surety, and resolve minor disputes amicably." + (f" Stay extra vigilant around {top_ad or top_pd}." if (top_ad or top_pd) else "")
 
 
 
@@ -8821,7 +9381,12 @@ def attach_domain_timing_windows(
                 "gu": f" MD {act_md} / AD {act_ad} માં ધીરજ, ખુલ્લો સંવાદ અને અહંકારથી દૂરી પારિવારિક પ્રેમ તથા દાંપત્ય સુમેળને મજબૂત બનાવે છે." + (f" શુભ સંબંધ સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
 
                 "kn": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
-                "mr": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else "")
+                "mr": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ta": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "te": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "bn": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ml": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "pa": f" Under MD {act_md} / AD {act_ad}, emotional patience, active listening, and setting aside ego strengthen family warmth and marital harmony." + (f" Harmonious bonding deepens around {top_pd or top_ad}." if (top_pd or top_ad) else "")
 
 
 
@@ -8844,7 +9409,12 @@ def attach_domain_timing_windows(
                 "gu": f" MD {act_md} / AD {act_ad} / PD {act_pd} દરમિયાન નિયમિત ઊંઘ, સવારે પૂરતું પાણી, સંતુલિત આહાર અને પ્રાણાયામથી સ્વાસ્થ્ય અને ઊર્જા ઉત્તમ રહેશે." + (f" ખાસ સ્વાસ્થ્ય કાળજી સમય: {top_pd or top_ad}." if (top_pd or top_ad) else ""),
 
                 "kn": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
-                "mr": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else "")
+                "mr": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ta": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "te": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "bn": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "ml": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else ""),
+                "pa": f" Through MD {act_md} / AD {act_ad} / PD {act_pd}, prioritize regular sleep, morning hydration, balanced warm meals, and stress-reducing pranayama for steady vitality." + (f" Extra preventive care advised around {top_pd or top_ad}." if (top_pd or top_ad) else "")
 
 
 
@@ -9015,6 +9585,21 @@ def compile_full_numerology_profile(
             target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
 
         elif lang == "mr":
+            tp = [int(p) for p in target_date_str.split("/")]
+            target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
+        elif lang == "ta":
+            tp = [int(p) for p in target_date_str.split("/")]
+            target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
+        elif lang == "te":
+            tp = [int(p) for p in target_date_str.split("/")]
+            target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
+        elif lang == "bn":
+            tp = [int(p) for p in target_date_str.split("/")]
+            target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
+        elif lang == "ml":
+            tp = [int(p) for p in target_date_str.split("/")]
+            target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
+        elif lang == "pa":
             tp = [int(p) for p in target_date_str.split("/")]
             target_date = (date(tp[0], tp[1], tp[2]) if tp[0] > 1000 else date(tp[2], tp[1], tp[0]))
         else:
@@ -9269,31 +9854,31 @@ def compile_full_numerology_profile(
 
 
 
-        0: {"en": "Monday", "hi": "सोमवार", "gu": "સોમવાર", "kn": 'ಸೋಮವಾರ', "mr": 'सोमवार'},
+        0: {"en": "Monday", "hi": "सोमवार", "gu": "સોમવાર", "kn": 'ಸೋಮವಾರ', "mr": 'सोमवार', "ta": 'திங்கட்கிழமை', "te": 'సోమవారం', "bn": 'সোমবার', "ml": 'തിങ്കളാഴ്ച', "pa": 'ਸੋਮਵਾਰ'},
 
 
 
-        1: {"en": "Tuesday", "hi": "मंगलवार", "gu": "મંગળવાર", "kn": 'ಮಂಗಳವಾರ', "mr": 'मंगळवार'},
+        1: {"en": "Tuesday", "hi": "मंगलवार", "gu": "મંગળવાર", "kn": 'ಮಂಗಳವಾರ', "mr": 'मंगळवार', "ta": 'செவ்வாய்', "te": 'మంగళవారం', "bn": 'মঙ্গলবার', "ml": 'ചൊവ്വാഴ്ച', "pa": 'ਮੰਗਲਵਾਰ'},
 
 
 
-        2: {"en": "Wednesday", "hi": "बुधवार", "gu": "બુધવાર", "kn": 'ಬುಧವಾರ', "mr": 'बुधवार'},
+        2: {"en": "Wednesday", "hi": "बुधवार", "gu": "બુધવાર", "kn": 'ಬುಧವಾರ', "mr": 'बुधवार', "ta": 'புதன்', "te": 'బుధవారం', "bn": 'বুধবার', "ml": 'ബുധനാഴ്ച', "pa": 'ਬੁੱਧਵਾਰ'},
 
 
 
-        3: {"en": "Thursday", "hi": "गुरुवार", "gu": "ગુરુવાર", "kn": 'ಗುರುವಾರ', "mr": 'गुरुवार'},
+        3: {"en": "Thursday", "hi": "गुरुवार", "gu": "ગુરુવાર", "kn": 'ಗುರುವಾರ', "mr": 'गुरुवार', "ta": 'வியாழன்', "te": 'గురువారం', "bn": 'বৃহস্পতিবার', "ml": 'വ്യാഴാഴ്ച', "pa": 'ਵੀਰਵਾਰ'},
 
 
 
-        4: {"en": "Friday", "hi": "शुक्रवार", "gu": "શુક્રવાર", "kn": 'ಶುಕ್ರವಾರ', "mr": 'शुक्रवार'},
+        4: {"en": "Friday", "hi": "शुक्रवार", "gu": "શુક્રવાર", "kn": 'ಶುಕ್ರವಾರ', "mr": 'शुक्रवार', "ta": 'வெள்ளிக்கிழமை', "te": 'శుక్రవారం', "bn": 'শুক্রবার', "ml": 'വെള്ളിയാഴ്ച', "pa": 'ਸ਼ੁੱਕਰਵਾਰ'},
 
 
 
-        5: {"en": "Saturday", "hi": "शनिवार", "gu": "શનિવાર", "kn": 'ಶನಿವಾರ', "mr": 'शनिवार'},
+        5: {"en": "Saturday", "hi": "शनिवार", "gu": "શનિવાર", "kn": 'ಶನಿವಾರ', "mr": 'शनिवार', "ta": 'சனிக்கிழமை', "te": 'శనివారం', "bn": 'শনিবার', "ml": 'ശനിയാഴ്ച', "pa": 'ਸ਼ਨੀਵਾਰ'},
 
 
 
-        6: {"en": "Sunday", "hi": "रविवार", "gu": "રવિવાર", "kn": 'ಭಾನುವಾರ', "mr": 'रविवार'}
+        6: {"en": "Sunday", "hi": "रविवार", "gu": "રવિવાર", "kn": 'ಭಾನುವಾರ', "mr": 'रविवार', "ta": 'ஞாயிறு', "te": 'ఆదివారం', "bn": 'রবিবার', "ml": 'ഞായറാഴ്ച', "pa": 'ਐਤਵਾਰ'}
 
 
 
@@ -9973,7 +10558,7 @@ def compile_matchmaking_report(
 
 
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
 
 
@@ -10420,7 +11005,12 @@ def compile_matchmaking_report(
                 "gu": "મૂળાંક 5 એ માત્ર મૂળાંક 5 સાથે જ લગ્ન કરવા જોઈએ",
 
                 "kn": 'ಮೂಲ ಸಂಖ್ಯೆ 5 ಬೇಸಿಕ್ 5 ಅನ್ನು ಮಾತ್ರ ಮದುವೆಯಾಗಬೇಕು',
-                "mr": 'बेसिक नंबर 5 ने फक्त बेसिक 5 लग्न केले पाहिजे'
+                "mr": 'बेसिक नंबर 5 ने फक्त बेसिक 5 लग्न केले पाहिजे',
+                "ta": 'அடிப்படை எண் 5, அடிப்படை 5ஐ மட்டுமே திருமணம் செய்ய வேண்டும்',
+                "te": 'బేసిక్ నంబర్ 5 బేసిక్ 5ని మాత్రమే పెళ్లి చేసుకోవాలి',
+                "bn": 'মৌলিক সংখ্যা 5 শুধুমাত্র মৌলিক 5 বিয়ে করা উচিত',
+                "ml": 'Basic Number 5 should marry only Basic 5',
+                "pa": 'Basic Number 5 should marry only Basic 5'
 
 
 
@@ -10443,7 +11033,12 @@ def compile_matchmaking_report(
                 "gu": f"વરનો મૂળાંક {b_bn} અને કન્યાનો મૂળાંક {g_bn} છે.",
 
                 "kn": f"ಹುಡುಗ ಬೇಸಿಕ್ {b_bn} ಮತ್ತು ಹುಡುಗಿ ಬೇಸಿಕ್ {g_bn} .",
-                "mr": f"मुलगा बेसिक {b_bn} आणि मुलगी बेसिक {g_bn} आहे."
+                "mr": f"मुलगा बेसिक {b_bn} आणि मुलगी बेसिक {g_bn} आहे.",
+                "ta": f"பையன் அடிப்படை {b_bn} மற்றும் பெண் அடிப்படை {g_bn} .",
+                "te": f"అబ్బాయి ప్రాథమిక {b_bn} మరియు అమ్మాయి ప్రాథమిక {g_bn} .",
+                "bn": f"ছেলে হল বেসিক {b_bn} এবং মেয়ে হল বেসিক {g_bn} ৷",
+                "ml": f"Boy is Basic {b_bn} and Girl is Basic {g_bn} .",
+                "pa": f"Boy is Basic {b_bn} and Girl is Basic {g_bn} ."
 
 
 
@@ -10466,7 +11061,12 @@ def compile_matchmaking_report(
                 "gu": "બુધ (5) પ્રધાન વ્યક્તિઓને માનસિક સ્વતંત્રતા, ઝડપી સંવાદ અને બૌદ્ધિક સમાનતાની જરૂર હોય છે.",
 
                 "kn": 'ಬುಧ (5) ಸ್ಥಳೀಯರಿಗೆ ಹೆಚ್ಚಿನ ಮಾನಸಿಕ ಸ್ವಾತಂತ್ರ್ಯ, ವೇಗದ ಸಂವಹನ ಮತ್ತು ಬೌದ್ಧಿಕ ಸಮಾನತೆಯ ಅಗತ್ಯವಿದೆ.',
-                "mr": 'बुध (5) राशीच्या लोकांना उच्च मानसिक स्वातंत्र्य, वेगवान संवाद आणि बौद्धिक समानता आवश्यक आहे.'
+                "mr": 'बुध (5) राशीच्या लोकांना उच्च मानसिक स्वातंत्र्य, वेगवान संवाद आणि बौद्धिक समानता आवश्यक आहे.',
+                "ta": 'புதன் (5) சொந்தக்காரர்களுக்கு அதிக மன சுதந்திரம், வேகமான தொடர்பு மற்றும் அறிவுசார் சமநிலை தேவை.',
+                "te": 'మెర్క్యురీ (5) స్థానికులకు అధిక మానసిక స్వేచ్ఛ, వేగవంతమైన కమ్యూనికేషన్ మరియు మేధో సమానత్వం అవసరం.',
+                "bn": 'Mercury (5) natives need high mental freedom, fast communication, and intellectual parity.',
+                "ml": 'Mercury (5) natives need high mental freedom, fast communication, and intellectual parity.',
+                "pa": 'Mercury (5) natives need high mental freedom, fast communication, and intellectual parity.'
 
 
 
@@ -10489,7 +11089,12 @@ def compile_matchmaking_report(
                 "gu": "બંને મૂળાંક 5 હોય ત્યારે સહજ તાલમેલ અને પ્રગતિ રહે છે. અન્યથા એક સાથી અધીરાઈ કે ગેરસમજ અનુભવી શકે છે." if not r14_ok else "બંનેમાં બુધની ઊર્જા હોવાથી સંવાદ અને અનુકૂલન ઉત્તમ રહે છે.",
 
                 "kn": ('ಇಬ್ಬರೂ 5 ವರ್ಷದವರಾಗಿದ್ದಾಗ, ಅವರು ಪ್ರಯತ್ನವಿಲ್ಲದ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ವ್ಯಾಪಾರ-ಮನಸ್ಸಿನ ಬೆಳವಣಿಗೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ. 5 ಅಲ್ಲದ ಪಾಲುದಾರರೊಂದಿಗೆ, ಪ್ರಜ್ಞಾಪೂರ್ವಕ ತಾಳ್ಮೆಯನ್ನು ಅಭ್ಯಾಸ ಮಾಡದ ಹೊರತು ಒಬ್ಬರು ಪ್ರಕ್ಷುಬ್ಧತೆಯನ್ನು ಅನುಭವಿಸಬಹುದು ಅಥವಾ ತಪ್ಪಾಗಿ ಅರ್ಥೈಸಿಕೊಳ್ಳಬಹುದು.' if not r14_ok else 'ಎರಡೂ ಪಾಲುದಾರರು ಬುಧದ ಕ್ರಿಯಾತ್ಮಕ ಶಕ್ತಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತಾರೆ, ಉತ್ಸಾಹಭರಿತ ಸಂವಹನ ಮತ್ತು ಪರಸ್ಪರ ಹೊಂದಾಣಿಕೆಯನ್ನು ಸೃಷ್ಟಿಸುತ್ತಾರೆ.'),
-                "mr": ('जेव्हा दोघेही 5 वर्षांचे असतात, तेव्हा ते सहज अनुकूलता आणि व्यवसाय-मनाची वाढ सामायिक करतात. 5 नसलेल्या जोडीदारासोबत, जोपर्यंत जाणीवपूर्वक संयमाचा सराव केला जात नाही तोपर्यंत एखाद्याला अस्वस्थ वाटू शकते किंवा गैरसमज होऊ शकतो.' if not r14_ok else 'दोन्ही भागीदार बुधची गतिशील ऊर्जा सामायिक करतात, सजीव संवाद आणि परस्पर अनुकूलता निर्माण करतात.')
+                "mr": ('जेव्हा दोघेही 5 वर्षांचे असतात, तेव्हा ते सहज अनुकूलता आणि व्यवसाय-मनाची वाढ सामायिक करतात. 5 नसलेल्या जोडीदारासोबत, जोपर्यंत जाणीवपूर्वक संयमाचा सराव केला जात नाही तोपर्यंत एखाद्याला अस्वस्थ वाटू शकते किंवा गैरसमज होऊ शकतो.' if not r14_ok else 'दोन्ही भागीदार बुधची गतिशील ऊर्जा सामायिक करतात, सजीव संवाद आणि परस्पर अनुकूलता निर्माण करतात.'),
+                "ta": ('இருவரும் 5 வயதாக இருக்கும்போது, \u200b\u200bஅவர்கள் சிரமமின்றி தகவமைப்பு மற்றும் வணிக எண்ணம் கொண்ட வளர்ச்சியைப் பகிர்ந்து கொள்கிறார்கள். 5-அல்லாத கூட்டாளருடன், நனவான பொறுமையைக் கடைப்பிடிக்காத வரை ஒருவர் அமைதியற்றவராகவோ அல்லது தவறாகப் புரிந்து கொள்ளப்பட்டவராகவோ உணரலாம்.' if not r14_ok else 'இரு கூட்டாளிகளும் புதனின் ஆற்றல்மிக்க ஆற்றலைப் பகிர்ந்து கொள்கிறார்கள், உற்சாகமான தகவல்தொடர்பு மற்றும் பரஸ்பர இணக்கத்தன்மையை உருவாக்குகிறார்கள்.'),
+                "te": ('ఇద్దరూ 5 సంవత్సరాల వయస్సులో ఉన్నప్పుడు, వారు అప్రయత్నంగా అనుకూలత మరియు వ్యాపార-ఆలోచన వృద్ధిని పంచుకుంటారు. 5-కాని భాగస్వామితో, స్పృహతో కూడిన సహనాన్ని పాటిస్తే తప్ప ఒకరు చంచలంగా లేదా తప్పుగా అర్థం చేసుకున్నట్లు అనిపించవచ్చు.' if not r14_ok else 'ఇద్దరు భాగస్వాములు మెర్క్యురీ యొక్క డైనమిక్ శక్తిని పంచుకుంటారు, ఉల్లాసమైన కమ్యూనికేషన్ మరియు పరస్పర అనుకూలతను సృష్టిస్తారు.'),
+                "bn": ('উভয়ের বয়স যখন 5, তখন তারা অনায়াসে অভিযোজনযোগ্যতা এবং ব্যবসায়িক মানসিক বৃদ্ধি ভাগ করে নেয়। একজন অ-5 অংশীদারের সাথে, সচেতন ধৈর্য অনুশীলন না করা হলে কেউ অস্থির বা ভুল বোঝাবুঝি বোধ করতে পারে।' if not r14_ok else 'উভয় অংশীদারই বুধের গতিশীল শক্তি ভাগ করে, প্রাণবন্ত যোগাযোগ এবং পারস্পরিক অভিযোজনযোগ্যতা তৈরি করে।'),
+                "ml": ('When both are 5, they share effortless adaptability and business-minded growth. With a non-5 partner, one may feel restless or misunderstood unless conscious patience is practiced.' if not r14_ok else "Both partners share Mercury's dynamic energy, creating lively communication and mutual adaptability."),
+                "pa": ('When both are 5, they share effortless adaptability and business-minded growth. With a non-5 partner, one may feel restless or misunderstood unless conscious patience is practiced.' if not r14_ok else "Both partners share Mercury's dynamic energy, creating lively communication and mutual adaptability.")
 
 
 
@@ -10540,7 +11145,12 @@ def compile_matchmaking_report(
                 "gu": "મૂળાંક 8 એ મૂળાંક 8 અથવા 4 સાથે લગ્ન ટાળવા જોઈએ",
 
                 "kn": 'ಮೂಲ ಸಂಖ್ಯೆ 8 8 ಅಥವಾ 4 ಮದುವೆಯಾಗುವುದನ್ನು ತಪ್ಪಿಸಬೇಕು',
-                "mr": 'मूळ क्रमांक 8 ने 8 किंवा 4 लग्न करणे टाळले पाहिजे'
+                "mr": 'मूळ क्रमांक 8 ने 8 किंवा 4 लग्न करणे टाळले पाहिजे',
+                "ta": 'அடிப்படை எண் 8 8 அல்லது 4 திருமணம் செய்வதைத் தவிர்க்க வேண்டும்',
+                "te": 'Basic Number 8 should avoid marrying 8 or 4',
+                "bn": 'Basic Number 8 should avoid marrying 8 or 4',
+                "ml": 'Basic Number 8 should avoid marrying 8 or 4',
+                "pa": 'Basic Number 8 should avoid marrying 8 or 4'
 
 
 
@@ -10563,7 +11173,12 @@ def compile_matchmaking_report(
                 "gu": f"વરનો મૂળાંક {b_bn} અને કન્યાનો મૂળાંક {g_bn} છે.",
 
                 "kn": f"ಹುಡುಗ ಬೇಸಿಕ್ {b_bn} ಮತ್ತು ಹುಡುಗಿ ಬೇಸಿಕ್ {g_bn} .",
-                "mr": f"मुलगा बेसिक {b_bn} आणि मुलगी बेसिक {g_bn} आहे."
+                "mr": f"मुलगा बेसिक {b_bn} आणि मुलगी बेसिक {g_bn} आहे.",
+                "ta": f"பையன் அடிப்படை {b_bn} மற்றும் பெண் அடிப்படை {g_bn} .",
+                "te": f"అబ్బాయి ప్రాథమిక {b_bn} మరియు అమ్మాయి ప్రాథమిక {g_bn} .",
+                "bn": f"ছেলে হল বেসিক {b_bn} এবং মেয়ে হল বেসিক {g_bn} ৷",
+                "ml": f"Boy is Basic {b_bn} and Girl is Basic {g_bn} .",
+                "pa": f"Boy is Basic {b_bn} and Girl is Basic {g_bn} ."
 
 
 
@@ -10586,7 +11201,12 @@ def compile_matchmaking_report(
                 "gu": "શનિ (8) સાથે શનિ (8) કે રાહુ (4) આવવાથી ભારે કર્મિક સંઘર્ષ, હઠ અને પારિવારિક શાંતિમાં વિલંબ થાય છે.",
 
                 "kn": 'ಶನಿ (8) + ಶನಿ (8) ಅಥವಾ ರಾಹು (4) ಭಾರೀ ಕರ್ಮ ಘರ್ಷಣೆ, ಮೊಂಡುತನ ಮತ್ತು ದೇಶೀಯ ಶಾಂತಿಯಲ್ಲಿ ವಿಳಂಬವನ್ನು ಉಂಟುಮಾಡುತ್ತದೆ.',
-                "mr": 'शनि (8) + शनी (8) किंवा राहू (4) हे कर्माचे घर्षण, हट्टीपणा आणि घरगुती शांततेत विलंब निर्माण करते.'
+                "mr": 'शनि (8) + शनी (8) किंवा राहू (4) हे कर्माचे घर्षण, हट्टीपणा आणि घरगुती शांततेत विलंब निर्माण करते.',
+                "ta": 'சனி (8) + சனி (8) அல்லது ராகு (4) கடுமையான கர்ம உராய்வு, பிடிவாதம் மற்றும் குடும்ப அமைதியில் தாமதத்தை உருவாக்குகிறது.',
+                "te": 'శని (8) + శని (8) లేదా రాహువు (4) భారీ కర్మ ఘర్షణ, మొండితనం మరియు గృహ శాంతిలో జాప్యాన్ని సృష్టిస్తుంది.',
+                "bn": 'Saturn (8) + Saturn (8) or Rahu (4) creates heavy karmic friction, stubbornness, and delays in domestic peace.',
+                "ml": 'Saturn (8) + Saturn (8) or Rahu (4) creates heavy karmic friction, stubbornness, and delays in domestic peace.',
+                "pa": 'Saturn (8) + Saturn (8) or Rahu (4) creates heavy karmic friction, stubbornness, and delays in domestic peace.'
 
 
 
@@ -10609,7 +11229,12 @@ def compile_matchmaking_report(
                 "gu": "સાવચેતી: 8 સાથે 8 કે 4 નું જોડાણ અહંકાર, આર્થિક દબાણ અને ભાવનાત્મક અંતર વધારી શકે છે." if r3_bad else "સુરક્ષિત મિલાન: 8 સાથે 8 કે 4 નથી, જેથી ગંભીર શનિ-રાહુ ટકરાવ ટળે છે.",
 
                 "kn": ('ಹೆಚ್ಚಿನ ಘರ್ಷಣೆ ಎಚ್ಚರಿಕೆ: 8 ಅನ್ನು 8 ಅಥವಾ 4 ರೊಂದಿಗೆ ಜೋಡಿಸುವುದು ಸಾಮಾನ್ಯವಾಗಿ ಅಹಂಕಾರದ ಸ್ಟ್ಯಾಂಡ್\u200cಆಫ್\u200cಗಳು, ಆರ್ಥಿಕ ಒತ್ತಡ ಅಥವಾ ಭಾವನಾತ್ಮಕ ಅಂತರವನ್ನು ಪ್ರಚೋದಿಸುತ್ತದೆ.' if r3_bad else 'ಸುರಕ್ಷಿತ ಜೋಡಣೆ: ಮೂಲಭೂತ 8 ಅನ್ನು 8 ಅಥವಾ 4 ರೊಂದಿಗೆ ಜೋಡಿಸಲಾಗಿಲ್ಲ, ತೀವ್ರ ಶನಿ-ರಾಹು ಕರ್ಮ ಘರ್ಷಣೆಯನ್ನು ತಪ್ಪಿಸುತ್ತದೆ.'),
-                "mr": ('उच्च घर्षण इशारा: 8 बरोबर 8 किंवा 4 ची जोडणी केल्याने अनेकदा अहंकार, आर्थिक ताण किंवा भावनिक अंतर निर्माण होते.' if r3_bad else 'सुरक्षित जोडणी: शनि-राहू कर्मातील तीव्र संघर्ष टाळून मूलभूत 8 ची 8 किंवा 4 बरोबर जोडणी केली जात नाही.')
+                "mr": ('उच्च घर्षण इशारा: 8 बरोबर 8 किंवा 4 ची जोडणी केल्याने अनेकदा अहंकार, आर्थिक ताण किंवा भावनिक अंतर निर्माण होते.' if r3_bad else 'सुरक्षित जोडणी: शनि-राहू कर्मातील तीव्र संघर्ष टाळून मूलभूत 8 ची 8 किंवा 4 बरोबर जोडणी केली जात नाही.'),
+                "ta": ('உயர் உராய்வு எச்சரிக்கை: 8 அல்லது 4 உடன் 8ஐ இணைப்பது பெரும்பாலும் ஈகோ நிலைப்பாடுகள், நிதி அழுத்தம் அல்லது உணர்ச்சி ரீதியான தூரத்தைத் தூண்டுகிறது.' if r3_bad else 'பாதுகாப்பான இணைத்தல்: அடிப்படை 8 ஆனது 8 அல்லது 4 உடன் இணைக்கப்படவில்லை, கடுமையான சனி-ராகு கர்ம மோதல்களைத் தவிர்க்கிறது.'),
+                "te": ('అధిక ఘర్షణ హెచ్చరిక: 8ని 8 లేదా 4తో జత చేయడం తరచుగా అహం ప్రతిష్టంభనలు, ఆర్థిక ఒత్తిడి లేదా భావోద్వేగ దూరాన్ని ప్రేరేపిస్తుంది.' if r3_bad else 'సురక్షితమైన జత: ప్రాథమిక 8 8 లేదా 4తో జత చేయబడదు, తీవ్రమైన శని-రాహు కర్మ ఘర్షణలను నివారిస్తుంది.'),
+                "bn": ('HIGH FRICTION ALERT: Pairing 8 with 8 or 4 often triggers ego standoffs, financial stress, or emotional distance.' if r3_bad else 'Safe pairing: Basic 8 is not paired with 8 or 4, avoiding severe Saturn-Rahu karmic clashes.'),
+                "ml": ('HIGH FRICTION ALERT: Pairing 8 with 8 or 4 often triggers ego standoffs, financial stress, or emotional distance.' if r3_bad else 'Safe pairing: Basic 8 is not paired with 8 or 4, avoiding severe Saturn-Rahu karmic clashes.'),
+                "pa": ('HIGH FRICTION ALERT: Pairing 8 with 8 or 4 often triggers ego standoffs, financial stress, or emotional distance.' if r3_bad else 'Safe pairing: Basic 8 is not paired with 8 or 4, avoiding severe Saturn-Rahu karmic clashes.')
 
 
 
@@ -10660,7 +11285,12 @@ def compile_matchmaking_report(
                 "gu": "મૂળાંક 1,2,4,7 પોતાના જૂથમાં અને 3,6,9 પોતાના જૂથમાં લગ્ન કરે",
 
                 "kn": 'ಮೂಲ ಸಂಖ್ಯೆಗಳು 1,2,4,7 ಗುಂಪಿನೊಳಗೆ ಮದುವೆಯಾಗುತ್ತವೆ; ಗುಂಪಿನೊಳಗೆ 3,6,9',
-                "mr": 'मूलभूत संख्या 1,2,4,7 गटात विवाह; 3,6,9 गटात'
+                "mr": 'मूलभूत संख्या 1,2,4,7 गटात विवाह; 3,6,9 गटात',
+                "ta": 'அடிப்படை எண்கள் 1,2,4,7 குழுவிற்குள் திருமணம்; குழுவிற்குள் 3,6,9',
+                "te": 'ప్రాథమిక సంఖ్యలు 1,2,4,7 సమూహంలో వివాహం చేసుకుంటారు; సమూహంలో 3,6,9',
+                "bn": 'মৌলিক সংখ্যা 1,2,4,7 গ্রুপের মধ্যে বিয়ে; গ্রুপের মধ্যে 3,6,9',
+                "ml": 'Basic Numbers 1,2,4,7 marry within group; 3,6,9 within group',
+                "pa": 'Basic Numbers 1,2,4,7 marry within group; 3,6,9 within group'
 
 
 
@@ -10683,7 +11313,12 @@ def compile_matchmaking_report(
                 "gu": f"{boy_name} (મૂળાંક {b_bn}) અને {girl_name} (મૂળાંક {g_bn}) {'એક જ અનુકૂળ જૂથમાં છે' if same_grp else 'અલગ-અલગ જૂથમાં છે'}.",
 
                 "kn": f"{boy_name} (ಬೇಸಿಕ್ {b_bn} ) ಮತ್ತು {girl_name} (ಬೇಸಿಕ್ {g_bn} ) {'in the same compatibility group' if same_grp else 'in different groups'} .",
-                "mr": f"{boy_name} (मूलभूत {b_bn} ) आणि {girl_name} (मूलभूत {g_bn} ) {'in the same compatibility group' if same_grp else 'in different groups'} आहेत."
+                "mr": f"{boy_name} (मूलभूत {b_bn} ) आणि {girl_name} (मूलभूत {g_bn} ) {'in the same compatibility group' if same_grp else 'in different groups'} आहेत.",
+                "ta": f"{boy_name} (அடிப்படை {b_bn} ) & {girl_name} (அடிப்படை {g_bn} ) {'in the same compatibility group' if same_grp else 'in different groups'} ஆகும்.",
+                "te": f"{boy_name} (బేసిక్ {b_bn} ) & {girl_name} (బేసిక్ {g_bn} ) {'in the same compatibility group' if same_grp else 'in different groups'} .",
+                "bn": f"{boy_name} (Basic {b_bn} ) & {girl_name} (Basic {g_bn} ) are {'in the same compatibility group' if same_grp else 'in different groups'} .",
+                "ml": f"{boy_name} (Basic {b_bn} ) & {girl_name} (Basic {g_bn} ) are {'in the same compatibility group' if same_grp else 'in different groups'} .",
+                "pa": f"{boy_name} (Basic {b_bn} ) & {girl_name} (Basic {g_bn} ) are {'in the same compatibility group' if same_grp else 'in different groups'} ."
 
 
 
@@ -10706,7 +11341,12 @@ def compile_matchmaking_report(
                 "gu": "મૂળાંક દૈનિક સ્વભાવ, ટેવો અને જીવનશૈલી દર્શાવે છે. એક જ જૂથના અંકોમાં કુદરતી સમજણ રહે છે.",
 
                 "kn": 'ಮೂಲ ಸಂಖ್ಯೆಯು ದೈನಂದಿನ ಮನೋಧರ್ಮ, ಅಭ್ಯಾಸಗಳು ಮತ್ತು ಜೀವನಶೈಲಿಯ ಲಯವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ. ಒಂದೇ ಗುಂಪಿನ ಸಂಖ್ಯೆಗಳು ನೈಸರ್ಗಿಕ ತಿಳುವಳಿಕೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತವೆ.',
-                "mr": 'मूलभूत संख्या दैनंदिन स्वभाव, सवयी आणि जीवनशैली लय नियंत्रित करते. समान-समूह क्रमांक नैसर्गिक समज सामायिक करतात.'
+                "mr": 'मूलभूत संख्या दैनंदिन स्वभाव, सवयी आणि जीवनशैली लय नियंत्रित करते. समान-समूह क्रमांक नैसर्गिक समज सामायिक करतात.',
+                "ta": 'அடிப்படை எண் தினசரி குணம், பழக்கவழக்கங்கள் மற்றும் வாழ்க்கை முறையின் தாளத்தை நிர்வகிக்கிறது. ஒரே குழு எண்கள் இயற்கையான புரிதலைப் பகிர்ந்து கொள்கின்றன.',
+                "te": 'ప్రాథమిక సంఖ్య రోజువారీ స్వభావం, అలవాట్లు మరియు జీవనశైలి లయను నియంత్రిస్తుంది. ఒకే-సమూహ సంఖ్యలు సహజ అవగాహనను పంచుకుంటాయి.',
+                "bn": 'Basic Number governs daily temperament, habits, and lifestyle rhythm. Same-group numbers share natural understanding.',
+                "ml": 'Basic Number governs daily temperament, habits, and lifestyle rhythm. Same-group numbers share natural understanding.',
+                "pa": 'Basic Number governs daily temperament, habits, and lifestyle rhythm. Same-group numbers share natural understanding.'
 
 
 
@@ -10729,7 +11369,12 @@ def compile_matchmaking_report(
                 "gu": "દૈનિક જીવનમાં મજબૂત તાલમેલ: બંને એકબીજાની ટેવો અને મૂલ્યોનું સહજ સન્માન કરે છે." if same_grp else "સ્વભાવમાં તફાવત: રોજિંદા જીવનમાં નાના મતભેદ થઈ શકે છે, જેના માટે પરસ્પર સમજણ જરૂરી છે.",
 
                 "kn": ('ಬಲವಾದ ದಿನದಿಂದ ದಿನಕ್ಕೆ ಸಾಮರಸ್ಯ: ಎರಡೂ ಪಾಲುದಾರರು ಪರಸ್ಪರರ ದಿನಚರಿಗಳು, ಮೌಲ್ಯಗಳು ಮತ್ತು ಸಂವಹನ ಶೈಲಿಯನ್ನು ಸ್ವಾಭಾವಿಕವಾಗಿ ಗೌರವಿಸುತ್ತಾರೆ.' if same_grp else 'ವಿಭಿನ್ನ ಮನೋಧರ್ಮಗಳು: ಜೀವನಶೈಲಿ ಅಥವಾ ಆದ್ಯತೆಗಳ ಮೇಲೆ ಸಣ್ಣ ದೈನಂದಿನ ಘರ್ಷಣೆ ಉಂಟಾಗಬಹುದು ಮತ್ತು ಪರಸ್ಪರ ಹೊಂದಾಣಿಕೆಯ ಅಗತ್ಯವಿರುತ್ತದೆ.'),
-                "mr": ('दिवसेंदिवस मजबूत सुसंवाद: दोन्ही भागीदार नैसर्गिकरित्या एकमेकांच्या दिनचर्या, मूल्ये आणि संवाद शैलीचा आदर करतात.' if same_grp else 'भिन्न स्वभाव: जीवनशैली किंवा प्राधान्यांबद्दल किरकोळ दैनंदिन घर्षण उद्भवू शकते आणि परस्पर समायोजन आवश्यक आहे.')
+                "mr": ('दिवसेंदिवस मजबूत सुसंवाद: दोन्ही भागीदार नैसर्गिकरित्या एकमेकांच्या दिनचर्या, मूल्ये आणि संवाद शैलीचा आदर करतात.' if same_grp else 'भिन्न स्वभाव: जीवनशैली किंवा प्राधान्यांबद्दल किरकोळ दैनंदिन घर्षण उद्भवू शकते आणि परस्पर समायोजन आवश्यक आहे.'),
+                "ta": ('வலுவான நாளுக்கு நாள் நல்லிணக்கம்: இரு கூட்டாளிகளும் இயற்கையாகவே ஒருவருக்கொருவர் நடைமுறைகள், மதிப்புகள் மற்றும் தொடர்பு பாணியை மதிக்கிறார்கள்.' if same_grp else 'வெவ்வேறு குணாதிசயங்கள்: வாழ்க்கை முறை அல்லது முன்னுரிமைகள் மீது சிறிய தினசரி உராய்வு எழலாம் மற்றும் பரஸ்பர சரிசெய்தல் தேவைப்படுகிறது.'),
+                "te": ('బలమైన రోజువారీ సామరస్యం: భాగస్వాములిద్దరూ సహజంగా ఒకరి దినచర్యలు, విలువలు మరియు కమ్యూనికేషన్ శైలిని గౌరవిస్తారు.' if same_grp else 'విభిన్న స్వభావాలు: జీవనశైలి లేదా ప్రాధాన్యతలపై రోజువారీ చిన్న ఘర్షణ తలెత్తవచ్చు మరియు పరస్పర సర్దుబాటు అవసరం.'),
+                "bn": ('দৃঢ় দৈনন্দিন সাদৃশ্য: উভয় অংশীদার স্বাভাবিকভাবেই একে অপরের রুটিন, মূল্যবোধ এবং যোগাযোগের শৈলীকে সম্মান করে।' if same_grp else 'ভিন্ন মেজাজ: জীবনধারা বা অগ্রাধিকার নিয়ে ছোটখাটো দৈনিক ঘর্ষণ দেখা দিতে পারে এবং পারস্পরিক সমন্বয় প্রয়োজন।'),
+                "ml": ("Strong day-to-day harmony: both partners naturally respect each other's routines, values, and communication style." if same_grp else 'Different temperaments: minor daily friction over lifestyle or priorities can arise and requires mutual adjustment.'),
+                "pa": ("Strong day-to-day harmony: both partners naturally respect each other's routines, values, and communication style." if same_grp else 'Different temperaments: minor daily friction over lifestyle or priorities can arise and requires mutual adjustment.')
 
 
 
@@ -10784,7 +11429,12 @@ def compile_matchmaking_report(
                 "gu": f"{label} (D{d}): અસ્વીકૃત — 2, 6, 8 ત્રણેય ખૂટે છે",
 
                 "kn": f"{label} (D {d} ): ತಿರಸ್ಕರಿಸಲಾಗಿದೆ - 2, 6, ಮತ್ತು 8 ಎಲ್ಲಾ ಕಾಣೆಯಾಗಿದೆ",
-                "mr": f"{label} (D {d} ): नाकारले - 2, 6, आणि 8 सर्व गहाळ आहेत"
+                "mr": f"{label} (D {d} ): नाकारले - 2, 6, आणि 8 सर्व गहाळ आहेत",
+                "ta": f"{label} (D {d} ): நிராகரிக்கப்பட்டது - 2, 6 மற்றும் 8 அனைத்தும் காணவில்லை",
+                "te": f"{label} (D {d} ): తిరస్కరించబడింది - 2, 6 మరియు 8 అన్నీ లేవు",
+                "bn": f"{label} (D {d} ): REJECTED — 2, 6, and 8 are all missing",
+                "ml": f"{label} (D {d} ): REJECTED — 2, 6, and 8 are all missing",
+                "pa": f"{label} (D {d} ): REJECTED — 2, 6, and 8 are all missing"
 
 
 
@@ -10811,7 +11461,12 @@ def compile_matchmaking_report(
                 "gu": f"{label} (D{d}): સુરક્ષિત ({', '.join(present_268)} હાજર)",
 
                 "kn": f"{label} (D {d} ): ಸುರಕ್ಷಿತ ( {', '.join(present_268)} ಹೊಂದಿದೆ)",
-                "mr": f"{label} (D {d} ): सुरक्षित ( {', '.join(present_268)} आहे)"
+                "mr": f"{label} (D {d} ): सुरक्षित ( {', '.join(present_268)} आहे)",
+                "ta": f"{label} (D {d} ): பாதுகாப்பானது ( {', '.join(present_268)} உள்ளது)",
+                "te": f"{label} (D {d} ): సురక్షితం ( {', '.join(present_268)} ఉంది)",
+                "bn": f"{label} (D {d} ): নিরাপদ ( {', '.join(present_268)} আছে)",
+                "ml": f"{label} (D {d} ): Safe (has {', '.join(present_268)} )",
+                "pa": f"{label} (D {d} ): Safe (has {', '.join(present_268)} )"
 
 
 
@@ -10834,7 +11489,12 @@ def compile_matchmaking_report(
             "gu": f"{label} (D{d}): D1/D5 નથી",
 
             "kn": f"{label} (D {d} ): D1/D5 ಅಲ್ಲ",
-            "mr": f"{label} (D {d} ): D1/D5 नाही"
+            "mr": f"{label} (D {d} ): D1/D5 नाही",
+            "ta": f"{label} (D {d} ): D1/D5 அல்ல",
+            "te": f"{label} (D {d} ): D1/D5 కాదు",
+            "bn": f"{label} (D {d} ): Not D1/D5",
+            "ml": f"{label} (D {d} ): Not D1/D5",
+            "pa": f"{label} (D {d} ): Not D1/D5"
 
 
 
@@ -10889,7 +11549,12 @@ def compile_matchmaking_report(
             "gu": "ભાગ્યાંક 5 કે 1 માં જો 2, 6 અને 8 ત્રણેય ખૂટતા હોય તો કુંડળી અસ્વીકાર્ય",
 
             "kn": '2, 6, ಮತ್ತು 8 ಕಾಣೆಯಾಗಿದ್ದಲ್ಲಿ D5 ಅಥವಾ D1 ಜೊತೆಗೆ ಗ್ರಿಡ್\u200cಗಳನ್ನು ತಿರಸ್ಕರಿಸಿ',
-            "mr": '2, 6 आणि 8 गहाळ असल्यास D5 किंवा D1 सह ग्रिड नाकारा'
+            "mr": '2, 6 आणि 8 गहाळ असल्यास D5 किंवा D1 सह ग्रिड नाकारा',
+            "ta": '2, 6 மற்றும் 8 இல்லாவிடில் D5 அல்லது D1 கொண்ட கட்டங்களை நிராகரிக்கவும்',
+            "te": '2, 6 మరియు 8 తప్పిపోయినట్లయితే D5 లేదా D1తో గ్రిడ్\u200cలను తిరస్కరించండి',
+            "bn": 'Reject grids with D5 or D1 if 2, 6, and 8 are missing',
+            "ml": 'Reject grids with D5 or D1 if 2, 6, and 8 are missing',
+            "pa": 'Reject grids with D5 or D1 if 2, 6, and 8 are missing'
 
 
 
@@ -10916,7 +11581,12 @@ def compile_matchmaking_report(
             "gu": "અંક 2 (લાગણી), 6 (દાંપત્ય/શુક્ર) અને 8 (સ્થિરતા/શનિ) ભાગ્યાંક 1 અને 5 ના ગૃહસ્થ જીવનને ટકાવી રાખે છે.",
 
             "kn": 'ಸಂಖ್ಯೆಗಳು 2 (ಚಂದ್ರ/ಭಾವನೆ), 6 (ಶುಕ್ರ/ಮದುವೆ), ಮತ್ತು 8 (ಶನಿ/ಸ್ಥಿರತೆ) ಹೈ-ಡ್ರೈವ್ D1/D5 ಸ್ಥಳೀಯರಿಗೆ ಕುಟುಂಬ ಜೀವನವನ್ನು ಆಧಾರವಾಗಿಸುತ್ತವೆ.',
-            "mr": 'संख्या 2 (चंद्र/भावना), 6 (शुक्र/विवाह), आणि 8 (शनि/स्थिरता) उच्च-ड्राइव्ह D1/D5 नेटिव्ह लोकांसाठी कौटुंबिक जीवनाचा अँकर करतात.'
+            "mr": 'संख्या 2 (चंद्र/भावना), 6 (शुक्र/विवाह), आणि 8 (शनि/स्थिरता) उच्च-ड्राइव्ह D1/D5 नेटिव्ह लोकांसाठी कौटुंबिक जीवनाचा अँकर करतात.',
+            "ta": 'எண்கள் 2 (சந்திரன்/உணர்ச்சி), 6 (சுக்கிரன்/திருமணம்), மற்றும் 8 (சனி/நிலைத்தன்மை) ஆகியவை உயர்-டிரைவ் D1/D5 பூர்வகுடிகளுக்கு குடும்ப வாழ்க்கையை நங்கூரமிடுகின்றன.',
+            "te": 'సంఖ్యలు 2 (చంద్రుడు/భావోద్వేగం), 6 (శుక్రుడు/వివాహం), మరియు 8 (శని/స్థిరత్వం) అధిక-డ్రైవ్ D1/D5 స్థానికులకు కుటుంబ జీవితాన్ని యాంకర్ చేస్తాయి.',
+            "bn": 'Numbers 2 (Moon/emotion), 6 (Venus/marriage), and 8 (Saturn/stability) anchor family life for high-drive D1/D5 natives.',
+            "ml": 'Numbers 2 (Moon/emotion), 6 (Venus/marriage), and 8 (Saturn/stability) anchor family life for high-drive D1/D5 natives.',
+            "pa": 'Numbers 2 (Moon/emotion), 6 (Venus/marriage), and 8 (Saturn/stability) anchor family life for high-drive D1/D5 natives.'
 
 
 
@@ -10939,7 +11609,12 @@ def compile_matchmaking_report(
             "gu": "અસ્વીકૃતિ જોખમ: 2, 6, 8 વગર D1/D5 જાતકોને વૈવાહિક સ્થિરતા અને ભાવનાત્મક જોડાણમાં ગંભીર મુશ્કેલી આવે છે." if r5_hits else "સુરક્ષિત: કુંડળીમાં ભાવનાત્મક અને પારિવારિક સ્થિરતાનો આધાર હાજર છે.",
 
             "kn": ('ನಿರಾಕರಣೆ ಅಪಾಯ: 2, 6, ಅಥವಾ 8 ಇಲ್ಲದೆ, D1/D5 ಸ್ಥಳೀಯರು ಭಾವನಾತ್ಮಕ ಬಂಧ ಮತ್ತು ವೈವಾಹಿಕ ಸ್ಥಿರತೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಹೆಣಗಾಡುತ್ತಾರೆ.' if r5_hits else 'ಸುರಕ್ಷಿತ: ಭಾವನಾತ್ಮಕ, ಶುಕ್ರ, ಅಥವಾ ಶನಿಗ್ರಹವು ವೈವಾಹಿಕ ಸ್ಥಿರತೆಯನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.'),
-            "mr": ('नाकारण्याचा धोका: 2, 6 किंवा 8 शिवाय, D1/D5 मूळ रहिवासी वैवाहिक जीवनात भावनिक बंधन आणि घरगुती स्थिरता टिकवून ठेवण्यासाठी संघर्ष करतात.' if r5_hits else 'सुरक्षित: भावनिक, शुक्र किंवा शनि ग्राउंडिंग उपस्थित आहे, वैवाहिक स्थिरतेचे रक्षण करते.')
+            "mr": ('नाकारण्याचा धोका: 2, 6 किंवा 8 शिवाय, D1/D5 मूळ रहिवासी वैवाहिक जीवनात भावनिक बंधन आणि घरगुती स्थिरता टिकवून ठेवण्यासाठी संघर्ष करतात.' if r5_hits else 'सुरक्षित: भावनिक, शुक्र किंवा शनि ग्राउंडिंग उपस्थित आहे, वैवाहिक स्थिरतेचे रक्षण करते.'),
+            "ta": ('நிராகரிப்பு ஆபத்து: 2, 6, அல்லது 8 இல்லாமல், D1/D5 பூர்வீகவாசிகள் உணர்ச்சிப் பிணைப்பு மற்றும் திருமணத்தில் குடும்ப ஸ்திரத்தன்மையைத் தக்கவைக்க போராடுகிறார்கள்.' if r5_hits else 'பாதுகாப்பானது: உணர்ச்சி, சுக்கிரன் அல்லது சனி கிரக நிலை உள்ளது, இது திருமண ஸ்திரத்தன்மையைப் பாதுகாக்கிறது.'),
+            "te": ('తిరస్కరణ ప్రమాదం: 2, 6, లేదా 8 లేకుండా, D1/D5 స్థానికులు భావోద్వేగ బంధాన్ని మరియు వివాహంలో గృహ స్థిరత్వాన్ని కొనసాగించడానికి కష్టపడతారు.' if r5_hits else 'సురక్షితమైనది: వైవాహిక స్థిరత్వాన్ని కాపాడే భావోద్వేగ, శుక్ర లేదా శని గ్రహం ఉంది.'),
+            "bn": ('REJECTION RISK: Without 2, 6, or 8, D1/D5 natives struggle to sustain emotional bonding and domestic stability in marriage.' if r5_hits else 'নিরাপদ: সংবেদনশীল, ভেনুসিয়ান বা স্যাটার্নিয়ান গ্রাউন্ডিং বিদ্যমান, বৈবাহিক স্থিতিশীলতা রক্ষা করে।'),
+            "ml": ('REJECTION RISK: Without 2, 6, or 8, D1/D5 natives struggle to sustain emotional bonding and domestic stability in marriage.' if r5_hits else 'Safe: Emotional, Venusian, or Saturnian grounding is present, protecting marital stability.'),
+            "pa": ('REJECTION RISK: Without 2, 6, or 8, D1/D5 natives struggle to sustain emotional bonding and domestic stability in marriage.' if r5_hits else 'Safe: Emotional, Venusian, or Saturnian grounding is present, protecting marital stability.')
 
 
 
@@ -10990,7 +11665,12 @@ def compile_matchmaking_report(
                 "gu": f"{label}: અસ્વીકૃત ({', '.join(bad)})",
 
                 "kn": f"{label} : ತಿರಸ್ಕರಿಸಲಾಗಿದೆ ( {', '.join(bad)} )",
-                "mr": f"{label} : नाकारले ( {', '.join(bad)} )"
+                "mr": f"{label} : नाकारले ( {', '.join(bad)} )",
+                "ta": f"{label} : நிராகரிக்கப்பட்டது ( {', '.join(bad)} )",
+                "te": f"{label} : తిరస్కరించబడింది ( {', '.join(bad)} )",
+                "bn": f"{label} : REJECTED ( {', '.join(bad)} )",
+                "ml": f"{label} : REJECTED ( {', '.join(bad)} )",
+                "pa": f"{label} : REJECTED ( {', '.join(bad)} )"
 
 
 
@@ -11013,7 +11693,12 @@ def compile_matchmaking_report(
             "gu": f"{label}: સુરક્ષિત (કોઈ 3x પુનરાવર્તન નથી)",
 
             "kn": f"{label} : ಸುರಕ್ಷಿತ (ಯಾವುದೇ 3x 2/3/4/7)",
-            "mr": f"{label} : सुरक्षित (3x 2/3/4/7 नाही)"
+            "mr": f"{label} : सुरक्षित (3x 2/3/4/7 नाही)",
+            "ta": f"{label} : பாதுகாப்பானது (3x 2/3/4/7 இல்லை)",
+            "te": f"{label} : సురక్షితమైనది (నో 3x 2/3/4/7)",
+            "bn": f"{label} : Safe (no 3x 2/3/4/7)",
+            "ml": f"{label} : Safe (no 3x 2/3/4/7)",
+            "pa": f"{label} : Safe (no 3x 2/3/4/7)"
 
 
 
@@ -11068,7 +11753,12 @@ def compile_matchmaking_report(
             "gu": "અતિશય પુનરાવર્તન (222, 333, 444, 777) ધરાવતી કુંડળી અસ્વીકાર્ય",
 
             "kn": 'ತೀವ್ರ ಪುನರಾವರ್ತನೆಗಳನ್ನು ಹೊಂದಿರುವ ಗ್ರಿಡ್\u200cಗಳನ್ನು ತಿರಸ್ಕರಿಸಿ (222, 333, 444, 777)',
-            "mr": 'अत्यंत पुनरावृत्ती असलेले ग्रिड नाकारा (222, 333, 444, 777)'
+            "mr": 'अत्यंत पुनरावृत्ती असलेले ग्रिड नाकारा (222, 333, 444, 777)',
+            "ta": 'தீவிர மறுநிகழ்வுகளைக் கொண்ட கட்டங்களை நிராகரி (222, 333, 444, 777)',
+            "te": 'విపరీతమైన పునరావృత్తులు (222, 333, 444, 777) ఉన్న గ్రిడ్\u200cలను తిరస్కరించండి',
+            "bn": 'Reject grids containing extreme repetitions (222, 333, 444, 777)',
+            "ml": 'Reject grids containing extreme repetitions (222, 333, 444, 777)',
+            "pa": 'Reject grids containing extreme repetitions (222, 333, 444, 777)'
 
 
 
@@ -11095,7 +11785,12 @@ def compile_matchmaking_report(
             "gu": "ત્રણ વખત પુનરાવર્તન ગ્રહ દોષ વધારે છે: 222 (અતિ ચિંતા), 333 (હઠ), 444 (અચાનક ઉતાર-ચઢાવ), 777 (અલગાવ).",
 
             "kn": 'ಟ್ರಿಪಲ್ ಪುನರಾವರ್ತನೆಗಳು ಗ್ರಹಗಳ ಅಸಮತೋಲನವನ್ನು ವರ್ಧಿಸುತ್ತವೆ: 222 (ತೀವ್ರ ಆತಂಕ), 333 (ಡಾಗ್ಮಾ/ಅಹಂ), 444 (ಹಠಾತ್ ವಿಪ್ಲವಗಳು), 777 (ಬೇರ್ಪಡುವಿಕೆ).',
-            "mr": 'तिहेरी पुनरावृत्ती ग्रहांचे असंतुलन वाढवतात: 222 (अत्यंत चिंता), 333 (विश्वास/अहंकार), 444 (अचानक उलथापालथ), 777 (अलिप्तता).'
+            "mr": 'तिहेरी पुनरावृत्ती ग्रहांचे असंतुलन वाढवतात: 222 (अत्यंत चिंता), 333 (विश्वास/अहंकार), 444 (अचानक उलथापालथ), 777 (अलिप्तता).',
+            "ta": 'மூன்று முறை மீண்டும் மீண்டும் செய்வது கிரக சமநிலையின்மையை அதிகரிக்கிறது: 222 (அதிக கவலை), 333 (கோபம்/ஈகோ), 444 (திடீர் எழுச்சிகள்), 777 (பற்றற்ற தன்மை).',
+            "te": 'ట్రిపుల్ పునరావృత్తులు గ్రహ అసమతుల్యతను పెంచుతాయి: 222 (తీవ్రమైన ఆందోళన), 333 (సిద్ధాంతము/అహం), 444 (ఆకస్మిక తిరుగుబాట్లు), 777 (నిర్లిప్తత).',
+            "bn": 'Triple repetitions amplify planetary imbalance: 222 (extreme anxiety), 333 (dogma/ego), 444 (sudden upheavals), 777 (detachment).',
+            "ml": 'Triple repetitions amplify planetary imbalance: 222 (extreme anxiety), 333 (dogma/ego), 444 (sudden upheavals), 777 (detachment).',
+            "pa": 'Triple repetitions amplify planetary imbalance: 222 (extreme anxiety), 333 (dogma/ego), 444 (sudden upheavals), 777 (detachment).'
 
 
 
@@ -11118,7 +11813,12 @@ def compile_matchmaking_report(
             "gu": "અસ્વીકૃતિ જોખમ: અતિશય પુનરાવર્તનથી વૈવાહિક જીવનમાં તીવ્ર તણાવ, અલગાવ કે અચાનક સંકટ આવી શકે છે." if r6_hits else "સુરક્ષિત: બંનેમાંથી કોઈ કુંડળીમાં 3x ગ્રહ અસંતુલન નથી.",
 
             "kn": ('ನಿರಾಕರಣೆ ಅಪಾಯ: ತೀವ್ರವಾದ ಪುನರಾವರ್ತನೆಯು ತೀವ್ರವಾದ ಭಾವನಾತ್ಮಕ ಪ್ರಕ್ಷುಬ್ಧತೆ, ಬೇರ್ಪಡುವಿಕೆ ಅಥವಾ ಹಠಾತ್ ವೈವಾಹಿಕ ಬಿಕ್ಕಟ್ಟುಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ ಹೊರತು ಬಲವಾದ ಪಾಲುದಾರ ಬೆಂಬಲ ಮತ್ತು ಪರಿಹಾರಗಳಿಂದ ತಟಸ್ಥಗೊಳಿಸದ ಹೊರತು.' if r6_hits else 'ಸುರಕ್ಷಿತ: ಯಾವುದೇ ಗ್ರಿಡ್ ತೀವ್ರ 3x ಗ್ರಹಗಳ ಅಸಮತೋಲನವನ್ನು ಹೊಂದಿರುವುದಿಲ್ಲ.'),
-            "mr": ('नाकारण्याचा धोका: अत्यंत पुनरावृत्ती तीव्र भावनिक अशांतता, अलिप्तता किंवा अचानक वैवाहिक संकट निर्माण करते जोपर्यंत मजबूत भागीदार समर्थन आणि उपायांद्वारे तटस्थ होत नाही.' if r6_hits else 'सुरक्षित: कोणत्याही ग्रिडमध्ये अत्यंत 3x ग्रहांचे असंतुलन नाही.')
+            "mr": ('नाकारण्याचा धोका: अत्यंत पुनरावृत्ती तीव्र भावनिक अशांतता, अलिप्तता किंवा अचानक वैवाहिक संकट निर्माण करते जोपर्यंत मजबूत भागीदार समर्थन आणि उपायांद्वारे तटस्थ होत नाही.' if r6_hits else 'सुरक्षित: कोणत्याही ग्रिडमध्ये अत्यंत 3x ग्रहांचे असंतुलन नाही.'),
+            "ta": ('நிராகரிப்பு ஆபத்து: வலுவான கூட்டாளியின் ஆதரவு மற்றும் தீர்வுகள் மூலம் நடுநிலைப்படுத்தப்படாவிட்டால், தீவிரமான மறுபரிசீலனை தீவிர உணர்ச்சிக் கொந்தளிப்பு, பற்றின்மை அல்லது திடீர் திருமண நெருக்கடிகளை உருவாக்குகிறது.' if r6_hits else 'பாதுகாப்பானது: எந்த கட்டமும் தீவிர 3x கிரக ஏற்றத்தாழ்வைக் கொண்டிருக்கவில்லை.'),
+            "te": ('తిరస్కరణ ప్రమాదం: బలమైన భాగస్వామి మద్దతు మరియు నివారణల ద్వారా తటస్థీకరించబడకపోతే తీవ్రమైన పునరావృతం తీవ్రమైన భావోద్వేగ అల్లకల్లోలం, నిర్లిప్తత లేదా ఆకస్మిక వైవాహిక సంక్షోభాలను సృష్టిస్తుంది.' if r6_hits else 'సురక్షితం: ఏ గ్రిడ్ కూడా తీవ్రమైన 3x గ్రహ అసమతుల్యతను కలిగి ఉండదు.'),
+            "bn": ('REJECTION RISK: Extreme repetition creates intense emotional turbulence, detachment, or sudden marital crises unless neutralized by strong partner support and remedies.' if r6_hits else 'Safe: Neither grid carries extreme 3x planetary imbalance.'),
+            "ml": ('REJECTION RISK: Extreme repetition creates intense emotional turbulence, detachment, or sudden marital crises unless neutralized by strong partner support and remedies.' if r6_hits else 'Safe: Neither grid carries extreme 3x planetary imbalance.'),
+            "pa": ('REJECTION RISK: Extreme repetition creates intense emotional turbulence, detachment, or sudden marital crises unless neutralized by strong partner support and remedies.' if r6_hits else 'Safe: Neither grid carries extreme 3x planetary imbalance.')
 
 
 
@@ -11205,7 +11905,12 @@ def compile_matchmaking_report(
             "gu": "ભાગ્યાંક 4 કે 8 ધરાવતી વ્યક્તિએ 30 વર્ષની ઉંમર પછી લગ્ન કરવા જોઈએ",
 
             "kn": 'D4 ಅಥವಾ D8 ಇರುವವರು 30 ವರ್ಷದ ನಂತರ ಮದುವೆಯಾಗಬೇಕು',
-            "mr": 'D4 किंवा D8 असलेल्या लोकांनी वयाच्या 30 नंतर लग्न केले पाहिजे'
+            "mr": 'D4 किंवा D8 असलेल्या लोकांनी वयाच्या 30 नंतर लग्न केले पाहिजे',
+            "ta": 'D4 அல்லது D8 உள்ளவர்கள் 30 வயதிற்குப் பிறகு திருமணம் செய்து கொள்ள வேண்டும்',
+            "te": 'D4 లేదా D8 ఉన్నవారు 30 ఏళ్ల తర్వాత వివాహం చేసుకోవాలి',
+            "bn": 'People with D4 or D8 should marry after age 30',
+            "ml": 'People with D4 or D8 should marry after age 30',
+            "pa": 'People with D4 or D8 should marry after age 30'
 
 
 
@@ -11232,7 +11937,12 @@ def compile_matchmaking_report(
             "gu": "ભાગ્યાંક 4 (રાહુ) અને 8 (શનિ) 30 વર્ષની ઉંમર સુધી જીવનના અનુભવો અને કારકિર્દી બાદ પરિપક્વ થાય છે.",
 
             "kn": 'ಡೆಸ್ಟಿನಿ 4 (ರಾಹು) ಮತ್ತು ಡೆಸ್ಟಿನಿ 8 (ಶನಿ) 30 ವರ್ಷಕ್ಕಿಂತ ಮೊದಲು ಜೀವನ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು ವೃತ್ತಿಜೀವನದ ಮೂಲಕ ನಿಧಾನವಾಗಿ ಪ್ರಬುದ್ಧವಾಗುತ್ತದೆ.',
-            "mr": 'डेस्टिनी 4 (राहू) आणि डेस्टिनी 8 (शनि) वयाच्या 30 वर्षापूर्वी आयुष्याच्या चाचण्या आणि करिअरच्या उभारणीतून हळूहळू परिपक्व होतात.'
+            "mr": 'डेस्टिनी 4 (राहू) आणि डेस्टिनी 8 (शनि) वयाच्या 30 वर्षापूर्वी आयुष्याच्या चाचण्या आणि करिअरच्या उभारणीतून हळूहळू परिपक्व होतात.',
+            "ta": 'விதி 4 (ராகு) மற்றும் விதி 8 (சனி) 30 வயதிற்கு முன்பே வாழ்க்கை சோதனைகள் மற்றும் தொழில் வளர்ச்சியின் மூலம் மெதுவாக முதிர்ச்சியடைகிறது.',
+            "te": 'Destiny 4 (Rahu) and Destiny 8 (Saturn) mature slowly through life tests and career building before age 30.',
+            "bn": 'Destiny 4 (Rahu) and Destiny 8 (Saturn) mature slowly through life tests and career building before age 30.',
+            "ml": 'Destiny 4 (Rahu) and Destiny 8 (Saturn) mature slowly through life tests and career building before age 30.',
+            "pa": 'Destiny 4 (Rahu) and Destiny 8 (Saturn) mature slowly through life tests and career building before age 30.'
 
 
 
@@ -11255,7 +11965,12 @@ def compile_matchmaking_report(
             "gu": "સાવચેતી: 30 પહેલા લગ્ન કરવાથી કારકિર્દી અને ધીરજની કસોટી થઈ શકે છે; પરિપક્વ સમજણ જરૂરી છે." if r7_hits else "સુરક્ષિત: બંને સાથી પોતાના ભાગ્યાંકની ઉંમર-પરિपક્વતાને અનુરૂપ છે.",
 
             "kn": ('ಎಚ್ಚರಿಕೆ: D4/D8 ಗಾಗಿ 30 ರ ಮೊದಲು ಮದುವೆಯು ವೃತ್ತಿ ಗೊಂದಲ ಮತ್ತು ಅಸಹನೆಯನ್ನು ತರಬಹುದು; ಪ್ರಜ್ಞಾಪೂರ್ವಕ ಪ್ರಬುದ್ಧತೆಯನ್ನು ಸೂಚಿಸಲಾಗುತ್ತದೆ.' if r7_hits else 'ಸುರಕ್ಷಿತ: ಇಬ್ಬರೂ ಪಾಲುದಾರರು ತಮ್ಮ ಡೆಸ್ಟಿನಿ ಸಂಖ್ಯೆಗಳಿಗಾಗಿ ವೈದಿಕ ವಯಸ್ಸು-ಪಕ್ವತೆಯ ಮಾರ್ಗಸೂಚಿಯನ್ನು ಪೂರೈಸುತ್ತಾರೆ.'),
-            "mr": ('खबरदारी: D4/D8 साठी 30 च्या आधी लवकर लग्न केल्यास करिअरमध्ये व्यत्यय आणि अधीरता येऊ शकते; जाणीवपूर्वक परिपक्वतेचा सल्ला दिला जातो.' if r7_hits else 'सुरक्षित: दोन्ही भागीदार त्यांच्या डेस्टिनी नंबरसाठी वैदिक वय-परिपक्वता मार्गदर्शक तत्त्वे पूर्ण करतात.')
+            "mr": ('खबरदारी: D4/D8 साठी 30 च्या आधी लवकर लग्न केल्यास करिअरमध्ये व्यत्यय आणि अधीरता येऊ शकते; जाणीवपूर्वक परिपक्वतेचा सल्ला दिला जातो.' if r7_hits else 'सुरक्षित: दोन्ही भागीदार त्यांच्या डेस्टिनी नंबरसाठी वैदिक वय-परिपक्वता मार्गदर्शक तत्त्वे पूर्ण करतात.'),
+            "ta": ('எச்சரிக்கை: D4/D8 க்கு 30 வயதுக்கு முன் திருமணம் செய்வது தொழில் கவனச்சிதறல்களையும் பொறுமையின்மையையும் ஏற்படுத்தும்; உணர்வு முதிர்ச்சி அறிவுறுத்தப்படுகிறது.' if r7_hits else 'பாதுகாப்பானது: இரு கூட்டாளிகளும் தங்கள் விதி எண்களுக்கான வேத வயது முதிர்வு வழிகாட்டியை சந்திக்கின்றனர்.'),
+            "te": ('CAUTION: Early marriage before 30 for D4/D8 can bring career distractions and impatience; conscious maturity is advised.' if r7_hits else 'సురక్షితం: ఇద్దరు భాగస్వాములు వారి డెస్టినీ నంబర్\u200cల కోసం వేద వయస్సు-పరిపక్వత మార్గదర్శకానికి అనుగుణంగా ఉంటారు.'),
+            "bn": ('CAUTION: Early marriage before 30 for D4/D8 can bring career distractions and impatience; conscious maturity is advised.' if r7_hits else 'Safe: Both partners meet the Vedic age-maturity guideline for their Destiny Numbers.'),
+            "ml": ('CAUTION: Early marriage before 30 for D4/D8 can bring career distractions and impatience; conscious maturity is advised.' if r7_hits else 'Safe: Both partners meet the Vedic age-maturity guideline for their Destiny Numbers.'),
+            "pa": ('CAUTION: Early marriage before 30 for D4/D8 can bring career distractions and impatience; conscious maturity is advised.' if r7_hits else 'Safe: Both partners meet the Vedic age-maturity guideline for their Destiny Numbers.')
 
 
 
@@ -11342,7 +12057,12 @@ def compile_matchmaking_report(
             "gu": "ભાગ્યાંક 6 ને કુંડળીમાં શુભ 2, 4, 8 અથવા 9 નો મજબૂત ટેકો જરૂરી છે",
 
             "kn": 'D6 ಗೆ ಗ್ರಿಡ್\u200cನಲ್ಲಿ ಬಲವಾದ ಬೆಂಬಲದ ಅಗತ್ಯವಿದೆ (ಉತ್ತಮ 2, 4, 8, ಅಥವಾ 9)',
-            "mr": 'D6 ला ग्रीडमध्ये मजबूत समर्थन आवश्यक आहे (चांगले 2, 4, 8, किंवा 9)'
+            "mr": 'D6 ला ग्रीडमध्ये मजबूत समर्थन आवश्यक आहे (चांगले 2, 4, 8, किंवा 9)',
+            "ta": 'D6 க்கு கட்டத்தில் வலுவான ஆதரவு தேவை (நல்ல 2, 4, 8, அல்லது 9)',
+            "te": 'D6కి గ్రిడ్\u200cలో బలమైన మద్దతు అవసరం (మంచి 2, 4, 8, లేదా 9)',
+            "bn": 'D6 requires strong support in the grid (good 2, 4, 8, or 9)',
+            "ml": 'D6 requires strong support in the grid (good 2, 4, 8, or 9)',
+            "pa": 'D6 requires strong support in the grid (good 2, 4, 8, or 9)'
 
 
 
@@ -11369,7 +12089,12 @@ def compile_matchmaking_report(
             "gu": "ભાગ્યાંક 6 (શુક્ર) સુખ-સુવિધા અને દાંપત્યનો કારક છે, જેને સંતુલિત રાખવા 2, 4, 8 કે 9 નો આધાર જરૂરી છે.",
 
             "kn": 'ಡೆಸ್ಟಿನಿ 6 (ಶುಕ್ರ) ಐಷಾರಾಮಿ, ಪ್ರಣಯ ಮತ್ತು ಕುಟುಂಬದ ಸೌಕರ್ಯವನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ, ಇದು ಸಮತೋಲಿತವಾಗಿರಲು 2, 4, 8, ಅಥವಾ 9 ರಿಂದ ಗ್ರೌಂಡಿಂಗ್ ಅಗತ್ಯವಿರುತ್ತದೆ.',
-            "mr": 'डेस्टिनी 6 (शुक्र) लक्झरी, रोमान्स आणि कौटुंबिक सोईवर नियंत्रण ठेवते, ज्याला संतुलित राहण्यासाठी 2, 4, 8 किंवा 9 पासून ग्राउंडिंग आवश्यक आहे.'
+            "mr": 'डेस्टिनी 6 (शुक्र) लक्झरी, रोमान्स आणि कौटुंबिक सोईवर नियंत्रण ठेवते, ज्याला संतुलित राहण्यासाठी 2, 4, 8 किंवा 9 पासून ग्राउंडिंग आवश्यक आहे.',
+            "ta": 'விதி 6 (வீனஸ்) ஆடம்பரம், காதல் மற்றும் குடும்ப வசதியை நிர்வகிக்கிறது, இது சமநிலையில் இருக்க 2, 4, 8 அல்லது 9 இல் இருந்து அடிப்படை தேவை.',
+            "te": 'డెస్టినీ 6 (శుక్రుడు) లగ్జరీ, రొమాన్స్ మరియు కుటుంబ సౌకర్యాన్ని నియంత్రిస్తుంది, ఇది సమతుల్యంగా ఉండటానికి 2, 4, 8 లేదా 9 నుండి గ్రౌండింగ్ అవసరం.',
+            "bn": 'Destiny 6 (Venus) governs luxury, romance, and family comfort, which requires grounding from 2, 4, 8, or 9 to stay balanced.',
+            "ml": 'Destiny 6 (Venus) governs luxury, romance, and family comfort, which requires grounding from 2, 4, 8, or 9 to stay balanced.',
+            "pa": 'Destiny 6 (Venus) governs luxury, romance, and family comfort, which requires grounding from 2, 4, 8, or 9 to stay balanced.'
 
 
 
@@ -11392,7 +12117,12 @@ def compile_matchmaking_report(
             "gu": "સાવચેતી: સહાયક અંકો વગર અવાસ્તવિક અપેક્ષાઓ કે વધુ ખર્ચની વૃત્તિ થઈ શકે છે." if r8_hits else "સુરક્ષિત: ભાગ્યાંક 6 માટે જરૂરી સહયોગ હાજર છે.",
 
             "kn": ('ಎಚ್ಚರಿಕೆ: ಗ್ರೌಂಡಿಂಗ್ ಸಂಖ್ಯೆಗಳಿಲ್ಲದ D6 ಅವಾಸ್ತವಿಕ ನಿರೀಕ್ಷೆಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು ಅಥವಾ ಮದುವೆಯಲ್ಲಿ ಹಣಕಾಸಿನ ಅತಿಯಾದ ಖರ್ಚು ಮಾಡಬಹುದು.' if r8_hits else 'ಸುರಕ್ಷಿತ: D6 ಬೆಂಬಲದ ಅಗತ್ಯವನ್ನು ತೃಪ್ತಿಪಡಿಸಲಾಗಿದೆ, ದೇಶೀಯ ಸೌಕರ್ಯ ಮತ್ತು ಸಾಮರಸ್ಯವನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ.'),
-            "mr": ('सावधानता: ग्राउंडिंग नंबर नसलेल्या D6 मुळे विवाहात अवास्तव अपेक्षा किंवा आर्थिक जास्त खर्च होऊ शकतो.' if r8_hits else 'सुरक्षित: D6 समर्थनाची आवश्यकता समाधानी आहे, देशांतर्गत आराम आणि सुसंवाद समर्थन करते.')
+            "mr": ('सावधानता: ग्राउंडिंग नंबर नसलेल्या D6 मुळे विवाहात अवास्तव अपेक्षा किंवा आर्थिक जास्त खर्च होऊ शकतो.' if r8_hits else 'सुरक्षित: D6 समर्थनाची आवश्यकता समाधानी आहे, देशांतर्गत आराम आणि सुसंवाद समर्थन करते.'),
+            "ta": ('எச்சரிக்கை: அடிப்படை எண்கள் இல்லாத D6 திருமணத்தில் நம்பத்தகாத எதிர்பார்ப்புகள் அல்லது நிதிச் செலவுகளை ஏற்படுத்தலாம்.' if r8_hits else 'பாதுகாப்பானது: D6 ஆதரவு தேவை திருப்திகரமாக உள்ளது, இது உள்நாட்டு வசதி மற்றும் நல்லிணக்கத்தை ஆதரிக்கிறது.'),
+            "te": ('CAUTION: D6 without grounding numbers may cause unrealistic expectations or financial overspending in marriage.' if r8_hits else 'సురక్షితమైనది: D6 మద్దతు అవసరం సంతృప్తి చెందింది, గృహ సౌలభ్యం మరియు సామరస్యానికి మద్దతు ఇస్తుంది.'),
+            "bn": ('CAUTION: D6 without grounding numbers may cause unrealistic expectations or financial overspending in marriage.' if r8_hits else 'Safe: D6 support requirement is satisfied, supporting domestic comfort and harmony.'),
+            "ml": ('CAUTION: D6 without grounding numbers may cause unrealistic expectations or financial overspending in marriage.' if r8_hits else 'Safe: D6 support requirement is satisfied, supporting domestic comfort and harmony.'),
+            "pa": ('CAUTION: D6 without grounding numbers may cause unrealistic expectations or financial overspending in marriage.' if r8_hits else 'Safe: D6 support requirement is satisfied, supporting domestic comfort and harmony.')
 
 
 
@@ -11540,7 +12270,7 @@ def compile_matchmaking_report(
 
 
 
-            "title": {"en": "Emotional Quotient", "hi": "भावनात्मक सामंजस्य (Emotional Quotient)", "gu": "ભાવનાત્મક સુમેળ (Emotional Quotient)", "kn": 'ಭಾವನಾತ್ಮಕ ಅಂಶ', "mr": 'भावनिक अंश'}[lang],
+            "title": {"en": "Emotional Quotient", "hi": "भावनात्मक सामंजस्य (Emotional Quotient)", "gu": "ભાવનાત્મક સુમેળ (Emotional Quotient)", "kn": 'ಭಾವನಾತ್ಮಕ ಅಂಶ', "mr": 'भावनिक अंश', "ta": 'உணர்ச்சிக் காரணி', "te": 'ఎమోషనల్ కోషెంట్', "bn": 'আবেগগত ভাগফল', "ml": 'Emotional Quotient', "pa": 'Emotional Quotient'}[lang],
 
 
 
@@ -11567,7 +12297,12 @@ def compile_matchmaking_report(
                 "gu": f"બંને લાગણીઓ કેવી રીતે વ્યક્ત કરે છે અને તણાવ કેવી રીતે સંભાળે છે. બંનેમાં +2 ના ગુણ — હાજર: {_presence_label(p1_b, p1_g)}.",
 
                 "kn": f"ಪ್ರತಿಯೊಬ್ಬರೂ ಹೇಗೆ ಭಾವನೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸುತ್ತಾರೆ, ಸಂಘರ್ಷವನ್ನು ನಿಭಾಯಿಸುತ್ತಾರೆ ಮತ್ತು ದಿನದಿಂದ ದಿನಕ್ಕೆ ಸ್ಥಿರವಾಗಿರುತ್ತಾರೆ. ಎರಡೂ ಗ್ರಿಡ್‌ಗಳಲ್ಲಿ +2 ಗಾಗಿ ಪಾಯಿಂಟ್‌ಗಳು — ಇದರಲ್ಲಿ ಇರುತ್ತವೆ: {_presence_label(p1_b, p1_g)} .",
-                "mr": f"प्रत्येकजण भावना कशा प्रकारे व्यक्त करतो, संघर्ष हाताळतो आणि दिवसेंदिवस स्थिर राहतो. दोन्ही ग्रिडमध्ये +2 साठी गुण — यामध्ये उपस्थित आहेत: {_presence_label(p1_b, p1_g)} ."
+                "mr": f"प्रत्येकजण भावना कशा प्रकारे व्यक्त करतो, संघर्ष हाताळतो आणि दिवसेंदिवस स्थिर राहतो. दोन्ही ग्रिडमध्ये +2 साठी गुण — यामध्ये उपस्थित आहेत: {_presence_label(p1_b, p1_g)} .",
+                "ta": f"ஒவ்வொருவரும் எப்படி உணர்ச்சிகளை வெளிப்படுத்துகிறார்கள், மோதலைக் கையாளுகிறார்கள் மற்றும் நாளுக்கு நாள் நிலையாக இருக்கிறார்கள். இரண்டு கட்டங்களிலும் +2 க்கான புள்ளிகள் — உள்ளன: {_presence_label(p1_b, p1_g)} .",
+                "te": f"ప్రతి ఒక్కరు భావోద్వేగాలను ఎలా వ్యక్తపరుస్తారు, సంఘర్షణను నిర్వహిస్తారు మరియు రోజు రోజుకి స్థిరంగా ఉంటారు. రెండు గ్రిడ్‌లలో +2 కోసం పాయింట్‌లు — ఇందులో ఉన్నాయి: {_presence_label(p1_b, p1_g)} .",
+                "bn": f"How each expresses emotion, handles conflict and stays steady day to day. Points for +2 in both grids — present in: {_presence_label(p1_b, p1_g)} .",
+                "ml": f"How each expresses emotion, handles conflict and stays steady day to day. Points for +2 in both grids — present in: {_presence_label(p1_b, p1_g)} .",
+                "pa": f"How each expresses emotion, handles conflict and stays steady day to day. Points for +2 in both grids — present in: {_presence_label(p1_b, p1_g)} ."
 
 
 
@@ -11587,7 +12322,7 @@ def compile_matchmaking_report(
 
 
 
-            "title": {"en": "Practical Quotient", "hi": "व्यावहारिक तालमेल (Practical Quotient)", "gu": "વ્યવહારિક તાલમેલ (Practical Quotient)", "kn": 'ಪ್ರಾಯೋಗಿಕ ಅಂಶ', "mr": 'व्यावहारिक भागफल'}[lang],
+            "title": {"en": "Practical Quotient", "hi": "व्यावहारिक तालमेल (Practical Quotient)", "gu": "વ્યવહારિક તાલમેલ (Practical Quotient)", "kn": 'ಪ್ರಾಯೋಗಿಕ ಅಂಶ', "mr": 'व्यावहारिक भागफल', "ta": 'நடைமுறை அளவு', "te": 'ప్రాక్టికల్ కోషియంట్', "bn": 'Practical Quotient', "ml": 'Practical Quotient', "pa": 'Practical Quotient'}[lang],
 
 
 
@@ -11614,7 +12349,12 @@ def compile_matchmaking_report(
                 "gu": f"નિર્ણયશક્તિ, જવાબદારી અને લાંબા ગાળાનું આયોજન. +1, +3 કે +9 ના ગુણ — હાજર: {_presence_label(p2_b, p2_g)}.",
 
                 "kn": f"ನಿರ್ಧಾರ, ಜವಾಬ್ದಾರಿ ಮತ್ತು ದೀರ್ಘಾವಧಿಯ ಯೋಜನೆ. ಎರಡೂ ಗ್ರಿಡ್‌ಗಳಲ್ಲಿ +1, +3 ಅಥವಾ +9 ಗಾಗಿ ಪಾಯಿಂಟ್‌ಗಳು — ಇದರಲ್ಲಿ ಇರುತ್ತವೆ: {_presence_label(p2_b, p2_g)} .",
-                "mr": f"निर्णय घेणे, जबाबदारी आणि दीर्घकालीन नियोजन. दोन्ही ग्रिडमध्ये +1, +3 किंवा +9 साठी गुण — यामध्ये उपस्थित आहेत: {_presence_label(p2_b, p2_g)} ."
+                "mr": f"निर्णय घेणे, जबाबदारी आणि दीर्घकालीन नियोजन. दोन्ही ग्रिडमध्ये +1, +3 किंवा +9 साठी गुण — यामध्ये उपस्थित आहेत: {_presence_label(p2_b, p2_g)} .",
+                "ta": f"முடிவெடுத்தல், பொறுப்பு மற்றும் நீண்ட கால திட்டமிடல். இரண்டு கட்டங்களிலும் +1, +3 அல்லது +9க்கான புள்ளிகள் — இதில் உள்ளன: {_presence_label(p2_b, p2_g)} .",
+                "te": f"నిర్ణయం తీసుకోవడం, బాధ్యత మరియు దీర్ఘకాలిక ప్రణాళిక. రెండు గ్రిడ్‌లలో +1, +3 లేదా +9 కోసం పాయింట్‌లు — ఇందులో ఉన్నాయి: {_presence_label(p2_b, p2_g)} .",
+                "bn": f"Decision-making, responsibility and long-term planning. Points for +1, +3 or +9 in both grids — present in: {_presence_label(p2_b, p2_g)} .",
+                "ml": f"Decision-making, responsibility and long-term planning. Points for +1, +3 or +9 in both grids — present in: {_presence_label(p2_b, p2_g)} .",
+                "pa": f"Decision-making, responsibility and long-term planning. Points for +1, +3 or +9 in both grids — present in: {_presence_label(p2_b, p2_g)} ."
 
 
 
@@ -11634,7 +12374,7 @@ def compile_matchmaking_report(
 
 
 
-            "title": {"en": "Money Compatibility", "hi": "आर्थिक अनुकूलता (Money Compatibility)", "gu": "આર્થિક સુસંગતતા (Money Compatibility)", "kn": 'ಹಣದ ಹೊಂದಾಣಿಕೆ', "mr": 'पैशाची सुसंगतता'}[lang],
+            "title": {"en": "Money Compatibility", "hi": "आर्थिक अनुकूलता (Money Compatibility)", "gu": "આર્થિક સુસંગતતા (Money Compatibility)", "kn": 'ಹಣದ ಹೊಂದಾಣಿಕೆ', "mr": 'पैशाची सुसंगतता', "ta": 'பண இணக்கத்தன்மை', "te": 'డబ్బు అనుకూలత', "bn": 'Money Compatibility', "ml": 'Money Compatibility', "pa": 'Money Compatibility'}[lang],
 
 
 
@@ -11661,7 +12401,12 @@ def compile_matchmaking_report(
                 "gu": f"ખર્ચ, બચત, નાણાકીય શિસ્ત અને ધન પ્રત્યેની વિચારસરણી. +3, +5, +6 કે +8 ના ગુણ — હાજર: {_presence_label(p3_b, p3_g)}.",
 
                 "kn": f"ಖರ್ಚು, ಉಳಿತಾಯ, ಆರ್ಥಿಕ ಶಿಸ್ತು ಮತ್ತು ಹಣದ ಮನಸ್ಥಿತಿ. ಎರಡೂ ಗ್ರಿಡ್‌ಗಳಲ್ಲಿ +3, +5, +6 ಅಥವಾ +8 ಗಾಗಿ ಪಾಯಿಂಟ್‌ಗಳು — ಇಲ್ಲಿವೆ: {_presence_label(p3_b, p3_g)} .",
-                "mr": f"खर्च, बचत, आर्थिक शिस्त आणि पैशाची मानसिकता. दोन्ही ग्रिडमध्ये +3, +5, +6 किंवा +8 साठी गुण — यामध्ये उपस्थित आहेत: {_presence_label(p3_b, p3_g)} ."
+                "mr": f"खर्च, बचत, आर्थिक शिस्त आणि पैशाची मानसिकता. दोन्ही ग्रिडमध्ये +3, +5, +6 किंवा +8 साठी गुण — यामध्ये उपस्थित आहेत: {_presence_label(p3_b, p3_g)} .",
+                "ta": f"செலவு, சேமிப்பு, நிதி ஒழுக்கம் மற்றும் பண மனப்பான்மை. இரண்டு கட்டங்களிலும் +3, +5, +6 அல்லது +8க்கான புள்ளிகள் — இதில் உள்ளன: {_presence_label(p3_b, p3_g)} .",
+                "te": f"ఖర్చు, పొదుపు, ఆర్థిక క్రమశిక్షణ మరియు డబ్బు మనస్తత్వం. రెండు గ్రిడ్‌లలో +3, +5, +6 లేదా +8 కోసం పాయింట్‌లు — ఇందులో ఉన్నాయి: {_presence_label(p3_b, p3_g)} .",
+                "bn": f"Spending, saving, financial discipline and money mindset. Points for +3, +5, +6 or +8 in both grids — present in: {_presence_label(p3_b, p3_g)} .",
+                "ml": f"Spending, saving, financial discipline and money mindset. Points for +3, +5, +6 or +8 in both grids — present in: {_presence_label(p3_b, p3_g)} .",
+                "pa": f"Spending, saving, financial discipline and money mindset. Points for +3, +5, +6 or +8 in both grids — present in: {_presence_label(p3_b, p3_g)} ."
 
 
 
@@ -11681,7 +12426,7 @@ def compile_matchmaking_report(
 
 
 
-            "title": {"en": "Root & Destiny Matching", "hi": "मूलांक एवं भाग्यांक मिलान", "gu": "મૂળાંક અને ભાગ્યાંક મિલાન", "kn": 'ರೂಟ್ ಮತ್ತು ಡೆಸ್ಟಿನಿ ಹೊಂದಾಣಿಕೆ', "mr": 'रूट आणि डेस्टिनी मॅचिंग'}[lang],
+            "title": {"en": "Root & Destiny Matching", "hi": "मूलांक एवं भाग्यांक मिलान", "gu": "મૂળાંક અને ભાગ્યાંક મિલાન", "kn": 'ರೂಟ್ ಮತ್ತು ಡೆಸ್ಟಿನಿ ಹೊಂದಾಣಿಕೆ', "mr": 'रूट आणि डेस्टिनी मॅचिंग', "ta": 'ரூட் & டெஸ்டினி மேட்சிங்', "te": 'రూట్ & డెస్టినీ మ్యాచింగ్', "bn": 'রুট এবং ডেসটিনি ম্যাচিং', "ml": 'Root & Destiny Matching', "pa": 'Root & Destiny Matching'}[lang],
 
 
 
@@ -11708,7 +12453,12 @@ def compile_matchmaking_report(
                 "gu": f"મૂળાંક {b_bn} અને {g_bn} ({bn_pts}/10) તથા ભાગ્યાંક {b_dn} અને {g_dn} ({dn_pts}/10) — જીવનના હેતુઓનો તાલમેલ.",
 
                 "kn": f"ಮೂಲ ಸಂಖ್ಯೆಗಳು {b_bn} ಮತ್ತು {g_bn} {bn_desc} . ಡೆಸ್ಟಿನಿ ಸಂಖ್ಯೆಗಳು {b_dn} ಮತ್ತು {g_dn} {dn_desc} - ಅವರ ಜೀವನದ ಉದ್ದೇಶಗಳು ಎಷ್ಟು ಚೆನ್ನಾಗಿ ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತವೆ.",
-                "mr": f"मूलभूत संख्या {b_bn} आणि {g_bn} {bn_desc} . डेस्टिनी नंबर्स {b_dn} आणि {g_dn} {dn_desc} — त्यांचे जीवन उद्देश किती चांगले संरेखित करतात."
+                "mr": f"मूलभूत संख्या {b_bn} आणि {g_bn} {bn_desc} . डेस्टिनी नंबर्स {b_dn} आणि {g_dn} {dn_desc} — त्यांचे जीवन उद्देश किती चांगले संरेखित करतात.",
+                "ta": f"அடிப்படை எண்கள் {b_bn} மற்றும் {g_bn} {bn_desc} . விதி எண்கள் {b_dn} மற்றும் {g_dn} {dn_desc} — அவற்றின் வாழ்க்கை நோக்கங்கள் எவ்வளவு நன்றாகச் சீரமைக்கப்படுகின்றன.",
+                "te": f"ప్రాథమిక సంఖ్యలు {b_bn} మరియు {g_bn} {bn_desc} . డెస్టినీ నంబర్‌లు {b_dn} మరియు {g_dn} {dn_desc} — వారి జీవిత లక్ష్యాలు ఎంతవరకు సమలేఖనం అవుతాయి.",
+                "bn": f"Basic Numbers {b_bn} and {g_bn} {bn_desc} . Destiny Numbers {b_dn} and {g_dn} {dn_desc} — how well their life purposes align.",
+                "ml": f"Basic Numbers {b_bn} and {g_bn} {bn_desc} . Destiny Numbers {b_dn} and {g_dn} {dn_desc} — how well their life purposes align.",
+                "pa": f"Basic Numbers {b_bn} and {g_bn} {bn_desc} . Destiny Numbers {b_dn} and {g_dn} {dn_desc} — how well their life purposes align."
 
 
 
@@ -11728,7 +12478,7 @@ def compile_matchmaking_report(
 
 
 
-            "title": {"en": "Marriage-saving numbers", "hi": "विवाह-रक्षक अंक (+3, +7, +8)", "gu": "લગ્ન-રક્ષક અંકો (+3, +7, +8)", "kn": 'ಮದುವೆ ಉಳಿಸುವ ಸಂಖ್ಯೆಗಳು', "mr": 'विवाह-बचत संख्या'}[lang],
+            "title": {"en": "Marriage-saving numbers", "hi": "विवाह-रक्षक अंक (+3, +7, +8)", "gu": "લગ્ન-રક્ષક અંકો (+3, +7, +8)", "kn": 'ಮದುವೆ ಉಳಿಸುವ ಸಂಖ್ಯೆಗಳು', "mr": 'विवाह-बचत संख्या', "ta": 'திருமண சேமிப்பு எண்கள்', "te": 'వివాహ-పొదుపు సంఖ్యలు', "bn": 'Marriage-saving numbers', "ml": 'Marriage-saving numbers', "pa": 'Marriage-saving numbers'}[lang],
 
 
 
@@ -11803,7 +12553,12 @@ def compile_matchmaking_report(
                 ),
 
                 "kn": (f"ಗ್ರಿಡ್‌ನಲ್ಲಿ +3, +7 ಅಥವಾ +8 ಗಾಗಿ ಹೆಚ್ಚುವರಿ ಅಂಕಗಳು. ಕಂಡುಬಂದಿದೆ: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else 'ಗ್ರಿಡ್\u200cನಲ್ಲಿ +3, +7 ಅಥವಾ +8 ಗಾಗಿ ಹೆಚ್ಚುವರಿ ಅಂಕಗಳು. ಯಾವುದೂ ಕಂಡುಬಂದಿಲ್ಲ. +3 ಸಂವಹನ ಸಾಮರಸ್ಯ, +7 ಆಧ್ಯಾತ್ಮಿಕ ಬಂಧ, +8 ಶಿಸ್ತು ಮತ್ತು ದೀರ್ಘಾವಧಿಯ ಬದ್ಧತೆಯನ್ನು ತರುತ್ತದೆ.'),
-                "mr": (f"कोणत्याही ग्रिडमध्ये +3, +7 किंवा +8 साठी अतिरिक्त गुण. सापडले: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else 'कोणत्याही ग्रिडमध्ये +3, +7 किंवा +8 साठी अतिरिक्त गुण. काहीही सापडले नाही. +3 संवाद सुसंवाद, +7 आध्यात्मिक बंधन, +8 शिस्त आणि दीर्घकालीन वचनबद्धता आणते.')
+                "mr": (f"कोणत्याही ग्रिडमध्ये +3, +7 किंवा +8 साठी अतिरिक्त गुण. सापडले: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else 'कोणत्याही ग्रिडमध्ये +3, +7 किंवा +8 साठी अतिरिक्त गुण. काहीही सापडले नाही. +3 संवाद सुसंवाद, +7 आध्यात्मिक बंधन, +8 शिस्त आणि दीर्घकालीन वचनबद्धता आणते.'),
+                "ta": (f"+3, +7 அல்லது +8க்கான கூடுதல் புள்ளிகள் இரண்டு கட்டத்திலும். கண்டறியப்பட்டது: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else '+3, +7 அல்லது +8க்கான கூடுதல் புள்ளிகள் இரண்டு கட்டத்திலும். எதுவும் கிடைக்கவில்லை. +3 தகவல்தொடர்பு இணக்கம், +7 ஆன்மீகப் பிணைப்பு, +8 ஒழுக்கம் மற்றும் நீண்ட கால அர்ப்பணிப்பு ஆகியவற்றைக் கொண்டுவருகிறது.'),
+                "te": (f"గ్రిడ్‌లో +3, +7 లేదా +8 కోసం అదనపు పాయింట్‌లు. కనుగొనబడింది: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else 'గ్రిడ్\u200cలో +3, +7 లేదా +8 కోసం అదనపు పాయింట్\u200cలు. ఏదీ కనుగొనబడలేదు. +3 కమ్యూనికేషన్ సామరస్యాన్ని, +7 ఆధ్యాత్మిక బంధాన్ని, +8 క్రమశిక్షణ మరియు దీర్ఘకాలిక నిబద్ధతను తెస్తుంది.'),
+                "bn": (f"যেকোনো গ্রিডে +3, +7 বা +8-এর জন্য অতিরিক্ত পয়েন্ট। পাওয়া গেছে: {', '.join('+' + str(n) for n in ms_nums)} ।" if ms_nums else 'Extra points for +3, +7 or +8 in either grid. None found. +3 brings communication harmony, +7 spiritual bonding, +8 discipline and long-term commitment.'),
+                "ml": (f"Extra points for +3, +7 or +8 in either grid. Found: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else 'Extra points for +3, +7 or +8 in either grid. None found. +3 brings communication harmony, +7 spiritual bonding, +8 discipline and long-term commitment.'),
+                "pa": (f"Extra points for +3, +7 or +8 in either grid. Found: {', '.join('+' + str(n) for n in ms_nums)} ." if ms_nums else 'Extra points for +3, +7 or +8 in either grid. None found. +3 brings communication harmony, +7 spiritual bonding, +8 discipline and long-term commitment.')
 
 
 
@@ -13063,7 +13818,7 @@ def compile_business_partnership_report(
 
 
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
 
 
@@ -13103,39 +13858,39 @@ def compile_business_partnership_report(
 
 
 
-        1: {"en": "Visionary Leader & Managing Director", "hi": "मुख्य नेतृत्वकर्ता एवं प्रबंध निदेशक (MD)", "gu": "મુખ્ય નેતૃત્વકર્તા અને મેનેજિંગ ડિરેક્ટર (MD)", "kn": 'ದೂರದೃಷ್ಟಿಯ ನಾಯಕ ಮತ್ತು ವ್ಯವಸ್ಥಾಪಕ ನಿರ್ದೇಶಕ', "mr": 'दूरदर्शी नेते आणि व्यवस्थापकीय संचालक'},
+        1: {"en": "Visionary Leader & Managing Director", "hi": "मुख्य नेतृत्वकर्ता एवं प्रबंध निदेशक (MD)", "gu": "મુખ્ય નેતૃત્વકર્તા અને મેનેજિંગ ડિરેક્ટર (MD)", "kn": 'ದೂರದೃಷ್ಟಿಯ ನಾಯಕ ಮತ್ತು ವ್ಯವಸ್ಥಾಪಕ ನಿರ್ದೇಶಕ', "mr": 'दूरदर्शी नेते आणि व्यवस्थापकीय संचालक', "ta": 'தொலைநோக்கு தலைவர் & நிர்வாக இயக்குனர்', "te": 'విజనరీ లీడర్ & మేనేజింగ్ డైరెక్టర్', "bn": 'Visionary Leader & Managing Director', "ml": 'Visionary Leader & Managing Director', "pa": 'Visionary Leader & Managing Director'},
 
 
 
-        2: {"en": "Client Relations, Diplomacy & Creative Lead", "hi": "क्लाइंट संबंध, कूटनीति एवं रचनात्मक प्रमुख", "gu": "ક્લાયન્ટ સંબંધો, કૂટનીતિ અને ક્રિએટિવ વડા", "kn": 'ಗ್ರಾಹಕ ಸಂಬಂಧಗಳು, ರಾಜತಾಂತ್ರಿಕತೆ ಮತ್ತು ಸೃಜನಾತ್ಮಕ ನಾಯಕತ್ವ', "mr": 'क्लायंट रिलेशन, डिप्लोमसी आणि क्रिएटिव्ह लीड'},
+        2: {"en": "Client Relations, Diplomacy & Creative Lead", "hi": "क्लाइंट संबंध, कूटनीति एवं रचनात्मक प्रमुख", "gu": "ક્લાયન્ટ સંબંધો, કૂટનીતિ અને ક્રિએટિવ વડા", "kn": 'ಗ್ರಾಹಕ ಸಂಬಂಧಗಳು, ರಾಜತಾಂತ್ರಿಕತೆ ಮತ್ತು ಸೃಜನಾತ್ಮಕ ನಾಯಕತ್ವ', "mr": 'क्लायंट रिलेशन, डिप्लोमसी आणि क्रिएटिव्ह लीड', "ta": 'வாடிக்கையாளர் உறவுகள், இராஜதந்திரம் & கிரியேட்டிவ் முன்னணி', "te": 'క్లయింట్ సంబంధాలు, దౌత్యం & క్రియేటివ్ లీడ్', "bn": 'Client Relations, Diplomacy & Creative Lead', "ml": 'Client Relations, Diplomacy & Creative Lead', "pa": 'Client Relations, Diplomacy & Creative Lead'},
 
 
 
-        3: {"en": "Strategy, Expansion, Advisory & PR", "hi": "रणनीति, विस्तार, सलाह एवं जनसंपर्क (PR)", "gu": "વ્યૂહરચના, વિસ્તરણ, સલાહ અને જનસંપર્ક (PR)", "kn": 'ಕಾರ್ಯತಂತ್ರ, ವಿಸ್ತರಣೆ, ಸಲಹಾ & PR', "mr": 'धोरण, विस्तार, सल्लागार आणि जनसंपर्क'},
+        3: {"en": "Strategy, Expansion, Advisory & PR", "hi": "रणनीति, विस्तार, सलाह एवं जनसंपर्क (PR)", "gu": "વ્યૂહરચના, વિસ્તરણ, સલાહ અને જનસંપર્ક (PR)", "kn": 'ಕಾರ್ಯತಂತ್ರ, ವಿಸ್ತರಣೆ, ಸಲಹಾ & PR', "mr": 'धोरण, विस्तार, सल्लागार आणि जनसंपर्क', "ta": 'உத்தி, விரிவாக்கம், ஆலோசனை & PR', "te": 'వ్యూహం, విస్తరణ, సలహా & PR', "bn": 'কৌশল, সম্প্রসারণ, উপদেষ্টা এবং জনসংযোগ', "ml": 'Strategy, Expansion, Advisory & PR', "pa": 'Strategy, Expansion, Advisory & PR'},
 
 
 
-        4: {"en": "Systems, Tech Architecture & Execution", "hi": "सिस्टम, तकनीकी संरचना एवं निष्पादन", "gu": "સિસ્ટમ, ટેકનિકલ માળખું અને અમલીકરણ", "kn": 'ಸಿಸ್ಟಮ್ಸ್, ಟೆಕ್ ಆರ್ಕಿಟೆಕ್ಚರ್ & ಎಕ್ಸಿಕ್ಯೂಶನ್', "mr": 'प्रणाली, टेक आर्किटेक्चर आणि अंमलबजावणी'},
+        4: {"en": "Systems, Tech Architecture & Execution", "hi": "सिस्टम, तकनीकी संरचना एवं निष्पादन", "gu": "સિસ્ટમ, ટેકનિકલ માળખું અને અમલીકરણ", "kn": 'ಸಿಸ್ಟಮ್ಸ್, ಟೆಕ್ ಆರ್ಕಿಟೆಕ್ಚರ್ & ಎಕ್ಸಿಕ್ಯೂಶನ್', "mr": 'प्रणाली, टेक आर्किटेक्चर आणि अंमलबजावणी', "ta": 'அமைப்புகள், தொழில்நுட்ப கட்டமைப்பு & செயல்படுத்தல்', "te": 'సిస్టమ్స్, టెక్ ఆర్కిటెక్చర్ & ఎగ్జిక్యూషన్', "bn": 'Systems, Tech Architecture & Execution', "ml": 'Systems, Tech Architecture & Execution', "pa": 'Systems, Tech Architecture & Execution'},
 
 
 
-        5: {"en": "Commerce, Sales, Marketing & Cash Flow", "hi": "व्यापार, बिक्री, मार्केटिंग एवं नकदी प्रवाह", "gu": "વ્યાપાર, વેચાણ, માર્કેટિંગ અને રોકડ પ્રવાહ", "kn": 'ವಾಣಿಜ್ಯ, ಮಾರಾಟ, ಮಾರ್ಕೆಟಿಂಗ್ ಮತ್ತು ನಗದು ಹರಿವು', "mr": 'वाणिज्य, विक्री, विपणन आणि रोख प्रवाह'},
+        5: {"en": "Commerce, Sales, Marketing & Cash Flow", "hi": "व्यापार, बिक्री, मार्केटिंग एवं नकदी प्रवाह", "gu": "વ્યાપાર, વેચાણ, માર્કેટિંગ અને રોકડ પ્રવાહ", "kn": 'ವಾಣಿಜ್ಯ, ಮಾರಾಟ, ಮಾರ್ಕೆಟಿಂಗ್ ಮತ್ತು ನಗದು ಹರಿವು', "mr": 'वाणिज्य, विक्री, विपणन आणि रोख प्रवाह', "ta": 'வர்த்தகம், விற்பனை, சந்தைப்படுத்தல் & பணப்புழக்கம்', "te": 'వాణిజ్యం, అమ్మకాలు, మార్కెటింగ్ & నగదు ప్రవాహం', "bn": 'Commerce, Sales, Marketing & Cash Flow', "ml": 'Commerce, Sales, Marketing & Cash Flow', "pa": 'Commerce, Sales, Marketing & Cash Flow'},
 
 
 
-        6: {"en": "Brand Luxury, Finance & Customer Experience", "hi": "ब्रांड प्रतिष्ठा, वित्त एवं ग्राहक अनुभव", "gu": "બ્રાન્ડ પ્રતિષ્ઠા, નાણાં અને ગ્રાહક અનુભવ", "kn": 'ಬ್ರಾಂಡ್ ಐಷಾರಾಮಿ, ಹಣಕಾಸು ಮತ್ತು ಗ್ರಾಹಕರ ಅನುಭವ', "mr": 'ब्रँड लक्झरी, वित्त आणि ग्राहक अनुभव'},
+        6: {"en": "Brand Luxury, Finance & Customer Experience", "hi": "ब्रांड प्रतिष्ठा, वित्त एवं ग्राहक अनुभव", "gu": "બ્રાન્ડ પ્રતિષ્ઠા, નાણાં અને ગ્રાહક અનુભવ", "kn": 'ಬ್ರಾಂಡ್ ಐಷಾರಾಮಿ, ಹಣಕಾಸು ಮತ್ತು ಗ್ರಾಹಕರ ಅನುಭವ', "mr": 'ब्रँड लक्झरी, वित्त आणि ग्राहक अनुभव', "ta": 'பிராண்ட் சொகுசு, நிதி & வாடிக்கையாளர் அனுபவம்', "te": 'బ్రాండ్ లగ్జరీ, ఫైనాన్స్ & కస్టమర్ అనుభవం', "bn": 'Brand Luxury, Finance & Customer Experience', "ml": 'Brand Luxury, Finance & Customer Experience', "pa": 'Brand Luxury, Finance & Customer Experience'},
 
 
 
-        7: {"en": "Research, Analytics, Risk & Quality Audit", "hi": "शोध, विश्लेषण, जोखिम एवं गुणवत्ता जांच", "gu": "સંશોધન, વિશ્લેષણ, જોખમ અને ગુણવત્તા તપાસ", "kn": 'ಸಂಶೋಧನೆ, ವಿಶ್ಲೇಷಣೆ, ಅಪಾಯ ಮತ್ತು ಗುಣಮಟ್ಟದ ಆಡಿಟ್', "mr": 'संशोधन, विश्लेषण, जोखीम आणि गुणवत्ता ऑडिट'},
+        7: {"en": "Research, Analytics, Risk & Quality Audit", "hi": "शोध, विश्लेषण, जोखिम एवं गुणवत्ता जांच", "gu": "સંશોધન, વિશ્લેષણ, જોખમ અને ગુણવત્તા તપાસ", "kn": 'ಸಂಶೋಧನೆ, ವಿಶ್ಲೇಷಣೆ, ಅಪಾಯ ಮತ್ತು ಗುಣಮಟ್ಟದ ಆಡಿಟ್', "mr": 'संशोधन, विश्लेषण, जोखीम आणि गुणवत्ता ऑडिट', "ta": 'ஆராய்ச்சி, பகுப்பாய்வு, ஆபத்து & தர தணிக்கை', "te": 'రీసెర్చ్, అనలిటిక్స్, రిస్క్ & క్వాలిటీ ఆడిట్', "bn": 'Research, Analytics, Risk & Quality Audit', "ml": 'Research, Analytics, Risk & Quality Audit', "pa": 'Research, Analytics, Risk & Quality Audit'},
 
 
 
-        8: {"en": "Operations, Legal Compliance & Asset Scaling", "hi": "संचालन, कानूनी अनुपालन एवं संपत्ति निर्माण", "gu": "સંચાલન, કાયદાકીય વ્યવસ્થા અને મિલકત નિર્માણ", "kn": 'ಕಾರ್ಯಾಚರಣೆಗಳು, ಕಾನೂನು ಅನುಸರಣೆ ಮತ್ತು ಆಸ್ತಿ ಸ್ಕೇಲಿಂಗ್', "mr": 'ऑपरेशन्स, कायदेशीर अनुपालन आणि मालमत्ता स्केलिंग'},
+        8: {"en": "Operations, Legal Compliance & Asset Scaling", "hi": "संचालन, कानूनी अनुपालन एवं संपत्ति निर्माण", "gu": "સંચાલન, કાયદાકીય વ્યવસ્થા અને મિલકત નિર્માણ", "kn": 'ಕಾರ್ಯಾಚರಣೆಗಳು, ಕಾನೂನು ಅನುಸರಣೆ ಮತ್ತು ಆಸ್ತಿ ಸ್ಕೇಲಿಂಗ್', "mr": 'ऑपरेशन्स, कायदेशीर अनुपालन आणि मालमत्ता स्केलिंग', "ta": 'செயல்பாடுகள், சட்ட இணக்கம் & சொத்து அளவிடுதல்', "te": 'కార్యకలాపాలు, చట్టపరమైన వర్తింపు & ఆస్తి స్కేలింగ్', "bn": 'Operations, Legal Compliance & Asset Scaling', "ml": 'Operations, Legal Compliance & Asset Scaling', "pa": 'Operations, Legal Compliance & Asset Scaling'},
 
 
 
-        9: {"en": "High-Energy Execution, Territory & Crisis Lead", "hi": "ऊर्जावान निष्पादन, विस्तार एवं संकट प्रबंधन", "gu": "ઊર્જાવાન અમલીકરણ, વિસ્તરણ અને કટોકટી વ્યવસ્થાપન", "kn": 'ಹೈ-ಎನರ್ಜಿ ಎಕ್ಸಿಕ್ಯೂಶನ್, ಟೆರಿಟರಿ ಮತ್ತು ಕ್ರೈಸಿಸ್ ಲೀಡ್', "mr": 'उच्च-ऊर्जा अंमलबजावणी, प्रदेश आणि संकट आघाडी'},
+        9: {"en": "High-Energy Execution, Territory & Crisis Lead", "hi": "ऊर्जावान निष्पादन, विस्तार एवं संकट प्रबंधन", "gu": "ઊર્જાવાન અમલીકરણ, વિસ્તરણ અને કટોકટી વ્યવસ્થાપન", "kn": 'ಹೈ-ಎನರ್ಜಿ ಎಕ್ಸಿಕ್ಯೂಶನ್, ಟೆರಿಟರಿ ಮತ್ತು ಕ್ರೈಸಿಸ್ ಲೀಡ್', "mr": 'उच्च-ऊर्जा अंमलबजावणी, प्रदेश आणि संकट आघाडी', "ta": 'உயர் ஆற்றல் செயல்படுத்தல், பிரதேசம் & நெருக்கடி முன்னணி', "te": 'High-Energy Execution, Territory & Crisis Lead', "bn": 'High-Energy Execution, Territory & Crisis Lead', "ml": 'High-Energy Execution, Territory & Crisis Lead', "pa": 'High-Energy Execution, Territory & Crisis Lead'},
 
 
 
@@ -13166,7 +13921,12 @@ def compile_business_partnership_report(
             "gu": ("નેતૃત્વ, વહીવટ અને નવું સાહસ", "સ્ટાર્ટઅપ, કોર્પોરેટ કન્સલ્ટિંગ, વહીવટ, ઊર્જા/સોલાર, લીડરશિપ કોચિંગ"),
 
             "kn": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching"),
-            "mr": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching")
+            "mr": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching"),
+            "ta": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching"),
+            "te": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching"),
+            "bn": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching"),
+            "ml": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching"),
+            "pa": ("Leadership, Government & Venture Building", "Startups, Corporate Consulting, Administration, Solar/Energy, Executive Coaching")
 
 
 
@@ -13189,7 +13949,12 @@ def compile_business_partnership_report(
             "gu": ("હોસ્પિટાલિટી, આરોગ્ય અને ક્રિએટિવ મીડિયા", "આરોગ્ય સેવા, ડેરી/પીણાં, હોસ્પિટાલિટી, કાઉન્સેલિંગ, કન્ટેન્ટ અને ડિઝાઇન"),
 
             "kn": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design"),
-            "mr": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design")
+            "mr": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design"),
+            "ta": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design"),
+            "te": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design"),
+            "bn": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design"),
+            "ml": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design"),
+            "pa": ("Hospitality, Wellness & Creative Media", "Healthcare, Dairy/Beverages, Hospitality, Counseling, Content & Design")
 
 
 
@@ -13212,7 +13977,12 @@ def compile_business_partnership_report(
             "gu": ("શિક્ષણ, સલાહકાર અને જ્ઞાન આધારિત વ્યવસાય", "એડટેક, તાલીમ સંસ્થા, કાનૂની/ટેક્સ/નાણાકીય સલાહ, પ્રકાશન, જ્યોતિષ/વાસ્તુ સલાહ"),
 
             "kn": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting"),
-            "mr": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting")
+            "mr": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting"),
+            "ta": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting"),
+            "te": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting"),
+            "bn": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting"),
+            "ml": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting"),
+            "pa": ("Education, Advisory & Knowledge Brands", "EdTech, Training Academies, Legal/Tax/Financial Advisory, Publishing, Spiritual & Astro Consulting")
 
 
 
@@ -13235,7 +14005,12 @@ def compile_business_partnership_report(
             "gu": ("ટેકનોલોજી, એન્જિનિયરિંગ અને લોજિસ્ટિક્સ", "સોફ્ટવેર/IT, AI, સિવિલ/મિકેનિકલ એન્જિનિયરિંગ, સપ્લાય ચેઇન, ઉત્પાદન"),
 
             "kn": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing"),
-            "mr": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing")
+            "mr": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing"),
+            "ta": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing"),
+            "te": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing"),
+            "bn": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing"),
+            "ml": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing"),
+            "pa": ("Technology, Engineering & Logistics", "Software/IT, AI & Automation, Civil/Structural Engineering, Supply Chain, Manufacturing")
 
 
 
@@ -13258,7 +14033,12 @@ def compile_business_partnership_report(
             "gu": ("વ્યાપાર, ઈ-કોમર્સ, માર્કેટિંગ અને ફિનટેક", "આયાત-નિકાસ, હોલસેલ/રિટેલ વ્યાપાર, ડિજિટલ માર્કેટિંગ, ઈ-કોમર્સ, શેર/બ્રોકિંગ"),
 
             "kn": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking"),
-            "mr": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking")
+            "mr": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking"),
+            "ta": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking"),
+            "te": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking"),
+            "bn": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking"),
+            "ml": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking"),
+            "pa": ("Trading, E-Commerce, Marketing & FinTech", "Import-Export, Wholesale/Retail Trading, Digital Marketing, E-Commerce, Stock/Broking")
 
 
 
@@ -13281,7 +14061,12 @@ def compile_business_partnership_report(
             "gu": ("લક્ઝરી, ફેશન, ઇન્ટિરિયર અને લાઇફસ્ટાઇલ", "જ્વેલરી/ફેશન, ઇન્ટિરિયર ડિઝાઇન, બુટિક, રેસ્ટોરન્ટ, કોસ્મેટિક્સ અને લાઇફસ્ટાઇલ બ્રાન્ડ"),
 
             "kn": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands"),
-            "mr": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands")
+            "mr": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands"),
+            "ta": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands"),
+            "te": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands"),
+            "bn": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands"),
+            "ml": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands"),
+            "pa": ("Luxury, Fashion, Real Estate Interiors & FMCG", "Jewellery/Apparel, Interior Design, Boutiques, Fine Dining, Cosmetics & Lifestyle Brands")
 
 
 
@@ -13304,7 +14089,12 @@ def compile_business_partnership_report(
             "gu": ("સંશોધન, ડેટા એનાલિટિક્સ અને વિશિષ્ટ સલાહ", "AI/ML સંશોધન, સાયબર સુરક્ષા, ડેટા વિશ્લેષણ, હીલિંગ, આધ્યાत्मिक કેન્દ્ર"),
 
             "kn": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats"),
-            "mr": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats")
+            "mr": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats"),
+            "ta": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats"),
+            "te": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats"),
+            "bn": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats"),
+            "ml": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats"),
+            "pa": ("Research, Data Science, Niche Consulting & Healing", "AI/ML R&D, Cybersecurity, Deep Analytics, Holistic Healing, Spiritual Retreats")
 
 
 
@@ -13327,7 +14117,12 @@ def compile_business_partnership_report(
             "gu": ("રિયલ એસ્ટેટ, ઇન્ફ્રાસ્ટ્રક્ચર, ફાઇનાન્સ અને ઉદ્યોગ", "પ્રોપર્ટી ડેવલપમેન્ટ, બેંકિંગ/ફાઇનાન્સ, CA/ટેક્સ ફર્મ, બાંધકામ, મેટલ અને ઊર્જા"),
 
             "kn": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy"),
-            "mr": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy")
+            "mr": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy"),
+            "ta": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy"),
+            "te": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy"),
+            "bn": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy"),
+            "ml": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy"),
+            "pa": ("Real Estate, Infrastructure, Finance & Heavy Industry", "Property Development, Banking/NBFC, CA/Tax Firm, Construction, Metals & Energy")
 
 
 
@@ -13350,7 +14145,12 @@ def compile_business_partnership_report(
             "gu": ("તબીબી, ફાર્મા, રમતગમત અને જમીન સંબંધિત વ્યવસાય", "હેલ્થકેર/ક્લિનિક, ફાર્મા, ફિટનેસ/સ્પોર્ટ્સ, સુરક્ષા સેવા, જમીન/ખેતી સાહસ"),
 
             "kn": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures"),
-            "mr": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures")
+            "mr": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures"),
+            "ta": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures"),
+            "te": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures"),
+            "bn": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures"),
+            "ml": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures"),
+            "pa": ("Defence, Medical/Pharma, Sports & Land", "Healthcare/Clinics, Pharma, Gym/Sports, Security Services, Agricultural/Land Ventures")
 
 
 
@@ -13605,7 +14405,12 @@ def compile_business_partnership_report(
         "gu": f"{strongest['name']} નો વ્યાપારિક ચાર્ટ સૌથી મજબૂત ({strongest['strength_score']}/100) છે — મૂળાંક {strongest['bn']}, ભાગ્યાંક {strongest['dn']}, {strongest['auspicious_yogas_count']} શુભ યોગ અને આગામી 3 માંથી {strongest['up_money_years_next3']} ઉત્તમ ધન વર્ષ (સક્રિય MD {strongest['active_md']} / AD {strongest['active_ad']}). તેમને મુખ્ય મેનેજિંગ પાર્ટનર અને ફર્મ રજીસ્ટ્રેશન/સહીના મુખ્ય અધિકારી રાખવા શ્રેષ્ઠ રહેશે.",
 
         "kn": f"{strongest['name']} ಮೂಲಭೂತ {strongest['bn']} , ಡೆಸ್ಟಿನಿ {strongest['dn']} , {strongest['auspicious_yogas_count']} ಮಂಗಳಕರ ಯೋಗ(ಗಳು), ಮತ್ತು {strongest['up_money_years_next3']} /3 ಮುಂಬರುವ ಉನ್ನತ-ಬೆಳವಣಿಗೆಯ ಹಣಕಾಸು ವರ್ಷಗಳಲ್ಲಿ (ಸಕ್ರಿಯ MD {strongest['active_md']} / ADEXPR6X) ಪ್ರಬಲ ವ್ಯಾಪಾರ ಚಾರ್ಟ್ ( {strongest['strength_score']} /100) ಹೊಂದಿದೆ. ವ್ಯವಸ್ಥಾಪಕ ಪಾಲುದಾರ / ಪ್ರಾಥಮಿಕ ಸಹಿ ಪ್ರಾಧಿಕಾರ ಮತ್ತು ಸಂಸ್ಥೆಯ ನೋಂದಣಿ ಆಂಕರ್ ಆಗಿ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.",
-        "mr": f"{strongest['name']} कडे बेसिक {strongest['bn']} , डेस्टिनी {strongest['dn']} , {strongest['auspicious_yogas_count']} शुभ योग आणि {strongest['up_money_years_next3']} /3 आगामी उच्च-वाढीची आर्थिक वर्षे (सक्रिय MD {strongest['active_md']} / AD {strongest['active_ad']} ) सह सर्वात मजबूत व्यवसाय चार्ट ( {strongest['strength_score']} /100) आहे. व्यवस्थापकीय भागीदार / प्राथमिक स्वाक्षरी प्राधिकरण आणि फर्म नोंदणी अँकर म्हणून शिफारस केली आहे."
+        "mr": f"{strongest['name']} कडे बेसिक {strongest['bn']} , डेस्टिनी {strongest['dn']} , {strongest['auspicious_yogas_count']} शुभ योग आणि {strongest['up_money_years_next3']} /3 आगामी उच्च-वाढीची आर्थिक वर्षे (सक्रिय MD {strongest['active_md']} / AD {strongest['active_ad']} ) सह सर्वात मजबूत व्यवसाय चार्ट ( {strongest['strength_score']} /100) आहे. व्यवस्थापकीय भागीदार / प्राथमिक स्वाक्षरी प्राधिकरण आणि फर्म नोंदणी अँकर म्हणून शिफारस केली आहे.",
+        "ta": f"{strongest['name']} , அடிப்படை {strongest['bn']} , டெஸ்டினி {strongest['dn']} , {strongest['auspicious_yogas_count']} மங்களகரமான யோகா(கள்) மற்றும் {strongest['up_money_years_next3']} /3 வரவிருக்கும் உயர்-வளர்ச்சி நிதியாண்டுகள் (செயலில் MD {strongest['active_md']} / ADEXPR6X) ஆகியவற்றுடன் வலுவான வணிக விளக்கப்படத்தை ( {strongest['strength_score']} /100) கொண்டுள்ளது. நிர்வாகக் கூட்டாளர் / முதன்மை கையொப்ப ஆணையம் & நிறுவனப் பதிவு அறிவிப்பாளர் எனப் பரிந்துரைக்கப்படுகிறது.",
+        "te": f"{strongest['name']} ప్రాథమిక {strongest['bn']} , డెస్టినీ {strongest['dn']} , {strongest['auspicious_yogas_count']} పవిత్రమైన యోగా(లు) మరియు {strongest['up_money_years_next3']} /3 రాబోయే అధిక-వృద్ధి ఆర్థిక సంవత్సరాల (యాక్టివ్ MD {strongest['active_md']} / ADEXPR6X)తో బలమైన వ్యాపార చార్ట్ ( {strongest['strength_score']} /100) కలిగి ఉంది. మేనేజింగ్ పార్టనర్ / ప్రైమరీ సైనింగ్ అథారిటీ & ఫర్మ్ రిజిస్ట్రేషన్ యాంకర్‌గా సిఫార్సు చేయబడింది.",
+        "bn": f"{strongest['name']} holds the strongest business chart ( {strongest['strength_score']} /100) with Basic {strongest['bn']} , Destiny {strongest['dn']} , {strongest['auspicious_yogas_count']} auspicious Yoga(s), and {strongest['up_money_years_next3']} /3 upcoming high-growth financial years (Active MD {strongest['active_md']} / AD {strongest['active_ad']} ). Recommended as Managing Partner / Primary Signing Authority & Firm Registration Anchor.",
+        "ml": f"{strongest['name']} holds the strongest business chart ( {strongest['strength_score']} /100) with Basic {strongest['bn']} , Destiny {strongest['dn']} , {strongest['auspicious_yogas_count']} auspicious Yoga(s), and {strongest['up_money_years_next3']} /3 upcoming high-growth financial years (Active MD {strongest['active_md']} / AD {strongest['active_ad']} ). Recommended as Managing Partner / Primary Signing Authority & Firm Registration Anchor.",
+        "pa": f"{strongest['name']} holds the strongest business chart ( {strongest['strength_score']} /100) with Basic {strongest['bn']} , Destiny {strongest['dn']} , {strongest['auspicious_yogas_count']} auspicious Yoga(s), and {strongest['up_money_years_next3']} /3 upcoming high-growth financial years (Active MD {strongest['active_md']} / AD {strongest['active_ad']} ). Recommended as Managing Partner / Primary Signing Authority & Firm Registration Anchor."
 
 
 
@@ -13708,7 +14513,12 @@ def compile_business_partnership_report(
                     "gu": f"ભાગ્યાંક {p1['dn']} અને {p2['dn']} તાલમેલ ({dn_pts}/50), મૂળાંક {p1['bn']} અને {p2['bn']} સુમેળ ({bn_pts}/30), પૂરક ગ્રીડ સહયોગ ({comp_pts}/20).",
 
                     "kn": f"ಡೆಸ್ಟಿನಿ {p1['dn']} & {p2['dn']} ಜೋಡಣೆ ( {dn_pts} /50), ಬೇಸಿಕ್ {p1['bn']} & {p2['bn']} ರಿದಮ್ ( {bn_pts} /30), ಕಾಂಪ್ಲಿಮೆಂಟರಿ ಗ್ರಿಡ್ ಬೂಸ್ಟ್ ( {comp_pts} /20).",
-                    "mr": f"डेस्टिनी {p1['dn']} आणि {p2['dn']} संरेखन ( {dn_pts} /50), मूलभूत {p1['bn']} आणि {p2['bn']} ताल ( {bn_pts} /30), पूरक ग्रिड बूस्ट ( {comp_pts} /20)."
+                    "mr": f"डेस्टिनी {p1['dn']} आणि {p2['dn']} संरेखन ( {dn_pts} /50), मूलभूत {p1['bn']} आणि {p2['bn']} ताल ( {bn_pts} /30), पूरक ग्रिड बूस्ट ( {comp_pts} /20).",
+                    "ta": f"டெஸ்டினி {p1['dn']} & {p2['dn']} சீரமைப்பு ( {dn_pts} /50), அடிப்படை {p1['bn']} & {p2['bn']} ரிதம் ( {bn_pts} /30), நிரப்பு கட்டம் பூஸ்ட் ( {comp_pts} /20).",
+                    "te": f"Destiny {p1['dn']} & {p2['dn']} alignment ( {dn_pts} /50), Basic {p1['bn']} & {p2['bn']} rhythm ( {bn_pts} /30), Complementary grid boost ( {comp_pts} /20).",
+                    "bn": f"Destiny {p1['dn']} & {p2['dn']} alignment ( {dn_pts} /50), Basic {p1['bn']} & {p2['bn']} rhythm ( {bn_pts} /30), Complementary grid boost ( {comp_pts} /20).",
+                    "ml": f"Destiny {p1['dn']} & {p2['dn']} alignment ( {dn_pts} /50), Basic {p1['bn']} & {p2['bn']} rhythm ( {bn_pts} /30), Complementary grid boost ( {comp_pts} /20).",
+                    "pa": f"Destiny {p1['dn']} & {p2['dn']} alignment ( {dn_pts} /50), Basic {p1['bn']} & {p2['bn']} rhythm ( {bn_pts} /30), Complementary grid boost ( {comp_pts} /20)."
 
 
 
@@ -13796,7 +14606,7 @@ def compile_business_partnership_report(
 
 
 
-        verdict = {"en": "High-Synergy Power Partnership", "hi": "अत्यंत शुभ एवं शक्तिशाली साझेदारी", "gu": "અત્યંત શુભ અને શક્તિશાળી ભાગીદારી", "kn": 'ಹೈ-ಸಿನರ್ಜಿ ಪವರ್ ಪಾಲುದಾರಿಕೆ', "mr": 'उच्च-सिनर्जी पॉवर भागीदारी'}[lang]
+        verdict = {"en": "High-Synergy Power Partnership", "hi": "अत्यंत शुभ एवं शक्तिशाली साझेदारी", "gu": "અત્યંત શુભ અને શક્તિશાળી ભાગીદારી", "kn": 'ಹೈ-ಸಿನರ್ಜಿ ಪವರ್ ಪಾಲುದಾರಿಕೆ', "mr": 'उच्च-सिनर्जी पॉवर भागीदारी', "ta": 'உயர் சினெர்ஜி பவர் பார்ட்னர்ஷிப்', "te": 'హై-సినర్జీ పవర్ పార్టనర్\u200cషిప్', "bn": 'High-Synergy Power Partnership', "ml": 'High-Synergy Power Partnership', "pa": 'High-Synergy Power Partnership'}[lang]
 
 
 
@@ -13808,7 +14618,7 @@ def compile_business_partnership_report(
 
 
 
-        verdict = {"en": "Workable Partnership with Clear Role Split", "hi": "स्पष्ट कार्य विभाजन के साथ अनुकूल साझेदारी", "gu": "સ્પષ્ટ કાર્ય વિભાજન સાથે અનુકૂળ ભાગીદારી", "kn": 'ಸ್ಪಷ್ಟ ಪಾತ್ರ ವಿಭಜನೆಯೊಂದಿಗೆ ಕಾರ್ಯಸಾಧ್ಯ ಪಾಲುದಾರಿಕೆ', "mr": 'स्पष्ट भूमिका विभाजनासह कार्यक्षम भागीदारी'}[lang]
+        verdict = {"en": "Workable Partnership with Clear Role Split", "hi": "स्पष्ट कार्य विभाजन के साथ अनुकूल साझेदारी", "gu": "સ્પષ્ટ કાર્ય વિભાજન સાથે અનુકૂળ ભાગીદારી", "kn": 'ಸ್ಪಷ್ಟ ಪಾತ್ರ ವಿಭಜನೆಯೊಂದಿಗೆ ಕಾರ್ಯಸಾಧ್ಯ ಪಾಲುದಾರಿಕೆ', "mr": 'स्पष्ट भूमिका विभाजनासह कार्यक्षम भागीदारी', "ta": 'தெளிவான பங்கு பிளவுடன் செயல்படக்கூடிய கூட்டாண்மை', "te": 'క్లియర్ రోల్ స్ప్లిట్\u200cతో పని చేయదగిన భాగస్వామ్యం', "bn": 'Workable Partnership with Clear Role Split', "ml": 'Workable Partnership with Clear Role Split', "pa": 'Workable Partnership with Clear Role Split'}[lang]
 
 
 
@@ -13820,7 +14630,7 @@ def compile_business_partnership_report(
 
 
 
-        verdict = {"en": "High-Friction Partnership — Needs Remedies & Structure", "hi": "चुनौतीपूर्ण साझेदारी — उपाय एवं अनुबंध आवश्यक", "gu": "પડકારજનક ભાગીદારી — ઉપાયો અને સ્પષ્ટ કરાર જરૂરી", "kn": 'ಹೆಚ್ಚಿನ ಘರ್ಷಣೆ ಪಾಲುದಾರಿಕೆ - ಪರಿಹಾರಗಳು ಮತ್ತು ರಚನೆಯ ಅಗತ್ಯವಿದೆ', "mr": 'उच्च-घर्षण भागीदारी - उपाय आणि संरचना आवश्यक आहे'}[lang]
+        verdict = {"en": "High-Friction Partnership — Needs Remedies & Structure", "hi": "चुनौतीपूर्ण साझेदारी — उपाय एवं अनुबंध आवश्यक", "gu": "પડકારજનક ભાગીદારી — ઉપાયો અને સ્પષ્ટ કરાર જરૂરી", "kn": 'ಹೆಚ್ಚಿನ ಘರ್ಷಣೆ ಪಾಲುದಾರಿಕೆ - ಪರಿಹಾರಗಳು ಮತ್ತು ರಚನೆಯ ಅಗತ್ಯವಿದೆ', "mr": 'उच्च-घर्षण भागीदारी - उपाय आणि संरचना आवश्यक आहे', "ta": 'உயர் உராய்வு கூட்டாண்மை - தீர்வுகள் மற்றும் கட்டமைப்பு தேவை', "te": 'అధిక-ఘర్షణ భాగస్వామ్యం - నివారణలు & నిర్మాణం అవసరం', "bn": 'High-Friction Partnership — Needs Remedies & Structure', "ml": 'High-Friction Partnership — Needs Remedies & Structure', "pa": 'High-Friction Partnership — Needs Remedies & Structure'}[lang]
 
 
 
@@ -14576,7 +15386,7 @@ def analyze_house_and_vehicle(
 
 
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
 
 
@@ -14668,39 +15478,39 @@ def analyze_house_and_vehicle(
 
 
 
-        1: {"en": "Leadership, independence & fresh starts — ideal for founders & executives.", "hi": "नेतृत्व, स्वतंत्रता और नई शुरुआत — उद्यमियों के लिए उत्तम।", "gu": "નેતૃત્વ, સ્વતંત્રતા અને નવી શરૂઆત — ઉદ્યોગસાહસિકો માટે ઉત્તમ.", "kn": 'ನಾಯಕತ್ವ, ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಹೊಸ ಆರಂಭಗಳು - ಸಂಸ್ಥಾಪಕರು ಮತ್ತು ಕಾರ್ಯನಿರ್ವಾಹಕರಿಗೆ ಸೂಕ್ತವಾಗಿದೆ.', "mr": 'नेतृत्व, स्वातंत्र्य आणि नवीन सुरुवात — संस्थापक आणि अधिकारी यांच्यासाठी आदर्श.'},
+        1: {"en": "Leadership, independence & fresh starts — ideal for founders & executives.", "hi": "नेतृत्व, स्वतंत्रता और नई शुरुआत — उद्यमियों के लिए उत्तम।", "gu": "નેતૃત્વ, સ્વતંત્રતા અને નવી શરૂઆત — ઉદ્યોગસાહસિકો માટે ઉત્તમ.", "kn": 'ನಾಯಕತ್ವ, ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಹೊಸ ಆರಂಭಗಳು - ಸಂಸ್ಥಾಪಕರು ಮತ್ತು ಕಾರ್ಯನಿರ್ವಾಹಕರಿಗೆ ಸೂಕ್ತವಾಗಿದೆ.', "mr": 'नेतृत्व, स्वातंत्र्य आणि नवीन सुरुवात — संस्थापक आणि अधिकारी यांच्यासाठी आदर्श.', "ta": 'தலைமைத்துவம், சுதந்திரம் மற்றும் புதிய தொடக்கங்கள் — நிறுவனர்கள் மற்றும் நிர்வாகிகளுக்கு ஏற்றது.', "te": 'నాయకత్వం, స్వాతంత్ర్యం & తాజా ప్రారంభాలు — వ్యవస్థాపకులు & కార్యనిర్వాహకులకు అనువైనవి.', "bn": 'Leadership, independence & fresh starts — ideal for founders & executives.', "ml": 'Leadership, independence & fresh starts — ideal for founders & executives.', "pa": 'Leadership, independence & fresh starts — ideal for founders & executives.'},
 
 
 
-        2: {"en": "Peace, family bonding & emotional warmth — soothing domestic vibe.", "hi": "शांति, पारिवारिक स्नेह और भावनात्मक सुकून।", "gu": "શાંતિ, પારિવારિક સ્નેહ અને ભાવનાત્મક સુમેળ.", "kn": 'ಶಾಂತಿ, ಕೌಟುಂಬಿಕ ಬಾಂಧವ್ಯ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಉಷ್ಣತೆ - ಹಿತವಾದ ದೇಶೀಯ ವೈಬ್.', "mr": 'शांतता, कौटुंबिक बंधन आणि भावनिक उबदारपणा — सुखदायक घरगुती वातावरण.'},
+        2: {"en": "Peace, family bonding & emotional warmth — soothing domestic vibe.", "hi": "शांति, पारिवारिक स्नेह और भावनात्मक सुकून।", "gu": "શાંતિ, પારિવારિક સ્નેહ અને ભાવનાત્મક સુમેળ.", "kn": 'ಶಾಂತಿ, ಕೌಟುಂಬಿಕ ಬಾಂಧವ್ಯ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಉಷ್ಣತೆ - ಹಿತವಾದ ದೇಶೀಯ ವೈಬ್.', "mr": 'शांतता, कौटुंबिक बंधन आणि भावनिक उबदारपणा — सुखदायक घरगुती वातावरण.', "ta": 'அமைதி, குடும்பப் பிணைப்பு & உணர்ச்சி அரவணைப்பு - அமைதியான உள்நாட்டு அதிர்வு.', "te": 'శాంతి, కుటుంబ బంధం & భావోద్వేగ వెచ్చదనం — ఓదార్పు గృహ ప్రకంపనలు.', "bn": 'শান্তি, পারিবারিক বন্ধন এবং মানসিক উষ্ণতা — প্রশান্তিদায়ক ঘরোয়া পরিবেশ।', "ml": 'Peace, family bonding & emotional warmth — soothing domestic vibe.', "pa": 'Peace, family bonding & emotional warmth — soothing domestic vibe.'},
 
 
 
-        3: {"en": "Expansion, wisdom, education & prosperity — blessed by Jupiter.", "hi": "विस्तार, ज्ञान, शिक्षा और समृद्धि — गुरु की कृपा।", "gu": "વિસ્તાર, જ્ઞાન, શિક્ષણ અને સમૃદ્ધિ — ગુરુની કૃપા.", "kn": 'ವಿಸ್ತರಣೆ, ಬುದ್ಧಿವಂತಿಕೆ, ಶಿಕ್ಷಣ ಮತ್ತು ಸಮೃದ್ಧಿ - ಗುರುವಿನ ಆಶೀರ್ವಾದ.', "mr": 'विस्तार, शहाणपण, शिक्षण आणि समृद्धी - बृहस्पति द्वारे आशीर्वादित.'},
+        3: {"en": "Expansion, wisdom, education & prosperity — blessed by Jupiter.", "hi": "विस्तार, ज्ञान, शिक्षा और समृद्धि — गुरु की कृपा।", "gu": "વિસ્તાર, જ્ઞાન, શિક્ષણ અને સમૃદ્ધિ — ગુરુની કૃપા.", "kn": 'ವಿಸ್ತರಣೆ, ಬುದ್ಧಿವಂತಿಕೆ, ಶಿಕ್ಷಣ ಮತ್ತು ಸಮೃದ್ಧಿ - ಗುರುವಿನ ಆಶೀರ್ವಾದ.', "mr": 'विस्तार, शहाणपण, शिक्षण आणि समृद्धी - बृहस्पति द्वारे आशीर्वादित.', "ta": 'விரிவாக்கம், ஞானம், கல்வி மற்றும் செழிப்பு - வியாழனால் ஆசீர்வதிக்கப்பட்டது.', "te": 'విస్తరణ, జ్ఞానం, విద్య & శ్రేయస్సు - బృహస్పతిచే ఆశీర్వదించబడింది.', "bn": 'Expansion, wisdom, education & prosperity — blessed by Jupiter.', "ml": 'Expansion, wisdom, education & prosperity — blessed by Jupiter.', "pa": 'Expansion, wisdom, education & prosperity — blessed by Jupiter.'},
 
 
 
-        4: {"en": "Disciplined work & sudden shifts — keep corners clutter-free & organized.", "hi": "मेहनत और अचानक बदलाव — वास्तु और व्यवस्था साफ रखें।", "gu": "મહેનત અને અચાનક ફેરફાર — વાસ્તુ અને વ્યવસ્થા સ્વચ્છ રાખવી.", "kn": 'ಶಿಸ್ತಿನ ಕೆಲಸ ಮತ್ತು ಹಠಾತ್ ಪಾಳಿಗಳು - ಮೂಲೆಗಳನ್ನು ಗೊಂದಲ-ಮುಕ್ತ ಮತ್ತು ಸಂಘಟಿತವಾಗಿರಿಸಿಕೊಳ್ಳಿ.', "mr": 'शिस्तबद्ध काम आणि अचानक बदल — कोपरे गोंधळमुक्त आणि व्यवस्थित ठेवा.'},
+        4: {"en": "Disciplined work & sudden shifts — keep corners clutter-free & organized.", "hi": "मेहनत और अचानक बदलाव — वास्तु और व्यवस्था साफ रखें।", "gu": "મહેનત અને અચાનક ફેરફાર — વાસ્તુ અને વ્યવસ્થા સ્વચ્છ રાખવી.", "kn": 'ಶಿಸ್ತಿನ ಕೆಲಸ ಮತ್ತು ಹಠಾತ್ ಪಾಳಿಗಳು - ಮೂಲೆಗಳನ್ನು ಗೊಂದಲ-ಮುಕ್ತ ಮತ್ತು ಸಂಘಟಿತವಾಗಿರಿಸಿಕೊಳ್ಳಿ.', "mr": 'शिस्तबद्ध काम आणि अचानक बदल — कोपरे गोंधळमुक्त आणि व्यवस्थित ठेवा.', "ta": 'ஒழுக்கமான வேலை & திடீர் ஷிப்ட்கள் - மூலைகளை ஒழுங்கீனம் இல்லாமல் & ஒழுங்காக வைத்திருங்கள்.', "te": 'క్రమశిక్షణతో కూడిన పని & ఆకస్మిక షిఫ్టులు - మూలలను చిందరవందరగా & క్రమబద్ధంగా ఉంచండి.', "bn": 'Disciplined work & sudden shifts — keep corners clutter-free & organized.', "ml": 'Disciplined work & sudden shifts — keep corners clutter-free & organized.', "pa": 'Disciplined work & sudden shifts — keep corners clutter-free & organized.'},
 
 
 
-        5: {"en": "Vibrant cash flow, networking & youthfulness — top number for shops & offices.", "hi": "धन प्रवाह, नेटवर्किंग और व्यापार — दुकान/ऑफिस के लिए सर्वश्रेष्ठ।", "gu": "ધન પ્રવાહ, નેટવર્કિંગ અને વ્યાપાર — દુકાન/ઓફિસ માટે શ્રેષ્ઠ.", "kn": 'ರೋಮಾಂಚಕ ನಗದು ಹರಿವು, ನೆಟ್\u200cವರ್ಕಿಂಗ್ ಮತ್ತು ತಾರುಣ್ಯ - ಅಂಗಡಿಗಳು ಮತ್ತು ಕಚೇರಿಗಳಿಗೆ ಉನ್ನತ ಸಂಖ್ಯೆ.', "mr": 'दोलायमान रोख प्रवाह, नेटवर्किंग आणि तरुणपणा — दुकाने आणि कार्यालयांसाठी शीर्ष क्रमांक.'},
+        5: {"en": "Vibrant cash flow, networking & youthfulness — top number for shops & offices.", "hi": "धन प्रवाह, नेटवर्किंग और व्यापार — दुकान/ऑफिस के लिए सर्वश्रेष्ठ।", "gu": "ધન પ્રવાહ, નેટવર્કિંગ અને વ્યાપાર — દુકાન/ઓફિસ માટે શ્રેષ્ઠ.", "kn": 'ರೋಮಾಂಚಕ ನಗದು ಹರಿವು, ನೆಟ್\u200cವರ್ಕಿಂಗ್ ಮತ್ತು ತಾರುಣ್ಯ - ಅಂಗಡಿಗಳು ಮತ್ತು ಕಚೇರಿಗಳಿಗೆ ಉನ್ನತ ಸಂಖ್ಯೆ.', "mr": 'दोलायमान रोख प्रवाह, नेटवर्किंग आणि तरुणपणा — दुकाने आणि कार्यालयांसाठी शीर्ष क्रमांक.', "ta": 'துடிப்பான பணப்புழக்கம், நெட்வொர்க்கிங் & இளமை - கடைகள் மற்றும் அலுவலகங்களுக்கான முதல் எண்.', "te": 'శక్తివంతమైన నగదు ప్రవాహం, నెట్\u200cవర్కింగ్ & యువత — దుకాణాలు & కార్యాలయాల కోసం అగ్ర సంఖ్య.', "bn": 'Vibrant cash flow, networking & youthfulness — top number for shops & offices.', "ml": 'Vibrant cash flow, networking & youthfulness — top number for shops & offices.', "pa": 'Vibrant cash flow, networking & youthfulness — top number for shops & offices.'},
 
 
 
-        6: {"en": "Luxury, harmony, beauty & comfort — supreme number for family homes.", "hi": "सुख-सुविधा, सौंदर्य और पारिवारिक सामंजस्य — घर के लिए सर्वोत्तम।", "gu": "સુખ-સુવિધા, સૌંદર્ય અને પારિવારિક સુમેળ — ઘર માટે સર્વોત્તમ.", "kn": 'ಐಷಾರಾಮಿ, ಸಾಮರಸ್ಯ, ಸೌಂದರ್ಯ ಮತ್ತು ಸೌಕರ್ಯ - ಕುಟುಂಬದ ಮನೆಗಳಿಗೆ ಅತ್ಯುನ್ನತ ಸಂಖ್ಯೆ.', "mr": 'लक्झरी, सुसंवाद, सौंदर्य आणि आराम - कौटुंबिक घरांसाठी सर्वोच्च संख्या.'},
+        6: {"en": "Luxury, harmony, beauty & comfort — supreme number for family homes.", "hi": "सुख-सुविधा, सौंदर्य और पारिवारिक सामंजस्य — घर के लिए सर्वोत्तम।", "gu": "સુખ-સુવિધા, સૌંદર્ય અને પારિવારિક સુમેળ — ઘર માટે સર્વોત્તમ.", "kn": 'ಐಷಾರಾಮಿ, ಸಾಮರಸ್ಯ, ಸೌಂದರ್ಯ ಮತ್ತು ಸೌಕರ್ಯ - ಕುಟುಂಬದ ಮನೆಗಳಿಗೆ ಅತ್ಯುನ್ನತ ಸಂಖ್ಯೆ.', "mr": 'लक्झरी, सुसंवाद, सौंदर्य आणि आराम - कौटुंबिक घरांसाठी सर्वोच्च संख्या.', "ta": 'ஆடம்பரம், நல்லிணக்கம், அழகு & ஆறுதல் — குடும்ப வீடுகளுக்கான உச்ச எண்.', "te": 'లగ్జరీ, సామరస్యం, అందం & సౌలభ్యం — కుటుంబ గృహాలకు అత్యున్నత సంఖ్య.', "bn": 'Luxury, harmony, beauty & comfort — supreme number for family homes.', "ml": 'Luxury, harmony, beauty & comfort — supreme number for family homes.', "pa": 'Luxury, harmony, beauty & comfort — supreme number for family homes.'},
 
 
 
-        7: {"en": "Spiritual peace, research & introspection — quiet sanctuary energy.", "hi": "आध्यात्मिक शांति, शोध और एकांत चिंतन के लिए उत्तम।", "gu": "આધ્યાત્મિક શાંતિ, સંશોધન અને એકાંત ચિંતન માટે ઉત્તમ.", "kn": 'ಆಧ್ಯಾತ್ಮಿಕ ಶಾಂತಿ, ಸಂಶೋಧನೆ ಮತ್ತು ಆತ್ಮಾವಲೋಕನ - ಶಾಂತ ಅಭಯಾರಣ್ಯ ಶಕ್ತಿ.', "mr": 'आध्यात्मिक शांती, संशोधन आणि आत्मनिरीक्षण - शांत अभयारण्य ऊर्जा.'},
+        7: {"en": "Spiritual peace, research & introspection — quiet sanctuary energy.", "hi": "आध्यात्मिक शांति, शोध और एकांत चिंतन के लिए उत्तम।", "gu": "આધ્યાત્મિક શાંતિ, સંશોધન અને એકાંત ચિંતન માટે ઉત્તમ.", "kn": 'ಆಧ್ಯಾತ್ಮಿಕ ಶಾಂತಿ, ಸಂಶೋಧನೆ ಮತ್ತು ಆತ್ಮಾವಲೋಕನ - ಶಾಂತ ಅಭಯಾರಣ್ಯ ಶಕ್ತಿ.', "mr": 'आध्यात्मिक शांती, संशोधन आणि आत्मनिरीक्षण - शांत अभयारण्य ऊर्जा.', "ta": 'ஆன்மீக அமைதி, ஆராய்ச்சி & சுயபரிசோதனை - அமைதியான சரணாலய ஆற்றல்.', "te": 'ఆధ్యాత్మిక శాంతి, పరిశోధన & ఆత్మపరిశీలన - నిశ్శబ్ద అభయారణ్యం.', "bn": 'আধ্যাত্মিক শান্তি, গবেষণা এবং আত্মদর্শন — শান্ত অভয়ারণ্য শক্তি।', "ml": 'Spiritual peace, research & introspection — quiet sanctuary energy.', "pa": 'Spiritual peace, research & introspection — quiet sanctuary energy.'},
 
 
 
-        8: {"en": "Wealth building & authority — requires patience, cleanliness & Saturn discipline.", "hi": "संपत्ति निर्माण और अधिकार — धैर्य और अनुशासन आवश्यक।", "gu": "સંપત્તિ નિર્માણ અને સત્તા — ધીરજ અને શિસ્ત જરૂરી.", "kn": 'ಸಂಪತ್ತು ನಿರ್ಮಾಣ ಮತ್ತು ಅಧಿಕಾರ — ತಾಳ್ಮೆ, ಶುಚಿತ್ವ ಮತ್ತು ಶನಿಯ ಶಿಸ್ತು ಅಗತ್ಯ.', "mr": 'संपत्ती निर्माण आणि अधिकार - संयम, स्वच्छता आणि शनि शिस्त आवश्यक आहे.'},
+        8: {"en": "Wealth building & authority — requires patience, cleanliness & Saturn discipline.", "hi": "संपत्ति निर्माण और अधिकार — धैर्य और अनुशासन आवश्यक।", "gu": "સંપત્તિ નિર્માણ અને સત્તા — ધીરજ અને શિસ્ત જરૂરી.", "kn": 'ಸಂಪತ್ತು ನಿರ್ಮಾಣ ಮತ್ತು ಅಧಿಕಾರ — ತಾಳ್ಮೆ, ಶುಚಿತ್ವ ಮತ್ತು ಶನಿಯ ಶಿಸ್ತು ಅಗತ್ಯ.', "mr": 'संपत्ती निर्माण आणि अधिकार - संयम, स्वच्छता आणि शनि शिस्त आवश्यक आहे.', "ta": 'செல்வத்தை கட்டியெழுப்ப & அதிகாரம் — பொறுமை, தூய்மை மற்றும் சனி ஒழுக்கம் தேவை.', "te": 'సంపద నిర్మాణం & అధికారం — సహనం, శుభ్రత & శని క్రమశిక్షణ అవసరం.', "bn": 'Wealth building & authority — requires patience, cleanliness & Saturn discipline.', "ml": 'Wealth building & authority — requires patience, cleanliness & Saturn discipline.', "pa": 'Wealth building & authority — requires patience, cleanliness & Saturn discipline.'},
 
 
 
-        9: {"en": "High energy, courage & protection — keep calm communication at home.", "hi": "उच्च ऊर्जा, साहस और सुरक्षा — घर में शांत संवाद बनाए रखें।", "gu": "ઉચ્ચ ઊર્જા, સાહસ અને સુરક્ષા — ઘરમાં શાંત સંવાદ જાળવવો.", "kn": 'ಹೆಚ್ಚಿನ ಶಕ್ತಿ, ಧೈರ್ಯ ಮತ್ತು ರಕ್ಷಣೆ - ಮನೆಯಲ್ಲಿ ಶಾಂತ ಸಂವಹನವನ್ನು ಇರಿಸಿ.', "mr": 'उच्च ऊर्जा, धैर्य आणि संरक्षण - घरी शांत संवाद ठेवा.'},
+        9: {"en": "High energy, courage & protection — keep calm communication at home.", "hi": "उच्च ऊर्जा, साहस और सुरक्षा — घर में शांत संवाद बनाए रखें।", "gu": "ઉચ્ચ ઊર્જા, સાહસ અને સુરક્ષા — ઘરમાં શાંત સંવાદ જાળવવો.", "kn": 'ಹೆಚ್ಚಿನ ಶಕ್ತಿ, ಧೈರ್ಯ ಮತ್ತು ರಕ್ಷಣೆ - ಮನೆಯಲ್ಲಿ ಶಾಂತ ಸಂವಹನವನ್ನು ಇರಿಸಿ.', "mr": 'उच्च ऊर्जा, धैर्य आणि संरक्षण - घरी शांत संवाद ठेवा.', "ta": 'அதிக ஆற்றல், தைரியம் மற்றும் பாதுகாப்பு - வீட்டில் அமைதியாக பேசுங்கள்.', "te": 'అధిక శక్తి, ధైర్యం & రక్షణ — ఇంట్లో ప్రశాంతంగా సంభాషించండి.', "bn": 'High energy, courage & protection — keep calm communication at home.', "ml": 'High energy, courage & protection — keep calm communication at home.', "pa": 'High energy, courage & protection — keep calm communication at home.'},
 
 
 
@@ -14860,11 +15670,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Keep the East / North-East entrance bright and clutter-free; use warm cream/gold tones and morning sunlight.", "hi": "पूर्व / ईशान कोण को उजला और स्वच्छ रखें; हल्के सुनहरे/क्रीम रंग और सुबह की धूप का लाभ लें।", "gu": "પૂર્વ / ઈશાન ખૂણો પ્રકાશિત અને સ્વચ્છ રાખવો; આછા સોનેરી/ક્રીમ રંગ અને સવારનો તડકો ઉત્તમ.", "kn": 'ಪೂರ್ವ / ಈಶಾನ್ಯ ಪ್ರವೇಶವನ್ನು ಪ್ರಕಾಶಮಾನವಾಗಿ ಮತ್ತು ಗೊಂದಲವಿಲ್ಲದೆ ಇರಿಸಿ; ಬೆಚ್ಚಗಿನ ಕೆನೆ / ಚಿನ್ನದ ಟೋನ್ಗಳನ್ನು ಮತ್ತು ಬೆಳಿಗ್ಗೆ ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ.', "mr": 'पूर्व/उत्तर-पूर्व प्रवेशद्वार उजळ आणि गोंधळमुक्त ठेवा; उबदार क्रीम/गोल्ड टोन आणि सकाळचा सूर्यप्रकाश वापरा.'},
+                "house": {"en": "Keep the East / North-East entrance bright and clutter-free; use warm cream/gold tones and morning sunlight.", "hi": "पूर्व / ईशान कोण को उजला और स्वच्छ रखें; हल्के सुनहरे/क्रीम रंग और सुबह की धूप का लाभ लें।", "gu": "પૂર્વ / ઈશાન ખૂણો પ્રકાશિત અને સ્વચ્છ રાખવો; આછા સોનેરી/ક્રીમ રંગ અને સવારનો તડકો ઉત્તમ.", "kn": 'ಪೂರ್ವ / ಈಶಾನ್ಯ ಪ್ರವೇಶವನ್ನು ಪ್ರಕಾಶಮಾನವಾಗಿ ಮತ್ತು ಗೊಂದಲವಿಲ್ಲದೆ ಇರಿಸಿ; ಬೆಚ್ಚಗಿನ ಕೆನೆ / ಚಿನ್ನದ ಟೋನ್ಗಳನ್ನು ಮತ್ತು ಬೆಳಿಗ್ಗೆ ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ.', "mr": 'पूर्व/उत्तर-पूर्व प्रवेशद्वार उजळ आणि गोंधळमुक्त ठेवा; उबदार क्रीम/गोल्ड टोन आणि सकाळचा सूर्यप्रकाश वापरा.', "ta": 'கிழக்கு / வடகிழக்கு நுழைவாயிலை பிரகாசமாகவும், ஒழுங்கீனம் இல்லாததாகவும் வைத்திருங்கள்; சூடான கிரீம்/தங்க டோன்கள் மற்றும் காலை சூரிய ஒளி பயன்படுத்தவும்.', "te": 'తూర్పు / ఈశాన్య ప్రవేశ ద్వారం ప్రకాశవంతంగా మరియు అయోమయ రహితంగా ఉంచండి; వెచ్చని క్రీమ్/గోల్డ్ టోన్లు మరియు ఉదయం సూర్యకాంతి ఉపయోగించండి.', "bn": 'Keep the East / North-East entrance bright and clutter-free; use warm cream/gold tones and morning sunlight.', "ml": 'Keep the East / North-East entrance bright and clutter-free; use warm cream/gold tones and morning sunlight.', "pa": 'Keep the East / North-East entrance bright and clutter-free; use warm cream/gold tones and morning sunlight.'},
 
 
 
-                "vehicle": {"en": "Park facing East/North when possible; keep a small copper Sun emblem or warm yellow cloth on dashboard.", "hi": "संभव हो तो वाहन पूर्व/उत्तर दिशा में पार्क करें; डैशबोर्ड पर तांबे का सूर्य प्रतीक रखें।", "gu": "શક્ય હોય તો વાહન પૂર્વ/ઉત્તર તરફ પાર્ક કરવું; ડેશબોર્ડ પર તાંબાનું સૂર્ય ચિહ્ન રાખવું.", "kn": 'ಸಾಧ್ಯವಾದಾಗ ಪೂರ್ವ/ಉತ್ತರಕ್ಕೆ ಎದುರಾಗಿರುವ ಪಾರ್ಕ್; ಡ್ಯಾಶ್\u200cಬೋರ್ಡ್\u200cನಲ್ಲಿ ಸಣ್ಣ ತಾಮ್ರದ ಸೂರ್ಯನ ಲಾಂಛನ ಅಥವಾ ಬೆಚ್ಚಗಿನ ಹಳದಿ ಬಟ್ಟೆಯನ್ನು ಇರಿಸಿ.', "mr": 'शक्य असेल तेव्हा पूर्व/उत्तर दिशेला असलेले उद्यान; डॅशबोर्डवर लहान तांब्याचे सूर्य चिन्ह किंवा उबदार पिवळे कापड ठेवा.'},
+                "vehicle": {"en": "Park facing East/North when possible; keep a small copper Sun emblem or warm yellow cloth on dashboard.", "hi": "संभव हो तो वाहन पूर्व/उत्तर दिशा में पार्क करें; डैशबोर्ड पर तांबे का सूर्य प्रतीक रखें।", "gu": "શક્ય હોય તો વાહન પૂર્વ/ઉત્તર તરફ પાર્ક કરવું; ડેશબોર્ડ પર તાંબાનું સૂર્ય ચિહ્ન રાખવું.", "kn": 'ಸಾಧ್ಯವಾದಾಗ ಪೂರ್ವ/ಉತ್ತರಕ್ಕೆ ಎದುರಾಗಿರುವ ಪಾರ್ಕ್; ಡ್ಯಾಶ್\u200cಬೋರ್ಡ್\u200cನಲ್ಲಿ ಸಣ್ಣ ತಾಮ್ರದ ಸೂರ್ಯನ ಲಾಂಛನ ಅಥವಾ ಬೆಚ್ಚಗಿನ ಹಳದಿ ಬಟ್ಟೆಯನ್ನು ಇರಿಸಿ.', "mr": 'शक्य असेल तेव्हा पूर्व/उत्तर दिशेला असलेले उद्यान; डॅशबोर्डवर लहान तांब्याचे सूर्य चिन्ह किंवा उबदार पिवळे कापड ठेवा.', "ta": 'முடிந்தால் கிழக்கு/வடக்கே பார்க்கவும்; டாஷ்போர்டில் ஒரு சிறிய செப்பு சூரிய சின்னம் அல்லது சூடான மஞ்சள் துணியை வைக்கவும்.', "te": 'సాధ్యమైనప్పుడు తూర్పు/ఉత్తరం వైపు పార్క్ చేయండి; డాష్\u200cబోర్డ్\u200cలో చిన్న రాగి సూర్య చిహ్నం లేదా వెచ్చని పసుపు వస్త్రాన్ని ఉంచండి.', "bn": 'সম্ভব হলে পূর্ব/উত্তরমুখী পার্ক; ড্যাশবোর্ডে একটি ছোট তামার সূর্যের প্রতীক বা উষ্ণ হলুদ কাপড় রাখুন।', "ml": 'Park facing East/North when possible; keep a small copper Sun emblem or warm yellow cloth on dashboard.', "pa": 'Park facing East/North when possible; keep a small copper Sun emblem or warm yellow cloth on dashboard.'},
 
 
 
@@ -14876,11 +15686,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Keep North-West & North clean with a small indoor water bowl or white/silver decor for emotional calm.", "hi": "उत्तर-पश्चिम व उत्तर दिशा स्वच्छ रखें; मानसिक शांति हेतु सफेद/सिल्वर सजावट रखें।", "gu": "ઉત્તર-પશ્ચિમ અને ઉત્તર દિશા સ્વચ્છ રાખવી; માનસિક શાંતિ માટે સફેદ/સિલ્વર સજાવટ ઉત્તમ.", "kn": 'ಭಾವನಾತ್ಮಕ ಶಾಂತತೆಗಾಗಿ ಸಣ್ಣ ಒಳಾಂಗಣ ನೀರಿನ ಬೌಲ್ ಅಥವಾ ಬಿಳಿ/ಬೆಳ್ಳಿಯ ಅಲಂಕಾರದೊಂದಿಗೆ ವಾಯುವ್ಯ ಮತ್ತು ಉತ್ತರವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ.', "mr": 'भावनिक शांततेसाठी लहान घरातील पाण्याच्या भांड्याने किंवा पांढऱ्या/चांदीच्या सजावटीने उत्तर-पश्चिम आणि उत्तर स्वच्छ ठेवा.'},
+                "house": {"en": "Keep North-West & North clean with a small indoor water bowl or white/silver decor for emotional calm.", "hi": "उत्तर-पश्चिम व उत्तर दिशा स्वच्छ रखें; मानसिक शांति हेतु सफेद/सिल्वर सजावट रखें।", "gu": "ઉત્તર-પશ્ચિમ અને ઉત્તર દિશા સ્વચ્છ રાખવી; માનસિક શાંતિ માટે સફેદ/સિલ્વર સજાવટ ઉત્તમ.", "kn": 'ಭಾವನಾತ್ಮಕ ಶಾಂತತೆಗಾಗಿ ಸಣ್ಣ ಒಳಾಂಗಣ ನೀರಿನ ಬೌಲ್ ಅಥವಾ ಬಿಳಿ/ಬೆಳ್ಳಿಯ ಅಲಂಕಾರದೊಂದಿಗೆ ವಾಯುವ್ಯ ಮತ್ತು ಉತ್ತರವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ.', "mr": 'भावनिक शांततेसाठी लहान घरातील पाण्याच्या भांड्याने किंवा पांढऱ्या/चांदीच्या सजावटीने उत्तर-पश्चिम आणि उत्तर स्वच्छ ठेवा.', "ta": 'வடமேற்கு & வடக்கை ஒரு சிறிய உட்புற தண்ணீர் கிண்ணம் அல்லது வெள்ளை/வெள்ளி அலங்காரம் மூலம் உணர்ச்சிவசப்படாமல் சுத்தமாக வைத்திருங்கள்.', "te": 'మానసిక ప్రశాంతత కోసం చిన్న ఇండోర్ వాటర్ బౌల్ లేదా తెలుపు/వెండి అలంకరణతో వాయువ్య & ఉత్తరాన్ని శుభ్రంగా ఉంచండి.', "bn": 'Keep North-West & North clean with a small indoor water bowl or white/silver decor for emotional calm.', "ml": 'Keep North-West & North clean with a small indoor water bowl or white/silver decor for emotional calm.', "pa": 'Keep North-West & North clean with a small indoor water bowl or white/silver decor for emotional calm.'},
 
 
 
-                "vehicle": {"en": "Keep interiors spotless and fresh-scented; place a small Moonstone/white crystal for calm journeys.", "hi": "वाहन का इंटीरियर स्वच्छ व सुगंधित रखें; शांत यात्रा हेतु छोटा मूनस्टोन/सफेद क्रिस्टल रखें।", "gu": "વાહનનું ઇન્ટિરિયર સ્વચ્છ રાખવું; શાંત મુસાફરી માટે નાનો સફેદ ક્રિસ્ટલ રાખવો.", "kn": 'ಒಳಾಂಗಣವನ್ನು ನಿಷ್ಕಳಂಕವಾಗಿ ಮತ್ತು ತಾಜಾ ಪರಿಮಳಯುಕ್ತವಾಗಿರಿಸಿಕೊಳ್ಳಿ; ಶಾಂತ ಪ್ರಯಾಣಕ್ಕಾಗಿ ಸಣ್ಣ ಚಂದ್ರನ ಕಲ್ಲು/ಬಿಳಿ ಸ್ಫಟಿಕವನ್ನು ಇರಿಸಿ.', "mr": 'आतील भाग निष्कलंक आणि ताजे सुगंधित ठेवा; शांत प्रवासासाठी एक छोटा मूनस्टोन/पांढरा क्रिस्टल ठेवा.'},
+                "vehicle": {"en": "Keep interiors spotless and fresh-scented; place a small Moonstone/white crystal for calm journeys.", "hi": "वाहन का इंटीरियर स्वच्छ व सुगंधित रखें; शांत यात्रा हेतु छोटा मूनस्टोन/सफेद क्रिस्टल रखें।", "gu": "વાહનનું ઇન્ટિરિયર સ્વચ્છ રાખવું; શાંત મુસાફરી માટે નાનો સફેદ ક્રિસ્ટલ રાખવો.", "kn": 'ಒಳಾಂಗಣವನ್ನು ನಿಷ್ಕಳಂಕವಾಗಿ ಮತ್ತು ತಾಜಾ ಪರಿಮಳಯುಕ್ತವಾಗಿರಿಸಿಕೊಳ್ಳಿ; ಶಾಂತ ಪ್ರಯಾಣಕ್ಕಾಗಿ ಸಣ್ಣ ಚಂದ್ರನ ಕಲ್ಲು/ಬಿಳಿ ಸ್ಫಟಿಕವನ್ನು ಇರಿಸಿ.', "mr": 'आतील भाग निष्कलंक आणि ताजे सुगंधित ठेवा; शांत प्रवासासाठी एक छोटा मूनस्टोन/पांढरा क्रिस्टल ठेवा.', "ta": 'உட்புறத்தை களங்கமற்றதாகவும் புதிய வாசனையுடனும் வைத்திருங்கள்; அமைதியான பயணத்திற்கு ஒரு சிறிய நிலவுக்கல்/வெள்ளை படிகத்தை வைக்கவும்.', "te": 'ఇంటీరియర్\u200cలను మచ్చలేని మరియు తాజా సువాసనతో ఉంచండి; ప్రశాంతమైన ప్రయాణాల కోసం ఒక చిన్న మూన్\u200cస్టోన్/వైట్ క్రిస్టల్\u200cను ఉంచండి.', "bn": 'Keep interiors spotless and fresh-scented; place a small Moonstone/white crystal for calm journeys.', "ml": 'Keep interiors spotless and fresh-scented; place a small Moonstone/white crystal for calm journeys.', "pa": 'Keep interiors spotless and fresh-scented; place a small Moonstone/white crystal for calm journeys.'},
 
 
 
@@ -14892,11 +15702,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Strengthen North-East (Ishan) with yellow/tulsi accents and a dedicated study/prayer corner.", "hi": "ईशान कोण में पीले रंग या तुलसी/पूजा स्थान से गुरु ऊर्जा को और प्रबल करें।", "gu": "ઈશાન ખૂણામાં પીળો રંગ કે તુલસી/પૂજા સ્થાન રાખી ગુરુની ઊર્જા મજબૂત કરવી.", "kn": 'ಹಳದಿ/ತುಳಸಿ ಉಚ್ಚಾರಣೆಗಳು ಮತ್ತು ಮೀಸಲಾದ ಅಧ್ಯಯನ/ಪ್ರಾರ್ಥನೆಯ ಮೂಲೆಯೊಂದಿಗೆ ಈಶಾನ್ಯವನ್ನು (ಇಶಾನ್) ಬಲಪಡಿಸಿ.', "mr": 'पिवळे/तुळशी उच्चार आणि समर्पित अभ्यास/प्रार्थनेच्या कोपऱ्यासह उत्तर-पूर्व (इशान) मजबूत करा.'},
+                "house": {"en": "Strengthen North-East (Ishan) with yellow/tulsi accents and a dedicated study/prayer corner.", "hi": "ईशान कोण में पीले रंग या तुलसी/पूजा स्थान से गुरु ऊर्जा को और प्रबल करें।", "gu": "ઈશાન ખૂણામાં પીળો રંગ કે તુલસી/પૂજા સ્થાન રાખી ગુરુની ઊર્જા મજબૂત કરવી.", "kn": 'ಹಳದಿ/ತುಳಸಿ ಉಚ್ಚಾರಣೆಗಳು ಮತ್ತು ಮೀಸಲಾದ ಅಧ್ಯಯನ/ಪ್ರಾರ್ಥನೆಯ ಮೂಲೆಯೊಂದಿಗೆ ಈಶಾನ್ಯವನ್ನು (ಇಶಾನ್) ಬಲಪಡಿಸಿ.', "mr": 'पिवळे/तुळशी उच्चार आणि समर्पित अभ्यास/प्रार्थनेच्या कोपऱ्यासह उत्तर-पूर्व (इशान) मजबूत करा.', "ta": 'மஞ்சள்/துளசி உச்சரிப்புகள் மற்றும் பிரத்யேக படிப்பு/பிரார்த்தனை மூலையுடன் வடக்கு-கிழக்கை (ஈஷான்) வலுப்படுத்துங்கள்.', "te": 'పసుపు/తులసి స్వరాలు మరియు అంకితమైన అధ్యయనం/ప్రార్థన మూలలో ఈశాన్య (ఇషాన్)ని బలోపేతం చేయండి.', "bn": 'Strengthen North-East (Ishan) with yellow/tulsi accents and a dedicated study/prayer corner.', "ml": 'Strengthen North-East (Ishan) with yellow/tulsi accents and a dedicated study/prayer corner.', "pa": 'Strengthen North-East (Ishan) with yellow/tulsi accents and a dedicated study/prayer corner.'},
 
 
 
-                "vehicle": {"en": "Keep a small yellow thread/Swastik or Citrine crystal inside for wisdom and smooth long trips.", "hi": "शुभ व सुरक्षित यात्रा हेतु वाहन में पीला स्वस्तिक या सिट्रीन क्रिस्टल रखें।", "gu": "શુભ અને સુરક્ષિત મુસાફરી માટે વાહનમાં પીળો સ્વસ્તિક કે સિટ્રીન ક્રિસ્ટલ રાખવો.", "kn": 'ಸಣ್ಣ ಹಳದಿ ದಾರ/ಸ್ವಸ್ತಿಕ್ ಅಥವಾ ಸಿಟ್ರಿನ್ ಸ್ಫಟಿಕವನ್ನು ಬುದ್ಧಿವಂತಿಕೆಗಾಗಿ ಮತ್ತು ಸುಗಮ ದೀರ್ಘ ಪ್ರಯಾಣಕ್ಕಾಗಿ ಒಳಗೆ ಇರಿಸಿ.', "mr": 'शहाणपणासाठी आणि लांबच्या प्रवासासाठी एक छोटा पिवळा धागा/स्वस्तिक किंवा सायट्रिन क्रिस्टल ठेवा.'},
+                "vehicle": {"en": "Keep a small yellow thread/Swastik or Citrine crystal inside for wisdom and smooth long trips.", "hi": "शुभ व सुरक्षित यात्रा हेतु वाहन में पीला स्वस्तिक या सिट्रीन क्रिस्टल रखें।", "gu": "શુભ અને સુરક્ષિત મુસાફરી માટે વાહનમાં પીળો સ્વસ્તિક કે સિટ્રીન ક્રિસ્ટલ રાખવો.", "kn": 'ಸಣ್ಣ ಹಳದಿ ದಾರ/ಸ್ವಸ್ತಿಕ್ ಅಥವಾ ಸಿಟ್ರಿನ್ ಸ್ಫಟಿಕವನ್ನು ಬುದ್ಧಿವಂತಿಕೆಗಾಗಿ ಮತ್ತು ಸುಗಮ ದೀರ್ಘ ಪ್ರಯಾಣಕ್ಕಾಗಿ ಒಳಗೆ ಇರಿಸಿ.', "mr": 'शहाणपणासाठी आणि लांबच्या प्रवासासाठी एक छोटा पिवळा धागा/स्वस्तिक किंवा सायट्रिन क्रिस्टल ठेवा.', "ta": 'ஒரு சிறிய மஞ்சள் நூல் / ஸ்வஸ்திக் அல்லது சிட்ரின் படிகத்தை உள்ளே வைத்து ஞானம் மற்றும் நீண்ட பயணங்களை சுமூகமாக்குங்கள்.', "te": 'వివేకం మరియు సుదూర ప్రయాణాల కోసం చిన్న పసుపు దారం/స్వస్తిక్ లేదా సిట్రిన్ క్రిస్టల్\u200cను లోపల ఉంచండి.', "bn": 'জ্ঞান এবং মসৃণ দীর্ঘ ভ্রমণের জন্য ভিতরে একটি ছোট হলুদ সুতো/স্বস্তিক বা সিট্রিন ক্রিস্টাল রাখুন।', "ml": 'Keep a small yellow thread/Swastik or Citrine crystal inside for wisdom and smooth long trips.', "pa": 'Keep a small yellow thread/Swastik or Citrine crystal inside for wisdom and smooth long trips.'},
 
 
 
@@ -14908,11 +15718,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Avoid clutter in South-West; ensure proper lighting at the main door and avoid broken electronics.", "hi": "दक्षिण-पश्चिम में कबाड़ न रखें; मुख्य द्वार पर पर्याप्त रोशनी रखें और खराब इलेक्ट्रॉनिक्स हटाएं।", "gu": "દક્ષિણ-પશ્ચિમમાં ભંગાર ન રાખવો; મુખ્ય દ્વારે પૂરતો પ્રકાશ રાખવો અને બગડેલા ઇલેક્ટ્રોનિક્સ દૂર કરવા.", "kn": 'ನೈಋತ್ಯದಲ್ಲಿ ಗೊಂದಲವನ್ನು ತಪ್ಪಿಸಿ; ಮುಖ್ಯ ಬಾಗಿಲಿನಲ್ಲಿ ಸರಿಯಾದ ಬೆಳಕನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ಮುರಿದ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಅನ್ನು ತಪ್ಪಿಸಿ.', "mr": 'दक्षिण-पश्चिम मध्ये गोंधळ टाळा; मुख्य दरवाजावर योग्य प्रकाशाची खात्री करा आणि तुटलेली इलेक्ट्रॉनिक्स टाळा.'},
+                "house": {"en": "Avoid clutter in South-West; ensure proper lighting at the main door and avoid broken electronics.", "hi": "दक्षिण-पश्चिम में कबाड़ न रखें; मुख्य द्वार पर पर्याप्त रोशनी रखें और खराब इलेक्ट्रॉनिक्स हटाएं।", "gu": "દક્ષિણ-પશ્ચિમમાં ભંગાર ન રાખવો; મુખ્ય દ્વારે પૂરતો પ્રકાશ રાખવો અને બગડેલા ઇલેક્ટ્રોનિક્સ દૂર કરવા.", "kn": 'ನೈಋತ್ಯದಲ್ಲಿ ಗೊಂದಲವನ್ನು ತಪ್ಪಿಸಿ; ಮುಖ್ಯ ಬಾಗಿಲಿನಲ್ಲಿ ಸರಿಯಾದ ಬೆಳಕನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ಮುರಿದ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಅನ್ನು ತಪ್ಪಿಸಿ.', "mr": 'दक्षिण-पश्चिम मध्ये गोंधळ टाळा; मुख्य दरवाजावर योग्य प्रकाशाची खात्री करा आणि तुटलेली इलेक्ट्रॉनिक्स टाळा.', "ta": 'தென்மேற்கில் ஒழுங்கீனம் தவிர்க்கவும்; பிரதான வாசலில் சரியான வெளிச்சத்தை உறுதிசெய்து, உடைந்த மின்னணு சாதனங்களைத் தவிர்க்கவும்.', "te": 'నైరుతిలో అయోమయాన్ని నివారించండి; ప్రధాన తలుపు వద్ద సరైన లైటింగ్ ఉండేలా చూసుకోండి మరియు విరిగిన ఎలక్ట్రానిక్స్\u200cను నివారించండి.', "bn": 'Avoid clutter in South-West; ensure proper lighting at the main door and avoid broken electronics.', "ml": 'Avoid clutter in South-West; ensure proper lighting at the main door and avoid broken electronics.', "pa": 'Avoid clutter in South-West; ensure proper lighting at the main door and avoid broken electronics.'},
 
 
 
-                "vehicle": {"en": "Keep tyres, brakes and wiring serviced regularly; place a grounding Hematite or Black Tourmaline stone.", "hi": "टायर व वायरिंग नियमित जांचें; स्थिरता हेतु वाहन में हेमेटाइट या ब्लैक टूमलाइन रखें।", "gu": "ટાયર અને વાયરિંગ નિયમિત તપાસવા; સ્થિરતા માટે હેમેટાઇટ કે બ્લેક ટૂર્મેલાઇન રાખવું.", "kn": 'ಟೈರ್\u200cಗಳು, ಬ್ರೇಕ್\u200cಗಳು ಮತ್ತು ವೈರಿಂಗ್ ಅನ್ನು ನಿಯಮಿತವಾಗಿ ಸರ್ವಿಸ್ ಮಾಡಿ; ಗ್ರೌಂಡಿಂಗ್ ಹೆಮಟೈಟ್ ಅಥವಾ ಕಪ್ಪು ಟೂರ್\u200cಮ್ಯಾಲಿನ್ ಕಲ್ಲು ಇರಿಸಿ.', "mr": 'टायर, ब्रेक आणि वायरिंगची नियमित सर्व्हिसिंग ठेवा; ग्राउंडिंग हेमॅटाइट किंवा ब्लॅक टूमलाइन स्टोन ठेवा.'},
+                "vehicle": {"en": "Keep tyres, brakes and wiring serviced regularly; place a grounding Hematite or Black Tourmaline stone.", "hi": "टायर व वायरिंग नियमित जांचें; स्थिरता हेतु वाहन में हेमेटाइट या ब्लैक टूमलाइन रखें।", "gu": "ટાયર અને વાયરિંગ નિયમિત તપાસવા; સ્થિરતા માટે હેમેટાઇટ કે બ્લેક ટૂર્મેલાઇન રાખવું.", "kn": 'ಟೈರ್\u200cಗಳು, ಬ್ರೇಕ್\u200cಗಳು ಮತ್ತು ವೈರಿಂಗ್ ಅನ್ನು ನಿಯಮಿತವಾಗಿ ಸರ್ವಿಸ್ ಮಾಡಿ; ಗ್ರೌಂಡಿಂಗ್ ಹೆಮಟೈಟ್ ಅಥವಾ ಕಪ್ಪು ಟೂರ್\u200cಮ್ಯಾಲಿನ್ ಕಲ್ಲು ಇರಿಸಿ.', "mr": 'टायर, ब्रेक आणि वायरिंगची नियमित सर्व्हिसिंग ठेवा; ग्राउंडिंग हेमॅटाइट किंवा ब्लॅक टूमलाइन स्टोन ठेवा.', "ta": 'டயர்கள், பிரேக்குகள் மற்றும் வயரிங் ஆகியவற்றை தவறாமல் சர்வீஸ் செய்யுங்கள்; ஹெமாடைட் அல்லது கருப்பு டூர்மலைன் கல்லை வைக்கவும்.', "te": 'టైర్లు, బ్రేక్\u200cలు మరియు వైరింగ్\u200cలను క్రమం తప్పకుండా సర్వీసింగ్ చేయండి; గ్రౌండింగ్ హెమటైట్ లేదా బ్లాక్ టూర్మాలిన్ రాయిని ఉంచండి.', "bn": 'Keep tyres, brakes and wiring serviced regularly; place a grounding Hematite or Black Tourmaline stone.', "ml": 'Keep tyres, brakes and wiring serviced regularly; place a grounding Hematite or Black Tourmaline stone.', "pa": 'Keep tyres, brakes and wiring serviced regularly; place a grounding Hematite or Black Tourmaline stone.'},
 
 
 
@@ -14924,11 +15734,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Activate North zone with green plants (Money Plant / Tulsi) to boost business, communication and cash flow.", "hi": "उत्तर दिशा में हरे पौधे (मनी प्लांट/तुलसी) रखें ताकि व्यापार और धन प्रवाह बढ़े।", "gu": "ઉત્તર દિશામાં લીલા છોડ (મની પ્લાન્ટ/તુલસી) રાખવાથી વેપાર અને ધન પ્રવાહ વધે છે.", "kn": 'ವ್ಯಾಪಾರ, ಸಂವಹನ ಮತ್ತು ಹಣದ ಹರಿವನ್ನು ಹೆಚ್ಚಿಸಲು ಹಸಿರು ಸಸ್ಯಗಳೊಂದಿಗೆ (ಮನಿ ಪ್ಲಾಂಟ್ / ತುಳಸಿ) ಉತ್ತರ ವಲಯವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.', "mr": 'व्यवसाय, दळणवळण आणि रोख प्रवाह वाढवण्यासाठी ग्रीन प्लांट (मनी प्लांट / तुळशी) सह उत्तर क्षेत्र सक्रिय करा.'},
+                "house": {"en": "Activate North zone with green plants (Money Plant / Tulsi) to boost business, communication and cash flow.", "hi": "उत्तर दिशा में हरे पौधे (मनी प्लांट/तुलसी) रखें ताकि व्यापार और धन प्रवाह बढ़े।", "gu": "ઉત્તર દિશામાં લીલા છોડ (મની પ્લાન્ટ/તુલસી) રાખવાથી વેપાર અને ધન પ્રવાહ વધે છે.", "kn": 'ವ್ಯಾಪಾರ, ಸಂವಹನ ಮತ್ತು ಹಣದ ಹರಿವನ್ನು ಹೆಚ್ಚಿಸಲು ಹಸಿರು ಸಸ್ಯಗಳೊಂದಿಗೆ (ಮನಿ ಪ್ಲಾಂಟ್ / ತುಳಸಿ) ಉತ್ತರ ವಲಯವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.', "mr": 'व्यवसाय, दळणवळण आणि रोख प्रवाह वाढवण्यासाठी ग्रीन प्लांट (मनी प्लांट / तुळशी) सह उत्तर क्षेत्र सक्रिय करा.', "ta": 'வணிகம், தகவல் தொடர்பு மற்றும் பணப்புழக்கத்தை அதிகரிக்க பச்சை தாவரங்களுடன் (மணி பிளாண்ட் / துளசி) வடக்கு மண்டலத்தை செயல்படுத்தவும்.', "te": 'వ్యాపారం, కమ్యూనికేషన్ మరియు నగదు ప్రవాహాన్ని పెంచడానికి గ్రీన్ ప్లాంట్\u200cలతో (మనీ ప్లాంట్ / తులసి) నార్త్ జోన్\u200cను యాక్టివేట్ చేయండి.', "bn": 'Activate North zone with green plants (Money Plant / Tulsi) to boost business, communication and cash flow.', "ml": 'Activate North zone with green plants (Money Plant / Tulsi) to boost business, communication and cash flow.', "pa": 'Activate North zone with green plants (Money Plant / Tulsi) to boost business, communication and cash flow.'},
 
 
 
-                "vehicle": {"en": "Keep a Green Aventurine stone in the glovebox/dashboard for profitable business travel & clarity.", "hi": "व्यापारिक यात्राओं में लाभ हेतु डैशबोर्ड में ग्रीन एवेंचुरिन क्रिस्टल रखें।", "gu": "વ્યાપારિક મુસાફરીમાં લાભ માટે ડેશબોર્ડમાં ગ્રીન એવેન્ચુરિન ક્રિસ્ટલ રાખવો.", "kn": 'ಲಾಭದಾಯಕ ವ್ಯಾಪಾರ ಪ್ರಯಾಣ ಮತ್ತು ಸ್ಪಷ್ಟತೆಗಾಗಿ ಗ್ಲೋವ್\u200cಬಾಕ್ಸ್/ಡ್ಯಾಶ್\u200cಬೋರ್ಡ್\u200cನಲ್ಲಿ ಹಸಿರು ಅವೆಂಚುರಿನ್ ಕಲ್ಲನ್ನು ಇರಿಸಿ.', "mr": 'फायदेशीर व्यावसायिक प्रवास आणि स्पष्टतेसाठी ग्लोव्हबॉक्स/डॅशबोर्डमध्ये ग्रीन ॲव्हेंच्युरिन स्टोन ठेवा.'},
+                "vehicle": {"en": "Keep a Green Aventurine stone in the glovebox/dashboard for profitable business travel & clarity.", "hi": "व्यापारिक यात्राओं में लाभ हेतु डैशबोर्ड में ग्रीन एवेंचुरिन क्रिस्टल रखें।", "gu": "વ્યાપારિક મુસાફરીમાં લાભ માટે ડેશબોર્ડમાં ગ્રીન એવેન્ચુરિન ક્રિસ્ટલ રાખવો.", "kn": 'ಲಾಭದಾಯಕ ವ್ಯಾಪಾರ ಪ್ರಯಾಣ ಮತ್ತು ಸ್ಪಷ್ಟತೆಗಾಗಿ ಗ್ಲೋವ್\u200cಬಾಕ್ಸ್/ಡ್ಯಾಶ್\u200cಬೋರ್ಡ್\u200cನಲ್ಲಿ ಹಸಿರು ಅವೆಂಚುರಿನ್ ಕಲ್ಲನ್ನು ಇರಿಸಿ.', "mr": 'फायदेशीर व्यावसायिक प्रवास आणि स्पष्टतेसाठी ग्लोव्हबॉक्स/डॅशबोर्डमध्ये ग्रीन ॲव्हेंच्युरिन स्टोन ठेवा.', "ta": 'லாபகரமான வணிகப் பயணம் மற்றும் தெளிவுக்காக கையுறை பெட்டி/டாஷ்போர்டில் பச்சை அவென்டுரைன் கல்லை வைத்திருங்கள்.', "te": 'Keep a Green Aventurine stone in the glovebox/dashboard for profitable business travel & clarity.', "bn": 'Keep a Green Aventurine stone in the glovebox/dashboard for profitable business travel & clarity.', "ml": 'Keep a Green Aventurine stone in the glovebox/dashboard for profitable business travel & clarity.', "pa": 'Keep a Green Aventurine stone in the glovebox/dashboard for profitable business travel & clarity.'},
 
 
 
@@ -14940,11 +15750,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Enhance South-East & entrance with clean white/pastel accents, pleasant aroma, and soft warm lighting.", "hi": "आग्नेय कोण और मुख्य द्वार को स्वच्छ, सुगंधित और हल्के सफेद/पेस्टल रंग से सजाएं।", "gu": "અગ્નિ ખૂણો અને મુખ્ય દ્વાર સ્વચ્છ, સુગંધિત અને આછા સફેદ/પેસ્ટલ રંગથી સજાવવા.", "kn": 'ಶುಭ್ರವಾದ ಬಿಳಿ/ನೀಲಿಬಣ್ಣದ ಉಚ್ಚಾರಣೆಗಳು, ಆಹ್ಲಾದಕರ ಪರಿಮಳ ಮತ್ತು ಮೃದುವಾದ ಬೆಚ್ಚಗಿನ ಬೆಳಕಿನೊಂದಿಗೆ ಆಗ್ನೇಯ ಮತ್ತು ಪ್ರವೇಶವನ್ನು ವರ್ಧಿಸಿ.', "mr": 'स्वच्छ पांढरे/पेस्टल उच्चारण, आनंददायी सुगंध आणि मऊ उबदार प्रकाशासह दक्षिण-पूर्व आणि प्रवेशद्वार वाढवा.'},
+                "house": {"en": "Enhance South-East & entrance with clean white/pastel accents, pleasant aroma, and soft warm lighting.", "hi": "आग्नेय कोण और मुख्य द्वार को स्वच्छ, सुगंधित और हल्के सफेद/पेस्टल रंग से सजाएं।", "gu": "અગ્નિ ખૂણો અને મુખ્ય દ્વાર સ્વચ્છ, સુગંધિત અને આછા સફેદ/પેસ્ટલ રંગથી સજાવવા.", "kn": 'ಶುಭ್ರವಾದ ಬಿಳಿ/ನೀಲಿಬಣ್ಣದ ಉಚ್ಚಾರಣೆಗಳು, ಆಹ್ಲಾದಕರ ಪರಿಮಳ ಮತ್ತು ಮೃದುವಾದ ಬೆಚ್ಚಗಿನ ಬೆಳಕಿನೊಂದಿಗೆ ಆಗ್ನೇಯ ಮತ್ತು ಪ್ರವೇಶವನ್ನು ವರ್ಧಿಸಿ.', "mr": 'स्वच्छ पांढरे/पेस्टल उच्चारण, आनंददायी सुगंध आणि मऊ उबदार प्रकाशासह दक्षिण-पूर्व आणि प्रवेशद्वार वाढवा.', "ta": 'சுத்தமான வெள்ளை/வெளிர் நிற உச்சரிப்புகள், இனிமையான நறுமணம் மற்றும் மென்மையான சூடான விளக்குகளுடன் தென்கிழக்கு & நுழைவாயிலை மேம்படுத்தவும்.', "te": 'శుభ్రమైన తెలుపు/పాస్టెల్ స్వరాలు, ఆహ్లాదకరమైన వాసన మరియు మృదువైన వెచ్చని లైటింగ్\u200cతో సౌత్-ఈస్ట్ & ప్రవేశాన్ని మెరుగుపరచండి.', "bn": 'Enhance South-East & entrance with clean white/pastel accents, pleasant aroma, and soft warm lighting.', "ml": 'Enhance South-East & entrance with clean white/pastel accents, pleasant aroma, and soft warm lighting.', "pa": 'Enhance South-East & entrance with clean white/pastel accents, pleasant aroma, and soft warm lighting.'},
 
 
 
-                "vehicle": {"en": "Keep a Clear Quartz or Rose Quartz inside for luxury, comfort, and harmonious family rides.", "hi": "पारिवारिक सुख व आरामदायक यात्रा हेतु वाहन में क्लियर क्वार्ट्ज या रोज़ क्वार्ट्ज रखें।", "gu": "પારિવારિક સુખ અને આરામદાયક મુસાફરી માટે ક્લિયર ક્વાર્ટ્ઝ કે રોઝ ક્વાર્ટ્ઝ રાખવો.", "kn": 'ಐಷಾರಾಮಿ, ಸೌಕರ್ಯ ಮತ್ತು ಸಾಮರಸ್ಯದ ಕುಟುಂಬ ಸವಾರಿಗಳಿಗಾಗಿ ಒಳಗೆ ಸ್ಪಷ್ಟವಾದ ಸ್ಫಟಿಕ ಶಿಲೆ ಅಥವಾ ಗುಲಾಬಿ ಸ್ಫಟಿಕ ಶಿಲೆಯನ್ನು ಇರಿಸಿ.', "mr": 'लक्झरी, आराम आणि सामंजस्यपूर्ण कौटुंबिक राइडसाठी आत क्लिअर क्वार्ट्ज किंवा रोझ क्वार्ट्ज ठेवा.'},
+                "vehicle": {"en": "Keep a Clear Quartz or Rose Quartz inside for luxury, comfort, and harmonious family rides.", "hi": "पारिवारिक सुख व आरामदायक यात्रा हेतु वाहन में क्लियर क्वार्ट्ज या रोज़ क्वार्ट्ज रखें।", "gu": "પારિવારિક સુખ અને આરામદાયક મુસાફરી માટે ક્લિયર ક્વાર્ટ્ઝ કે રોઝ ક્વાર્ટ્ઝ રાખવો.", "kn": 'ಐಷಾರಾಮಿ, ಸೌಕರ್ಯ ಮತ್ತು ಸಾಮರಸ್ಯದ ಕುಟುಂಬ ಸವಾರಿಗಳಿಗಾಗಿ ಒಳಗೆ ಸ್ಪಷ್ಟವಾದ ಸ್ಫಟಿಕ ಶಿಲೆ ಅಥವಾ ಗುಲಾಬಿ ಸ್ಫಟಿಕ ಶಿಲೆಯನ್ನು ಇರಿಸಿ.', "mr": 'लक्झरी, आराम आणि सामंजस्यपूर्ण कौटुंबिक राइडसाठी आत क्लिअर क्वार्ट्ज किंवा रोझ क्वार्ट्ज ठेवा.', "ta": 'ஆடம்பர, வசதி மற்றும் இணக்கமான குடும்ப சவாரிகளுக்கு தெளிவான குவார்ட்ஸ் அல்லது ரோஸ் குவார்ட்ஸை உள்ளே வைக்கவும்.', "te": 'లగ్జరీ, సౌకర్యం మరియు శ్రావ్యమైన కుటుంబ సవారీల కోసం క్లియర్ క్వార్ట్జ్ లేదా రోజ్ క్వార్ట్జ్\u200cని లోపల ఉంచండి.', "bn": 'Keep a Clear Quartz or Rose Quartz inside for luxury, comfort, and harmonious family rides.', "ml": 'Keep a Clear Quartz or Rose Quartz inside for luxury, comfort, and harmonious family rides.', "pa": 'Keep a Clear Quartz or Rose Quartz inside for luxury, comfort, and harmonious family rides.'},
 
 
 
@@ -14956,11 +15766,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Keep a serene meditation/reading space in North-East; use soft earthy tones and avoid noisy clutter.", "hi": "ईशान कोण में शांत ध्यान/अध्ययन कक्ष रखें; हल्के प्राकृतिक रंग प्रयोग करें।", "gu": "ઈશાન ખૂણામાં શાંત ધ્યાન/વાંચન સ્થાન રાખવું; હળવા કુદરતી રંગો વાપરવા.", "kn": 'ಈಶಾನ್ಯದಲ್ಲಿ ಪ್ರಶಾಂತವಾದ ಧ್ಯಾನ/ಓದುವ ಜಾಗವನ್ನು ಇರಿಸಿ; ಮೃದುವಾದ ಮಣ್ಣಿನ ಟೋನ್ಗಳನ್ನು ಬಳಸಿ ಮತ್ತು ಗದ್ದಲದ ಅಸ್ತವ್ಯಸ್ತತೆಯನ್ನು ತಪ್ಪಿಸಿ.', "mr": 'ईशान्येला शांत ध्यान/वाचन जागा ठेवा; मऊ मातीचे टोन वापरा आणि गोंगाट करणारा गोंधळ टाळा.'},
+                "house": {"en": "Keep a serene meditation/reading space in North-East; use soft earthy tones and avoid noisy clutter.", "hi": "ईशान कोण में शांत ध्यान/अध्ययन कक्ष रखें; हल्के प्राकृतिक रंग प्रयोग करें।", "gu": "ઈશાન ખૂણામાં શાંત ધ્યાન/વાંચન સ્થાન રાખવું; હળવા કુદરતી રંગો વાપરવા.", "kn": 'ಈಶಾನ್ಯದಲ್ಲಿ ಪ್ರಶಾಂತವಾದ ಧ್ಯಾನ/ಓದುವ ಜಾಗವನ್ನು ಇರಿಸಿ; ಮೃದುವಾದ ಮಣ್ಣಿನ ಟೋನ್ಗಳನ್ನು ಬಳಸಿ ಮತ್ತು ಗದ್ದಲದ ಅಸ್ತವ್ಯಸ್ತತೆಯನ್ನು ತಪ್ಪಿಸಿ.', "mr": 'ईशान्येला शांत ध्यान/वाचन जागा ठेवा; मऊ मातीचे टोन वापरा आणि गोंगाट करणारा गोंधळ टाळा.', "ta": 'வடகிழக்கில் அமைதியான தியானம்/வாசிப்பு இடத்தை வைத்திருங்கள்; மென்மையான மண் டோன்களைப் பயன்படுத்துங்கள் மற்றும் சத்தமில்லாத ஒழுங்கீனத்தைத் தவிர்க்கவும்.', "te": 'ఈశాన్యంలో ప్రశాంతమైన ధ్యానం/పఠన స్థలాన్ని ఉంచండి; మృదువైన మట్టి టోన్లను ఉపయోగించండి మరియు ధ్వనించే అయోమయాన్ని నివారించండి.', "bn": 'Keep a serene meditation/reading space in North-East; use soft earthy tones and avoid noisy clutter.', "ml": 'Keep a serene meditation/reading space in North-East; use soft earthy tones and avoid noisy clutter.', "pa": 'Keep a serene meditation/reading space in North-East; use soft earthy tones and avoid noisy clutter.'},
 
 
 
-                "vehicle": {"en": "Place a small Amethyst or Ketu-balancing brass Swastik for focus and calm highway driving.", "hi": "एकाग्रता व शांत ड्राइविंग हेतु छोटा एमेथिस्ट या पीतल का स्वस्तिक रखें।", "gu": "એકાग्रता અને શાંત ડ્રાઇવિંગ માટે નાનો એમેથિસ્ટ કે પિત્તળનો સ્વસ્તિક રાખવો.", "kn": 'ಗಮನ ಮತ್ತು ಶಾಂತ ಹೆದ್ದಾರಿ ಚಾಲನೆಗಾಗಿ ಸಣ್ಣ ಅಮೆಥಿಸ್ಟ್ ಅಥವಾ ಕೇತು-ಸಮತೋಲನ ಹಿತ್ತಾಳೆ ಸ್ವಸ್ತಿಕ್ ಅನ್ನು ಇರಿಸಿ.', "mr": 'फोकस आणि शांत हायवे ड्रायव्हिंगसाठी एक लहान ॲमेथिस्ट किंवा केतू-संतुलित ब्रास स्वस्तिक ठेवा.'},
+                "vehicle": {"en": "Place a small Amethyst or Ketu-balancing brass Swastik for focus and calm highway driving.", "hi": "एकाग्रता व शांत ड्राइविंग हेतु छोटा एमेथिस्ट या पीतल का स्वस्तिक रखें।", "gu": "એકાग्रता અને શાંત ડ્રાઇવિંગ માટે નાનો એમેથિસ્ટ કે પિત્તળનો સ્વસ્તિક રાખવો.", "kn": 'ಗಮನ ಮತ್ತು ಶಾಂತ ಹೆದ್ದಾರಿ ಚಾಲನೆಗಾಗಿ ಸಣ್ಣ ಅಮೆಥಿಸ್ಟ್ ಅಥವಾ ಕೇತು-ಸಮತೋಲನ ಹಿತ್ತಾಳೆ ಸ್ವಸ್ತಿಕ್ ಅನ್ನು ಇರಿಸಿ.', "mr": 'फोकस आणि शांत हायवे ड्रायव्हिंगसाठी एक लहान ॲमेथिस्ट किंवा केतू-संतुलित ब्रास स्वस्तिक ठेवा.', "ta": 'ஃபோகஸ் மற்றும் அமைதியான நெடுஞ்சாலை ஓட்டுவதற்கு ஒரு சிறிய செவ்வந்தி அல்லது கேது சமநிலை பித்தளை ஸ்வஸ்திக் வைக்கவும்.', "te": 'ఫోకస్ మరియు ప్రశాంతమైన హైవే డ్రైవింగ్ కోసం చిన్న అమెథిస్ట్ లేదా కేతు-బ్యాలెన్సింగ్ బ్రాస్ స్వస్తిక్ ఉంచండి.', "bn": 'Place a small Amethyst or Ketu-balancing brass Swastik for focus and calm highway driving.', "ml": 'Place a small Amethyst or Ketu-balancing brass Swastik for focus and calm highway driving.', "pa": 'Place a small Amethyst or Ketu-balancing brass Swastik for focus and calm highway driving.'},
 
 
 
@@ -14972,11 +15782,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Keep South-West heavy & well-organized, staircases/shoes tidy, and entrance well-lit for steady wealth.", "hi": "नैऋत्य (दक्षिण-पश्चिम) को व्यवस्थित व भारी रखें, जूते-चप्पल व सीढ़ियां साफ रखें।", "gu": "નૈઋત્ય (દક્ષિણ-પશ્ચિમ) વ્યવસ્થિત અને ભારે રાખવો, બૂટ-ચંપલ તથા સીડી સ્વચ્છ રાખવી.", "kn": 'ನೈರುತ್ಯ-ಪಶ್ಚಿಮವನ್ನು ಭಾರವಾಗಿ ಮತ್ತು ಸುಸಂಘಟಿತವಾಗಿ ಇರಿಸಿ, ಮೆಟ್ಟಿಲುಗಳು/ಬೂಟುಗಳನ್ನು ಅಚ್ಚುಕಟ್ಟಾಗಿ ಇರಿಸಿ ಮತ್ತು ಸ್ಥಿರ ಸಂಪತ್ತಿಗೆ ಪ್ರವೇಶವನ್ನು ಚೆನ್ನಾಗಿ ಬೆಳಗಿಸಿ.', "mr": 'स्थिर संपत्तीसाठी दक्षिण-पश्चिम जड आणि सुव्यवस्थित, जिने/शूज नीटनेटके ठेवा आणि प्रवेशद्वार व्यवस्थित ठेवा.'},
+                "house": {"en": "Keep South-West heavy & well-organized, staircases/shoes tidy, and entrance well-lit for steady wealth.", "hi": "नैऋत्य (दक्षिण-पश्चिम) को व्यवस्थित व भारी रखें, जूते-चप्पल व सीढ़ियां साफ रखें।", "gu": "નૈઋત્ય (દક્ષિણ-પશ્ચિમ) વ્યવસ્થિત અને ભારે રાખવો, બૂટ-ચંપલ તથા સીડી સ્વચ્છ રાખવી.", "kn": 'ನೈರುತ್ಯ-ಪಶ್ಚಿಮವನ್ನು ಭಾರವಾಗಿ ಮತ್ತು ಸುಸಂಘಟಿತವಾಗಿ ಇರಿಸಿ, ಮೆಟ್ಟಿಲುಗಳು/ಬೂಟುಗಳನ್ನು ಅಚ್ಚುಕಟ್ಟಾಗಿ ಇರಿಸಿ ಮತ್ತು ಸ್ಥಿರ ಸಂಪತ್ತಿಗೆ ಪ್ರವೇಶವನ್ನು ಚೆನ್ನಾಗಿ ಬೆಳಗಿಸಿ.', "mr": 'स्थिर संपत्तीसाठी दक्षिण-पश्चिम जड आणि सुव्यवस्थित, जिने/शूज नीटनेटके ठेवा आणि प्रवेशद्वार व्यवस्थित ठेवा.', "ta": 'தென்மேற்குப் பகுதியைக் கனமானதாகவும், ஒழுங்கமைக்கப்பட்டதாகவும், படிக்கட்டுகள்/காலணிகளை நேர்த்தியாகவும், நுழைவாயிலை நன்கு ஒளிரச் செய்யவும்.', "te": 'స్థిరమైన సంపద కోసం నైరుతి-పశ్చిమ భారీగా & చక్కగా వ్యవస్థీకృతంగా, మెట్లు/పాదరక్షలు చక్కగా, మరియు ప్రవేశ ద్వారం బాగా వెలుతురులో ఉంచండి.', "bn": 'Keep South-West heavy & well-organized, staircases/shoes tidy, and entrance well-lit for steady wealth.', "ml": 'Keep South-West heavy & well-organized, staircases/shoes tidy, and entrance well-lit for steady wealth.', "pa": 'Keep South-West heavy & well-organized, staircases/shoes tidy, and entrance well-lit for steady wealth.'},
 
 
 
-                "vehicle": {"en": "Keep the vehicle clean inside-out and service on schedule; keep a Blue Sapphire-toned or Pyrite token.", "hi": "वाहन को हमेशा साफ रखें और समय पर सर्विस कराएं; पायराइट क्रिस्टल साथ रखें।", "gu": "વાહન હંમેશા સ્વચ્છ રાખવું અને સમયસર સર્વિસ કરાવવી; પાયરાઇટ ક્રિસ્ટલ સાથે રાખવો.", "kn": 'ವಾಹನವನ್ನು ಒಳಗೆ-ಹೊರಗೆ ಸ್ವಚ್ಛವಾಗಿಡಿ ಮತ್ತು ನಿಗದಿತ ಸಮಯಕ್ಕೆ ಸೇವೆ ಸಲ್ಲಿಸಿ; ನೀಲಿ ನೀಲಮಣಿ-ಟೋನ್ ಅಥವಾ ಪೈರೈಟ್ ಟೋಕನ್ ಅನ್ನು ಇರಿಸಿ.', "mr": 'वाहन आतून स्वच्छ ठेवा आणि वेळापत्रकानुसार सेवा द्या; ब्लू सॅफायर टोन्ड किंवा पायराइट टोकन ठेवा.'},
+                "vehicle": {"en": "Keep the vehicle clean inside-out and service on schedule; keep a Blue Sapphire-toned or Pyrite token.", "hi": "वाहन को हमेशा साफ रखें और समय पर सर्विस कराएं; पायराइट क्रिस्टल साथ रखें।", "gu": "વાહન હંમેશા સ્વચ્છ રાખવું અને સમયસર સર્વિસ કરાવવી; પાયરાઇટ ક્રિસ્ટલ સાથે રાખવો.", "kn": 'ವಾಹನವನ್ನು ಒಳಗೆ-ಹೊರಗೆ ಸ್ವಚ್ಛವಾಗಿಡಿ ಮತ್ತು ನಿಗದಿತ ಸಮಯಕ್ಕೆ ಸೇವೆ ಸಲ್ಲಿಸಿ; ನೀಲಿ ನೀಲಮಣಿ-ಟೋನ್ ಅಥವಾ ಪೈರೈಟ್ ಟೋಕನ್ ಅನ್ನು ಇರಿಸಿ.', "mr": 'वाहन आतून स्वच्छ ठेवा आणि वेळापत्रकानुसार सेवा द्या; ब्लू सॅफायर टोन्ड किंवा पायराइट टोकन ठेवा.', "ta": 'வாகனத்தை உள்ளேயும் வெளியேயும் சுத்தமாக வைத்திருங்கள் மற்றும் அட்டவணைப்படி சேவை செய்யுங்கள்; நீல சபையர்-டோக்கன் அல்லது பைரைட் டோக்கனை வைத்திருங்கள்.', "te": 'వాహనం లోపల-బయట శుభ్రంగా ఉంచండి మరియు షెడ్యూల్ ప్రకారం సేవ చేయండి; బ్లూ నీలమణి-టోన్ లేదా పైరైట్ టోకెన్ ఉంచండి.', "bn": 'Keep the vehicle clean inside-out and service on schedule; keep a Blue Sapphire-toned or Pyrite token.', "ml": 'Keep the vehicle clean inside-out and service on schedule; keep a Blue Sapphire-toned or Pyrite token.', "pa": 'Keep the vehicle clean inside-out and service on schedule; keep a Blue Sapphire-toned or Pyrite token.'},
 
 
 
@@ -14988,11 +15798,11 @@ def analyze_house_and_vehicle(
 
 
 
-                "house": {"en": "Balance South/South-East energy with warm lighting, keep kitchen tidy, and avoid sharp red-on-red excess.", "hi": "दक्षिण/आग्नेय दिशा में संतुलित रोशनी और रसोई को व्यवस्थित रखें; अत्यधिक लाल रंग से बचें।", "gu": "દક્ષિણ/અગ્નિ દિશામાં સંતુલિત પ્રકાશ અને રસોડું વ્યવસ્થિત રાખવું; વધુ પડતા લાલ રંગથી બચવું.", "kn": 'ಬೆಚ್ಚಗಿನ ಬೆಳಕಿನೊಂದಿಗೆ ದಕ್ಷಿಣ/ಆಗ್ನೇಯ ಶಕ್ತಿಯನ್ನು ಸಮತೋಲನಗೊಳಿಸಿ, ಅಡುಗೆಮನೆಯನ್ನು ಅಚ್ಚುಕಟ್ಟಾಗಿ ಇರಿಸಿ ಮತ್ತು ತೀಕ್ಷ್ಣವಾದ ಕೆಂಪು-ಕೆಂಪು-ಹೆಚ್ಚುವರಿಯನ್ನು ತಪ್ಪಿಸಿ.', "mr": 'उबदार प्रकाशासह दक्षिण/दक्षिण-पूर्व ऊर्जा संतुलित करा, स्वयंपाकघर नीटनेटका ठेवा आणि लाल-लाल-लाल जादा टाळा.'},
+                "house": {"en": "Balance South/South-East energy with warm lighting, keep kitchen tidy, and avoid sharp red-on-red excess.", "hi": "दक्षिण/आग्नेय दिशा में संतुलित रोशनी और रसोई को व्यवस्थित रखें; अत्यधिक लाल रंग से बचें।", "gu": "દક્ષિણ/અગ્નિ દિશામાં સંતુલિત પ્રકાશ અને રસોડું વ્યવસ્થિત રાખવું; વધુ પડતા લાલ રંગથી બચવું.", "kn": 'ಬೆಚ್ಚಗಿನ ಬೆಳಕಿನೊಂದಿಗೆ ದಕ್ಷಿಣ/ಆಗ್ನೇಯ ಶಕ್ತಿಯನ್ನು ಸಮತೋಲನಗೊಳಿಸಿ, ಅಡುಗೆಮನೆಯನ್ನು ಅಚ್ಚುಕಟ್ಟಾಗಿ ಇರಿಸಿ ಮತ್ತು ತೀಕ್ಷ್ಣವಾದ ಕೆಂಪು-ಕೆಂಪು-ಹೆಚ್ಚುವರಿಯನ್ನು ತಪ್ಪಿಸಿ.', "mr": 'उबदार प्रकाशासह दक्षिण/दक्षिण-पूर्व ऊर्जा संतुलित करा, स्वयंपाकघर नीटनेटका ठेवा आणि लाल-लाल-लाल जादा टाळा.', "ta": 'சூடான விளக்குகளுடன் தெற்கு/தென்கிழக்கு ஆற்றலைச் சமப்படுத்தவும், சமையலறையை நேர்த்தியாக வைத்திருக்கவும், சிவப்பு-சிவப்பு அதிகமாக இருப்பதைத் தவிர்க்கவும்.', "te": 'వెచ్చని లైటింగ్\u200cతో సౌత్/సౌత్-ఈస్ట్ ఎనర్జీని బ్యాలెన్స్ చేయండి, వంటగదిని చక్కగా ఉంచండి మరియు పదునైన ఎరుపు-ఎరుపు రంగును నివారించండి.', "bn": 'Balance South/South-East energy with warm lighting, keep kitchen tidy, and avoid sharp red-on-red excess.', "ml": 'Balance South/South-East energy with warm lighting, keep kitchen tidy, and avoid sharp red-on-red excess.', "pa": 'Balance South/South-East energy with warm lighting, keep kitchen tidy, and avoid sharp red-on-red excess.'},
 
 
 
-                "vehicle": {"en": "Avoid aggressive speeding; keep a small copper Hanuman Yantra or Red Jasper for protection.", "hi": "तेज गति से बचें; सुरक्षा हेतु तांबे का छोटा हनुमान यंत्र या रेड जैस्पर रखें।", "gu": "વધુ પડતી ઝડપ ટાળવી; સુરક્ષા માટે તાંબાનું નાનું હનુમાન યંત્ર કે રેડ જેસ્પર રાખવું.", "kn": 'ಆಕ್ರಮಣಕಾರಿ ವೇಗವನ್ನು ತಪ್ಪಿಸಿ; ರಕ್ಷಣೆಗಾಗಿ ಸಣ್ಣ ತಾಮ್ರದ ಹನುಮಾನ್ ಯಂತ್ರ ಅಥವಾ ಕೆಂಪು ಜಾಸ್ಪರ್ ಅನ್ನು ಇರಿಸಿ.', "mr": 'आक्रमक वेग टाळा; संरक्षणासाठी लहान तांब्याचे हनुमान यंत्र किंवा लाल जास्पर ठेवा.'},
+                "vehicle": {"en": "Avoid aggressive speeding; keep a small copper Hanuman Yantra or Red Jasper for protection.", "hi": "तेज गति से बचें; सुरक्षा हेतु तांबे का छोटा हनुमान यंत्र या रेड जैस्पर रखें।", "gu": "વધુ પડતી ઝડપ ટાળવી; સુરક્ષા માટે તાંબાનું નાનું હનુમાન યંત્ર કે રેડ જેસ્પર રાખવું.", "kn": 'ಆಕ್ರಮಣಕಾರಿ ವೇಗವನ್ನು ತಪ್ಪಿಸಿ; ರಕ್ಷಣೆಗಾಗಿ ಸಣ್ಣ ತಾಮ್ರದ ಹನುಮಾನ್ ಯಂತ್ರ ಅಥವಾ ಕೆಂಪು ಜಾಸ್ಪರ್ ಅನ್ನು ಇರಿಸಿ.', "mr": 'आक्रमक वेग टाळा; संरक्षणासाठी लहान तांब्याचे हनुमान यंत्र किंवा लाल जास्पर ठेवा.', "ta": 'ஆக்கிரமிப்பு வேகத்தைத் தவிர்க்கவும்; பாதுகாப்பிற்காக ஒரு சிறிய செப்பு ஹனுமான் யந்திரம் அல்லது சிவப்பு ஜாஸ்பர் வைத்திருங்கள்.', "te": 'దూకుడు వేగాన్ని నివారించండి; రక్షణ కోసం చిన్న రాగి హనుమాన్ యంత్రం లేదా రెడ్ జాస్పర్ ఉంచండి.', "bn": 'Avoid aggressive speeding; keep a small copper Hanuman Yantra or Red Jasper for protection.', "ml": 'Avoid aggressive speeding; keep a small copper Hanuman Yantra or Red Jasper for protection.', "pa": 'Avoid aggressive speeding; keep a small copper Hanuman Yantra or Red Jasper for protection.'},
 
 
 
@@ -15020,7 +15830,7 @@ def analyze_house_and_vehicle(
 
 
 
-            verdict = {"en": "Good & Auspicious Match (70+)", "hi": "शुभ एवं अनुकूल मिलान (70+)", "gu": "શુભ અને અનુકૂળ મેચ (70+)", "kn": 'ಉತ್ತಮ ಮತ್ತು ಮಂಗಳಕರ ಹೊಂದಾಣಿಕೆ (70+)', "mr": 'चांगला आणि शुभ जुळणी (७०+)'}[lang]
+            verdict = {"en": "Good & Auspicious Match (70+)", "hi": "शुभ एवं अनुकूल मिलान (70+)", "gu": "શુભ અને અનુકૂળ મેચ (70+)", "kn": 'ಉತ್ತಮ ಮತ್ತು ಮಂಗಳಕರ ಹೊಂದಾಣಿಕೆ (70+)', "mr": 'चांगला आणि शुभ जुळणी (७०+)', "ta": 'நல்ல & மங்களப் பொருத்தம் (70+)', "te": 'మంచి & శుభ మ్యాచ్ (70+)', "bn": 'Good & Auspicious Match (70+)', "ml": 'Good & Auspicious Match (70+)', "pa": 'Good & Auspicious Match (70+)'}[lang]
 
 
 
@@ -15039,7 +15849,12 @@ def analyze_house_and_vehicle(
                  "gu": f"આ નંબર પહેલેથી જ શુભ છે! વધુ સમૃદ્ધિ માટે પિત્તળની નેમપ્લેટ લગાવવી, ગુરુવાર/શુક્રવારે ઘી/કપૂરનો દીવો કરવો અને {best_nums[0]} કે {best_nums[-1]} ઊર્જા વધારવી.",
 
                  "kn": f"ಈಗಾಗಲೇ ಜೋಡಿಸಲಾಗಿದೆ! ಇನ್ನೂ ಬಲವಾದ ಸಮೃದ್ಧಿಗಾಗಿ, ಸ್ವಚ್ಛವಾದ ಹಿತ್ತಾಳೆಯ ನಾಮಫಲಕವನ್ನು ಇರಿಸಿ, ಗುರುವಾರ/ಶುಕ್ರವಾರದಂದು ತುಪ್ಪ/ಕರ್ಪೂರದ ದೀಪವನ್ನು ಬೆಳಗಿಸಿ ಮತ್ತು {best_nums[0]} ಅಥವಾ {best_nums[-1]} ಉಚ್ಚಾರಣೆಗಳೊಂದಿಗೆ ಮನೆಗೆ ಶಕ್ತಿ ತುಂಬಿರಿ.",
-                 "mr": f"आधीच संरेखित! आणखी मजबूत समृद्धीसाठी, स्वच्छ पितळी नेमप्लेट लावा, गुरुवार/शुक्रवारी तुप/कापूरचा दिवा लावा आणि {best_nums[0]} किंवा {best_nums[-1]} उच्चारांनी घराला ऊर्जा द्या."}
+                 "mr": f"आधीच संरेखित! आणखी मजबूत समृद्धीसाठी, स्वच्छ पितळी नेमप्लेट लावा, गुरुवार/शुक्रवारी तुप/कापूरचा दिवा लावा आणि {best_nums[0]} किंवा {best_nums[-1]} उच्चारांनी घराला ऊर्जा द्या.",
+                 "ta": f"ஏற்கனவே சீரமைக்கப்பட்டது! இன்னும் வலுவான செழிப்புக்காக, சுத்தமான பித்தளை பெயர் பலகையை வைத்து, வியாழன்/வெள்ளிக்கிழமைகளில் நெய்/கற்பூர விளக்கை ஏற்றி, {best_nums[0]} அல்லது {best_nums[-1]} உச்சரிப்புகளுடன் வீட்டை உற்சாகப்படுத்துங்கள்.",
+                 "te": f"ఇప్పటికే సమలేఖనం చేయబడింది! మరింత బలమైన శ్రేయస్సు కోసం, శుభ్రమైన ఇత్తడి నేమ్‌ప్లేట్‌ను ఉంచండి, గురువారాలు/శుక్రవారాల్లో నెయ్యి/కర్పూరం దీపాన్ని వెలిగించండి మరియు {best_nums[0]} లేదా {best_nums[-1]} యాసలతో ఇంటిని ఉత్తేజపరచండి.",
+                 "bn": f"ইতিমধ্যে সারিবদ্ধ! আরও শক্তিশালী সমৃদ্ধির জন্য, একটি পরিষ্কার পিতলের নেমপ্লেট রাখুন, বৃহস্পতিবার/শুক্রবার একটি ঘি/কর্পূর বাতি জ্বালান এবং {best_nums[0]} বা {best_nums[-1]} উচ্চারণে বাড়িটিকে উজ্জীবিত করুন।",
+                 "ml": f"Already aligned! For even stronger prosperity, place a clean brass nameplate, light a ghee/camphor lamp on Thursdays/Fridays, and energize the home with {best_nums[0]} or {best_nums[-1]} accents.",
+                 "pa": f"Already aligned! For even stronger prosperity, place a clean brass nameplate, light a ghee/camphor lamp on Thursdays/Fridays, and energize the home with {best_nums[0]} or {best_nums[-1]} accents."}
 
 
 
@@ -15058,7 +15873,12 @@ def analyze_house_and_vehicle(
                  "gu": f"આ વાહન નંબર કુદરતી રીતે શુભ છે! વધારાની સુરક્ષા માટે શુભ દિવસે રક્ષાસૂત્ર બાંધવો, સિટ્રીન/પાયરાઇટ રાખવો અને લાંબી મુસાફરી પહેલાં ગણેશ મંત્ર બોલવો.",
 
                  "kn": f"ನೈಸರ್ಗಿಕವಾಗಿ ಬೆಂಬಲಿತ ವಾಹನ ಸಂಖ್ಯೆ! ಹೆಚ್ಚುವರಿ ರಕ್ಷಣೆ ಮತ್ತು ಬೆಳವಣಿಗೆಗಾಗಿ, ಮಂಗಳಕರ ದಿನಗಳಲ್ಲಿ ತಾಜಾ ರಕ್ಷಾ ಸೂತ್ರವನ್ನು ಕಟ್ಟಿಕೊಳ್ಳಿ, ಪೈರೈಟ್/ಸಿಟ್ರಿನ್ ಸ್ಫಟಿಕವನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ ಮತ್ತು ದೀರ್ಘ ಪ್ರಯಾಣದ ಮೊದಲು ಗಣೇಶ ಮಂತ್ರವನ್ನು ಪಠಿಸಿ.",
-                 "mr": f"साहजिकच आधार देणारा वाहन क्रमांक! अतिरिक्त संरक्षण आणि वाढीसाठी, शुभ दिवसांवर नवीन रक्षासूत्र बांधा, पायराइट/सिट्रिन क्रिस्टल ठेवा आणि लांबच्या प्रवासापूर्वी गणेश मंत्राचा जप करा."}
+                 "mr": f"साहजिकच आधार देणारा वाहन क्रमांक! अतिरिक्त संरक्षण आणि वाढीसाठी, शुभ दिवसांवर नवीन रक्षासूत्र बांधा, पायराइट/सिट्रिन क्रिस्टल ठेवा आणि लांबच्या प्रवासापूर्वी गणेश मंत्राचा जप करा.",
+                 "ta": f"இயற்கையாகவே துணை நிற்கும் வாகன எண்! கூடுதல் பாதுகாப்பு மற்றும் வளர்ச்சிக்காக, புனிதமான நாட்களில் புதிய ரக்ஷா சூத்திரத்தைக் கட்டி, ஒரு பைரைட்/சிட்ரின் படிகத்தை வைத்து, நீண்ட பயணங்களுக்கு முன் கணேச மந்திரத்தை உச்சரிக்கவும்.",
+                 "te": f"సహజంగా సహాయక వాహనం నంబర్! అదనపు రక్షణ & పెరుగుదల కోసం, పవిత్రమైన రోజులలో తాజా రక్షా సూత్రాన్ని కట్టుకోండి, పైరైట్/సిట్రిన్ క్రిస్టల్‌ను ఉంచండి మరియు దూర ప్రయాణాలకు ముందు గణేశ మంత్రాన్ని జపించండి.",
+                 "bn": f"Naturally supportive vehicle number! For extra protection & growth, tie a fresh Raksha Sutra on auspicious days, keep a Pyrite/Citrine crystal, and chant Ganesha mantra before long trips.",
+                 "ml": f"Naturally supportive vehicle number! For extra protection & growth, tie a fresh Raksha Sutra on auspicious days, keep a Pyrite/Citrine crystal, and chant Ganesha mantra before long trips.",
+                 "pa": f"Naturally supportive vehicle number! For extra protection & growth, tie a fresh Raksha Sutra on auspicious days, keep a Pyrite/Citrine crystal, and chant Ganesha mantra before long trips."}
 
 
 
@@ -15074,7 +15894,7 @@ def analyze_house_and_vehicle(
 
 
 
-            verdict = {"en": "Moderate / Neutral Match (50–69)", "hi": "मध्यम / संतुलित मिलान (50–69)", "gu": "મધ્યમ / સંતુલિત મેચ (50–69)", "kn": 'ಮಧ್ಯಮ / ತಟಸ್ಥ ಪಂದ್ಯ (50–69)', "mr": 'मध्यम / तटस्थ जुळणी (५०–६९)'}[lang]
+            verdict = {"en": "Moderate / Neutral Match (50–69)", "hi": "मध्यम / संतुलित मिलान (50–69)", "gu": "મધ્યમ / સંતુલિત મેચ (50–69)", "kn": 'ಮಧ್ಯಮ / ತಟಸ್ಥ ಪಂದ್ಯ (50–69)', "mr": 'मध्यम / तटस्थ जुळणी (५०–६९)', "ta": 'மிதமான / நடுநிலைப் போட்டி (50–69)', "te": 'మోడరేట్ / న్యూట్రల్ మ్యాచ్ (50–69)', "bn": 'Moderate / Neutral Match (50–69)', "ml": 'Moderate / Neutral Match (50–69)', "pa": 'Moderate / Neutral Match (50–69)'}[lang]
 
 
 
@@ -15093,7 +15913,12 @@ def analyze_house_and_vehicle(
                  "gu": f"મુખ્ય દ્વાર પર પિત્તળનો સ્વસ્તિક/ૐ લગાવવો, શક્ય હોય તો નેમપ્લેટમાં {best_nums[0]} ના સરવાળા વાળો અક્ષર ઉમેરવો અને મૂળાંક સ્વામીના દિવસે પ્રાર્થના કરવી.",
 
                  "kn": f"ಮುಖ್ಯ ಬಾಗಿಲಿನ ಮೇಲೆ ಹಿತ್ತಾಳೆ/ಚಿನ್ನದ ಸ್ವಸ್ತಿಕ್ ಅಥವಾ ಓಂ ಅನ್ನು ಇರಿಸಿ, ಕಾರ್ಯಸಾಧ್ಯವಾದರೆ {best_nums[0]} ಒಟ್ಟು ನಾಮಫಲಕದಲ್ಲಿ ಸಮತೋಲನ ಪೂರ್ವಪ್ರತ್ಯಯ/ಅಕ್ಷರವನ್ನು ಸೇರಿಸಿ ಮತ್ತು {PLANET_INFO[bn][lang]['planet']} ದಿನಗಳಲ್ಲಿ ನೀರು/ಪ್ರಾರ್ಥನೆಗಳನ್ನು ಸಲ್ಲಿಸಿ.",
-                 "mr": f"मुख्य दरवाजावर पितळ/सोन्याचा स्वस्तिक किंवा ओम लावा, शक्य असल्यास नेमप्लेटवर एकूण {best_nums[0]} असा समतोल उपसर्ग/अक्षर जोडा आणि {PLANET_INFO[bn][lang]['planet']} दिवसांवर पाणी/प्रार्थना करा."}
+                 "mr": f"मुख्य दरवाजावर पितळ/सोन्याचा स्वस्तिक किंवा ओम लावा, शक्य असल्यास नेमप्लेटवर एकूण {best_nums[0]} असा समतोल उपसर्ग/अक्षर जोडा आणि {PLANET_INFO[bn][lang]['planet']} दिवसांवर पाणी/प्रार्थना करा.",
+                 "ta": f"பிரதான கதவில் பித்தளை/தங்கம் ஸ்வஸ்திக் அல்லது ஓம் ஆகியவற்றை வைக்கவும், சாத்தியமானால் {best_nums[0]} என்ற பெயர்ப் பலகையில் சமநிலை முன்னொட்டு/எழுத்தை சேர்க்கவும், {PLANET_INFO[bn][lang]['planet']} நாட்களில் தண்ணீர்/பிரார்த்தனை செய்யவும்.",
+                 "te": f"ప్రధాన ద్వారంపై ఇత్తడి/బంగారం స్వస్తిక్ లేదా ఓమ్ ఉంచండి, సాధ్యమైతే {best_nums[0]} మొత్తం నేమ్‌ప్లేట్‌పై బ్యాలెన్సింగ్ ప్రిఫిక్స్/లెటర్‌ను జోడించండి మరియు {PLANET_INFO[bn][lang]['planet']} రోజులలో నీరు/ప్రార్థనలను అందించండి.",
+                 "bn": f"Place a brass/gold Swastik or Om on the main door, add a balancing prefix/letter on the nameplate totaling {best_nums[0]} if feasible, and offer water/prayers on {PLANET_INFO[bn][lang]['planet']} days.",
+                 "ml": f"Place a brass/gold Swastik or Om on the main door, add a balancing prefix/letter on the nameplate totaling {best_nums[0]} if feasible, and offer water/prayers on {PLANET_INFO[bn][lang]['planet']} days.",
+                 "pa": f"Place a brass/gold Swastik or Om on the main door, add a balancing prefix/letter on the nameplate totaling {best_nums[0]} if feasible, and offer water/prayers on {PLANET_INFO[bn][lang]['planet']} days."}
 
 
 
@@ -15112,7 +15937,12 @@ def analyze_house_and_vehicle(
                  "gu": "ડેશબોર્ડ પર સિટ્રીન કે પાયરાઇટ ક્રિસ્ટલ રાખવો, અંદર નાનો પિત્તળનો સ્વસ્તિક લગાવવો અને શનિવારે પક્ષીઓને દાણા નાખવા.",
 
                  "kn": f"ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನಲ್ಲಿ ಸಿಟ್ರಿನ್ ಅಥವಾ ಪೈರೈಟ್ ಸ್ಫಟಿಕವನ್ನು ಇರಿಸಿ, ಸಣ್ಣ ಬೆಳ್ಳಿ/ಹಿತ್ತಾಳೆ ಸ್ವಸ್ತಿಕ್ ಸ್ಟಿಕರ್ ಅನ್ನು ಇರಿಸಿ ಮತ್ತು ಸುಗಮ ಪ್ರಯಾಣಕ್ಕಾಗಿ ಶನಿವಾರದಂದು ಪಕ್ಷಿಗಳಿಗೆ ದಾನ/ಆಹಾರ ನೀಡಿ.",
-                 "mr": f"डॅशबोर्डवर Citrine किंवा Pyrite क्रिस्टल ठेवा, एक छोटा चांदीचा/पितळेचा स्वस्तिक स्टिकर आत ठेवा आणि सुरळीत प्रवासासाठी शनिवारी पक्ष्यांना दान/खायला द्या."}
+                 "mr": f"डॅशबोर्डवर Citrine किंवा Pyrite क्रिस्टल ठेवा, एक छोटा चांदीचा/पितळेचा स्वस्तिक स्टिकर आत ठेवा आणि सुरळीत प्रवासासाठी शनिवारी पक्ष्यांना दान/खायला द्या.",
+                 "ta": f"டாஷ்போர்டில் ஒரு சிட்ரின் அல்லது பைரைட் படிகத்தை வைத்து, உள்ளே ஒரு சிறிய வெள்ளி/பித்தளை ஸ்வஸ்திக் ஸ்டிக்கரை வைத்து, சுமூகமான பயணத்திற்காக சனிக்கிழமைகளில் பறவைகளுக்கு தானம்/உணவு கொடுங்கள்.",
+                 "te": f"డ్యాష్‌బోర్డ్‌పై సిట్రైన్ లేదా పైరైట్ క్రిస్టల్‌ను ఉంచండి, లోపల చిన్న వెండి/ఇత్తడి స్వస్తిక్ స్టిక్కర్‌ను ఉంచండి మరియు సాఫీగా ప్రయాణించడం కోసం శనివారాల్లో పక్షులకు దానం చేయండి/ఫీడ్ చేయండి.",
+                 "bn": f"Keep a Citrine or Pyrite crystal on the dashboard, keep a small silver/brass Swastik sticker inside, and donate/feed birds on Saturdays for smooth travel.",
+                 "ml": f"Keep a Citrine or Pyrite crystal on the dashboard, keep a small silver/brass Swastik sticker inside, and donate/feed birds on Saturdays for smooth travel.",
+                 "pa": f"Keep a Citrine or Pyrite crystal on the dashboard, keep a small silver/brass Swastik sticker inside, and donate/feed birds on Saturdays for smooth travel."}
 
 
 
@@ -15128,7 +15958,7 @@ def analyze_house_and_vehicle(
 
 
 
-            verdict = {"en": "Challenging / Remedy Needed (<50)", "hi": "प्रतिकूल / उपाय आवश्यक (<50)", "gu": "પ્રતિકૂળ / ઉપાય જરૂરી (<50)", "kn": 'ಸವಾಲಿನ / ಪರಿಹಾರದ ಅಗತ್ಯವಿದೆ (<50)', "mr": 'आव्हानात्मक / उपाय आवश्यक (<50)'}[lang]
+            verdict = {"en": "Challenging / Remedy Needed (<50)", "hi": "प्रतिकूल / उपाय आवश्यक (<50)", "gu": "પ્રતિકૂળ / ઉપાય જરૂરી (<50)", "kn": 'ಸವಾಲಿನ / ಪರಿಹಾರದ ಅಗತ್ಯವಿದೆ (<50)', "mr": 'आव्हानात्मक / उपाय आवश्यक (<50)', "ta": 'சவாலான / தீர்வு தேவை (<50)', "te": 'సవాలు / నివారణ అవసరం (<50)', "bn": 'Challenging / Remedy Needed (<50)', "ml": 'Challenging / Remedy Needed (<50)', "pa": 'Challenging / Remedy Needed (<50)'}[lang]
 
 
 
@@ -15147,7 +15977,12 @@ def analyze_house_and_vehicle(
                  "gu": f"મહત્વનો ઉપાય: નેમપ્લેટ પર શુભ અક્ષર ઉમેરી સરવાળો {best_nums[0]} કે {best_nums[-1]} પર લાવવો; પ્રવેશદ્વાર પર શ્રી યંત્ર / વાસ્તુ પિરામિડ રાખવો અને ગણેશ/નવગ્રહ સ્તોત્ર બોલવું.",
 
                  "kn": f"ಪ್ರಮುಖ: ಮಂಗಳಕರ ಅಕ್ಷರ/ಚಿಹ್ನೆಯನ್ನು ಸೇರಿಸುವ ಮೂಲಕ ನಾಮಫಲಕ ಕಂಪನವನ್ನು ಹೊಂದಿಸಿ ಇದರಿಂದ ಒಟ್ಟು {best_nums[0]} ಅಥವಾ {best_nums[-1]} ಆಗುತ್ತದೆ ; ಪ್ರವೇಶದ್ವಾರದಲ್ಲಿ ಶ್ರೀ ಯಂತ್ರ / ವಾಸ್ತು ಪಿರಮಿಡ್ ಅನ್ನು ಸ್ಥಾಪಿಸಿ ಮತ್ತು ನವಗ್ರಹ / ಗಣೇಶ ಸ್ತೋತ್ರವನ್ನು ಪಠಿಸಿ.",
-                 "mr": f"महत्त्वाचे: शुभ अक्षर/चिन्ह जोडून नेमप्लेटचे कंपन समायोजित करा जेणेकरून एकूण {best_nums[0]} किंवा {best_nums[-1]} होईल; प्रवेशद्वारावर श्री यंत्र / वास्तु पिरॅमिड स्थापित करा आणि नवग्रह / गणेशस्तोत्राचा जप करा."}
+                 "mr": f"महत्त्वाचे: शुभ अक्षर/चिन्ह जोडून नेमप्लेटचे कंपन समायोजित करा जेणेकरून एकूण {best_nums[0]} किंवा {best_nums[-1]} होईल; प्रवेशद्वारावर श्री यंत्र / वास्तु पिरॅमिड स्थापित करा आणि नवग्रह / गणेशस्तोत्राचा जप करा.",
+                 "ta": f"முக்கியமானது: ஒரு நல்ல எழுத்து/சின்னத்தைச் சேர்ப்பதன் மூலம் பெயர்ப்பலகை அதிர்வைச் சரிசெய்தல், மொத்தம் {best_nums[0]} அல்லது {best_nums[-1]} ஆக மாறும்; நுழைவாயிலில் ஸ்ரீ யந்திரம் / வாஸ்து பிரமிட்டை நிறுவி, நவகிரகம் / விநாயகர் ஸ்தோத்திரத்தை உச்சரிக்கவும்.",
+                 "te": f"ముఖ్యమైనది: పవిత్రమైన అక్షరం/చిహ్నాన్ని జోడించడం ద్వారా నేమ్‌ప్లేట్ వైబ్రేషన్‌ని సర్దుబాటు చేయండి, తద్వారా మొత్తం {best_nums[0]} లేదా {best_nums[-1]} అవుతుంది ; ప్రవేశద్వారం వద్ద శ్రీ యంత్రం / వాస్తు పిరమిడ్‌ను అమర్చండి మరియు నవగ్రహ / గణేశ స్తోత్రాన్ని జపించండి.",
+                 "bn": f"গুরুত্বপূর্ণ: একটি শুভ অক্ষর/প্রতীক যোগ করে নেমপ্লেট কম্পন সামঞ্জস্য করুন যাতে মোট {best_nums[0]} বা {best_nums[-1]} হয়; প্রবেশদ্বারে একটি শ্রী যন্ত্র/বাস্তু পিরামিড স্থাপন করুন এবং নবগ্রহ/গণেশ স্তোত্র জপ করুন।",
+                 "ml": f"Important: Adjust nameplate vibration by adding an auspicious letter/symbol so the total becomes {best_nums[0]} or {best_nums[-1]} ; install a Sri Yantra / Vastu Pyramid at the entrance and chant Navagraha / Ganesha stotra.",
+                 "pa": f"Important: Adjust nameplate vibration by adding an auspicious letter/symbol so the total becomes {best_nums[0]} or {best_nums[-1]} ; install a Sri Yantra / Vastu Pyramid at the entrance and chant Navagraha / Ganesha stotra."}
 
 
 
@@ -15166,7 +16001,12 @@ def analyze_house_and_vehicle(
                  "gu": "મહત્વનો ઉપાય: વાહનમાં હનુમાન યંત્ર અને ટાઇગર આઈ ક્રિસ્ટલ રાખવો, શુભ દિવસે વાહન પૂજન કરાવવું અને મંગળવાર/શનિવારે સાવચેતીથી ચલાવવું.",
 
                  "kn": 'ಪ್ರಮುಖ: ವಾಹನದಲ್ಲಿ ಹನುಮಾನ್ ಯಂತ್ರ ಮತ್ತು ಹುಲಿಯ ಕಣ್ಣಿನ ಸ್ಫಟಿಕವನ್ನು ಇರಿಸಿ, ಮಂಗಳಕರ ದಿನದಂದು ವಾಹನ ಪೂಜೆಯನ್ನು ಮಾಡಿ, ರಕ್ಷಣಾತ್ಮಕವಾಗಿ ಚಾಲನೆ ಮಾಡಿ ಮತ್ತು ಮಂಗಳವಾರ/ಶನಿವಾರದಂದು ಹೆಚ್ಚಿನ ಅಪಾಯದ ಪ್ರವಾಸಗಳನ್ನು ತಪ್ಪಿಸಿ.',
-                 "mr": 'महत्त्वाचे: वाहनात हनुमान यंत्र आणि टायगर आय क्रिस्टल ठेवा, शुभ दिवशी वाहन पूजा करा, बचावात्मक वाहन चालवा आणि मंगळवार/शनिवारी उच्च जोखमीच्या सहली टाळा.'}
+                 "mr": 'महत्त्वाचे: वाहनात हनुमान यंत्र आणि टायगर आय क्रिस्टल ठेवा, शुभ दिवशी वाहन पूजा करा, बचावात्मक वाहन चालवा आणि मंगळवार/शनिवारी उच्च जोखमीच्या सहली टाळा.',
+                 "ta": 'முக்கியமானது: வாகனத்தில் ஹனுமான் யந்திரம் & புலியின் கண் படிகத்தை வைக்கவும், ஒரு நல்ல நாளில் வாகன பூஜை செய்யவும், தற்காப்புடன் வாகனம் ஓட்டவும், செவ்வாய்/சனிக்கிழமைகளில் அதிக ஆபத்துள்ள பயணங்களைத் தவிர்க்கவும்.',
+                 "te": 'ముఖ్యమైనది: వాహనంలో హనుమాన్ యంత్రం & పులుల కన్ను స్ఫటికాన్ని ఉంచండి, పవిత్రమైన రోజున వాహన పూజ చేయండి, రక్షణాత్మకంగా నడపండి మరియు మంగళవారాలు/శనివారాల్లో అధిక-ప్రమాదకర ప్రయాణాలను నివారించండి.',
+                 "bn": "Important: Place a Hanuman Yantra & Tiger's Eye crystal in the vehicle, perform vehicle puja on an auspicious day, drive defensively, and avoid high-risk trips on Tuesdays/Saturdays.",
+                 "ml": "Important: Place a Hanuman Yantra & Tiger's Eye crystal in the vehicle, perform vehicle puja on an auspicious day, drive defensively, and avoid high-risk trips on Tuesdays/Saturdays.",
+                 "pa": "Important: Place a Hanuman Yantra & Tiger's Eye crystal in the vehicle, perform vehicle puja on an auspicious day, drive defensively, and avoid high-risk trips on Tuesdays/Saturdays."}
 
 
 

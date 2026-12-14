@@ -871,6 +871,431 @@ REPORT_LABELS = {
         "supporting_crystals": 'सहाय्यक क्रिस्टल्स',
         "prepared_by": 'यांनी तयार केले',
         "disclaimer": 'अंकशास्त्र मार्गदर्शन आणि प्रतिबिंब देते, निश्चितता नाही. हा वैद्यकीय, कायदेशीर किंवा आर्थिक सल्ला नाही.'
+    },
+    "ta": {
+        "report_kicker": 'Vedic Numerology ·',
+        "report_title": 'Personal Analysis Report',
+        "caution_banner": 'This report should be read in consultation with an experienced numerologist.',
+        "prepared_for": 'Prepared for',
+        "born": 'Born',
+        "as_on": 'As on',
+        "basic_number": 'Basic Number',
+        "destiny_number": 'Destiny Number',
+        "mahadasha": 'Mahadasha',
+        "antardasha": 'Antardasha',
+        "pratyantar": 'Pratyantar',
+        "pratyantar_dasha": 'Pratyantar Dasha',
+        "birth_grid": 'Birth grid',
+        "nums_in_grid": 'Numbers in the grid:',
+        "missing_nums": 'Missing numbers:',
+        "pos_and_neg": 'Positive and negative:',
+        "personality": 'Personality',
+        "year_grids": 'Year grids',
+        "year_grids_sub": "Birth grid with each year's Mahadasha and Antardasha. The running year is in the centre.",
+        "running": 'Running',
+        "birth": 'Birth',
+        "age": 'Age',
+        "age_lower": 'age',
+        "cycle": 'Cycle',
+        "md": 'MD',
+        "ad": 'AD',
+        "pd": 'PD',
+        "start": 'Start',
+        "end": 'End',
+        "from": 'From',
+        "to": 'To',
+        "planet": 'Planet',
+        "days": 'Days',
+        "now": 'now',
+        "adjustment": 'adjustment',
+        "ad_formula": "From each birthday: day + month + last two digits of the year + the day's planet number.",
+        "pd_formula": 'Within Antardasha {ad}, {start} to {end}. Each period lasts its number × 8 days.',
+        "pd_adj_note": 'The last period is shorter: it adjusts to the end of the Antardasha year.',
+        "prof_report": 'Professional report',
+        "life_path": 'Life Path',
+        "basic_pct": 'Basic 30%',
+        "destiny_pct": 'Destiny 40%',
+        "other_pct": 'Other numbers 30%',
+        "life_path_dn": 'Life Path · Destiny Number · Bhagyank',
+        "personality_bn": 'Personality · Basic Number · Moolank',
+        "friendly": 'Friendly',
+        "neutral": 'நடுநிலை',
+        "enemy": 'Enemy',
+        "compat_friendly": 'Personality and life path reinforce each other naturally, creating smooth momentum and confidence.',
+        "compat_neutral": 'Personality and life path neither help nor hinder each other. Progress follows effort and awareness.',
+        "compat_enemy": 'Personality and life path pull in different directions, creating inner tension that rewards conscious balance.',
+        "other_together": 'Other numbers together (30%):',
+        "lucky_dates": 'Lucky dates',
+        "fav_days": 'Favourable days',
+        "lucky_colors": 'Lucky colours',
+        "gemstone": 'Gemstone',
+        "professions_title": 'Professions suited to Basic Number {bn}',
+        "grid_analysis": 'Grid analysis',
+        "once": 'once',
+        "times": 'times',
+        "yogas_title": 'Yogas in the birth grid',
+        "predictions": 'Predictions',
+        "from_birth_grid": 'From the birth grid',
+        "this_year": 'This year',
+        "nine_year_outlook": 'Nine-year outlook',
+        "year": 'Year',
+        "money": 'Money',
+        "assets": 'Assets',
+        "travel": 'பயணம்',
+        "disputes": 'சர்ச்சைகள்',
+        "health": 'Health',
+        "remedies": 'Remedies',
+        "remedies_intro": 'A number that appears two or more times is in affliction — its energy is too strong. Remedies balance it, reduce its negative expression and strengthen its positive side.',
+        "appears_grid": 'appears {n} times in the birth grid',
+        "active_period_neg": 'active in affliction during current period',
+        "mantras_practices": 'Mantras and practices',
+        "service_seva": 'Service (seva)',
+        "donations": 'Donations',
+        "colours": 'Colours',
+        "fasting": 'Fasting',
+        "supporting_crystals": 'Supporting crystals',
+        "prepared_by": 'Prepared by',
+        "disclaimer": 'Numerology offers guidance and reflection, not certainty. It is not medical, legal or financial advice.'
+    },
+    "te": {
+        "report_kicker": 'Vedic Numerology ·',
+        "report_title": 'Personal Analysis Report',
+        "caution_banner": 'This report should be read in consultation with an experienced numerologist.',
+        "prepared_for": 'Prepared for',
+        "born": 'Born',
+        "as_on": 'As on',
+        "basic_number": 'Basic Number',
+        "destiny_number": 'Destiny Number',
+        "mahadasha": 'Mahadasha',
+        "antardasha": 'Antardasha',
+        "pratyantar": 'Pratyantar',
+        "pratyantar_dasha": 'Pratyantar Dasha',
+        "birth_grid": 'Birth grid',
+        "nums_in_grid": 'Numbers in the grid:',
+        "missing_nums": 'Missing numbers:',
+        "pos_and_neg": 'Positive and negative:',
+        "personality": 'Personality',
+        "year_grids": 'Year grids',
+        "year_grids_sub": "Birth grid with each year's Mahadasha and Antardasha. The running year is in the centre.",
+        "running": 'Running',
+        "birth": 'Birth',
+        "age": 'Age',
+        "age_lower": 'age',
+        "cycle": 'Cycle',
+        "md": 'MD',
+        "ad": 'AD',
+        "pd": 'PD',
+        "start": 'Start',
+        "end": 'End',
+        "from": 'From',
+        "to": 'To',
+        "planet": 'Planet',
+        "days": 'Days',
+        "now": 'now',
+        "adjustment": 'adjustment',
+        "ad_formula": "From each birthday: day + month + last two digits of the year + the day's planet number.",
+        "pd_formula": 'Within Antardasha {ad}, {start} to {end}. Each period lasts its number × 8 days.',
+        "pd_adj_note": 'The last period is shorter: it adjusts to the end of the Antardasha year.',
+        "prof_report": 'Professional report',
+        "life_path": 'Life Path',
+        "basic_pct": 'Basic 30%',
+        "destiny_pct": 'Destiny 40%',
+        "other_pct": 'Other numbers 30%',
+        "life_path_dn": 'Life Path · Destiny Number · Bhagyank',
+        "personality_bn": 'Personality · Basic Number · Moolank',
+        "friendly": 'Friendly',
+        "neutral": 'తటస్థ',
+        "enemy": 'Enemy',
+        "compat_friendly": 'Personality and life path reinforce each other naturally, creating smooth momentum and confidence.',
+        "compat_neutral": 'Personality and life path neither help nor hinder each other. Progress follows effort and awareness.',
+        "compat_enemy": 'Personality and life path pull in different directions, creating inner tension that rewards conscious balance.',
+        "other_together": 'Other numbers together (30%):',
+        "lucky_dates": 'Lucky dates',
+        "fav_days": 'Favourable days',
+        "lucky_colors": 'Lucky colours',
+        "gemstone": 'Gemstone',
+        "professions_title": 'Professions suited to Basic Number {bn}',
+        "grid_analysis": 'Grid analysis',
+        "once": 'once',
+        "times": 'times',
+        "yogas_title": 'Yogas in the birth grid',
+        "predictions": 'Predictions',
+        "from_birth_grid": 'From the birth grid',
+        "this_year": 'This year',
+        "nine_year_outlook": 'Nine-year outlook',
+        "year": 'Year',
+        "money": 'Money',
+        "assets": 'Assets',
+        "travel": 'ప్రయాణం',
+        "disputes": 'వివాదాలు',
+        "health": 'Health',
+        "remedies": 'Remedies',
+        "remedies_intro": 'A number that appears two or more times is in affliction — its energy is too strong. Remedies balance it, reduce its negative expression and strengthen its positive side.',
+        "appears_grid": 'appears {n} times in the birth grid',
+        "active_period_neg": 'active in affliction during current period',
+        "mantras_practices": 'Mantras and practices',
+        "service_seva": 'Service (seva)',
+        "donations": 'Donations',
+        "colours": 'Colours',
+        "fasting": 'Fasting',
+        "supporting_crystals": 'Supporting crystals',
+        "prepared_by": 'Prepared by',
+        "disclaimer": 'Numerology offers guidance and reflection, not certainty. It is not medical, legal or financial advice.'
+    },
+    "bn": {
+        "report_kicker": 'Vedic Numerology ·',
+        "report_title": 'Personal Analysis Report',
+        "caution_banner": 'This report should be read in consultation with an experienced numerologist.',
+        "prepared_for": 'Prepared for',
+        "born": 'Born',
+        "as_on": 'As on',
+        "basic_number": 'Basic Number',
+        "destiny_number": 'Destiny Number',
+        "mahadasha": 'Mahadasha',
+        "antardasha": 'Antardasha',
+        "pratyantar": 'Pratyantar',
+        "pratyantar_dasha": 'Pratyantar Dasha',
+        "birth_grid": 'Birth grid',
+        "nums_in_grid": 'Numbers in the grid:',
+        "missing_nums": 'Missing numbers:',
+        "pos_and_neg": 'Positive and negative:',
+        "personality": 'Personality',
+        "year_grids": 'Year grids',
+        "year_grids_sub": "Birth grid with each year's Mahadasha and Antardasha. The running year is in the centre.",
+        "running": 'Running',
+        "birth": 'Birth',
+        "age": 'Age',
+        "age_lower": 'age',
+        "cycle": 'Cycle',
+        "md": 'MD',
+        "ad": 'AD',
+        "pd": 'PD',
+        "start": 'Start',
+        "end": 'End',
+        "from": 'From',
+        "to": 'To',
+        "planet": 'Planet',
+        "days": 'Days',
+        "now": 'now',
+        "adjustment": 'adjustment',
+        "ad_formula": "From each birthday: day + month + last two digits of the year + the day's planet number.",
+        "pd_formula": 'Within Antardasha {ad}, {start} to {end}. Each period lasts its number × 8 days.',
+        "pd_adj_note": 'The last period is shorter: it adjusts to the end of the Antardasha year.',
+        "prof_report": 'Professional report',
+        "life_path": 'Life Path',
+        "basic_pct": 'Basic 30%',
+        "destiny_pct": 'Destiny 40%',
+        "other_pct": 'Other numbers 30%',
+        "life_path_dn": 'Life Path · Destiny Number · Bhagyank',
+        "personality_bn": 'Personality · Basic Number · Moolank',
+        "friendly": 'Friendly',
+        "neutral": 'নিরপেক্ষ',
+        "enemy": 'Enemy',
+        "compat_friendly": 'Personality and life path reinforce each other naturally, creating smooth momentum and confidence.',
+        "compat_neutral": 'Personality and life path neither help nor hinder each other. Progress follows effort and awareness.',
+        "compat_enemy": 'Personality and life path pull in different directions, creating inner tension that rewards conscious balance.',
+        "other_together": 'Other numbers together (30%):',
+        "lucky_dates": 'Lucky dates',
+        "fav_days": 'Favourable days',
+        "lucky_colors": 'Lucky colours',
+        "gemstone": 'Gemstone',
+        "professions_title": 'Professions suited to Basic Number {bn}',
+        "grid_analysis": 'Grid analysis',
+        "once": 'once',
+        "times": 'times',
+        "yogas_title": 'Yogas in the birth grid',
+        "predictions": 'Predictions',
+        "from_birth_grid": 'From the birth grid',
+        "this_year": 'This year',
+        "nine_year_outlook": 'Nine-year outlook',
+        "year": 'Year',
+        "money": 'Money',
+        "assets": 'Assets',
+        "travel": 'Travel',
+        "disputes": 'Disputes',
+        "health": 'Health',
+        "remedies": 'Remedies',
+        "remedies_intro": 'A number that appears two or more times is in affliction — its energy is too strong. Remedies balance it, reduce its negative expression and strengthen its positive side.',
+        "appears_grid": 'appears {n} times in the birth grid',
+        "active_period_neg": 'active in affliction during current period',
+        "mantras_practices": 'Mantras and practices',
+        "service_seva": 'Service (seva)',
+        "donations": 'Donations',
+        "colours": 'Colours',
+        "fasting": 'Fasting',
+        "supporting_crystals": 'Supporting crystals',
+        "prepared_by": 'Prepared by',
+        "disclaimer": 'Numerology offers guidance and reflection, not certainty. It is not medical, legal or financial advice.'
+    },
+    "ml": {
+        "report_kicker": 'Vedic Numerology ·',
+        "report_title": 'Personal Analysis Report',
+        "caution_banner": 'This report should be read in consultation with an experienced numerologist.',
+        "prepared_for": 'Prepared for',
+        "born": 'Born',
+        "as_on": 'As on',
+        "basic_number": 'Basic Number',
+        "destiny_number": 'Destiny Number',
+        "mahadasha": 'Mahadasha',
+        "antardasha": 'Antardasha',
+        "pratyantar": 'Pratyantar',
+        "pratyantar_dasha": 'Pratyantar Dasha',
+        "birth_grid": 'Birth grid',
+        "nums_in_grid": 'Numbers in the grid:',
+        "missing_nums": 'Missing numbers:',
+        "pos_and_neg": 'Positive and negative:',
+        "personality": 'Personality',
+        "year_grids": 'Year grids',
+        "year_grids_sub": "Birth grid with each year's Mahadasha and Antardasha. The running year is in the centre.",
+        "running": 'Running',
+        "birth": 'Birth',
+        "age": 'Age',
+        "age_lower": 'age',
+        "cycle": 'Cycle',
+        "md": 'MD',
+        "ad": 'AD',
+        "pd": 'PD',
+        "start": 'Start',
+        "end": 'End',
+        "from": 'From',
+        "to": 'To',
+        "planet": 'Planet',
+        "days": 'Days',
+        "now": 'now',
+        "adjustment": 'adjustment',
+        "ad_formula": "From each birthday: day + month + last two digits of the year + the day's planet number.",
+        "pd_formula": 'Within Antardasha {ad}, {start} to {end}. Each period lasts its number × 8 days.',
+        "pd_adj_note": 'The last period is shorter: it adjusts to the end of the Antardasha year.',
+        "prof_report": 'Professional report',
+        "life_path": 'Life Path',
+        "basic_pct": 'Basic 30%',
+        "destiny_pct": 'Destiny 40%',
+        "other_pct": 'Other numbers 30%',
+        "life_path_dn": 'Life Path · Destiny Number · Bhagyank',
+        "personality_bn": 'Personality · Basic Number · Moolank',
+        "friendly": 'Friendly',
+        "neutral": 'നിഷ്പക്ഷ',
+        "enemy": 'Enemy',
+        "compat_friendly": 'Personality and life path reinforce each other naturally, creating smooth momentum and confidence.',
+        "compat_neutral": 'Personality and life path neither help nor hinder each other. Progress follows effort and awareness.',
+        "compat_enemy": 'Personality and life path pull in different directions, creating inner tension that rewards conscious balance.',
+        "other_together": 'Other numbers together (30%):',
+        "lucky_dates": 'Lucky dates',
+        "fav_days": 'Favourable days',
+        "lucky_colors": 'Lucky colours',
+        "gemstone": 'Gemstone',
+        "professions_title": 'Professions suited to Basic Number {bn}',
+        "grid_analysis": 'Grid analysis',
+        "once": 'once',
+        "times": 'times',
+        "yogas_title": 'Yogas in the birth grid',
+        "predictions": 'Predictions',
+        "from_birth_grid": 'From the birth grid',
+        "this_year": 'This year',
+        "nine_year_outlook": 'Nine-year outlook',
+        "year": 'Year',
+        "money": 'Money',
+        "assets": 'Assets',
+        "travel": 'Travel',
+        "disputes": 'Disputes',
+        "health": 'Health',
+        "remedies": 'Remedies',
+        "remedies_intro": 'A number that appears two or more times is in affliction — its energy is too strong. Remedies balance it, reduce its negative expression and strengthen its positive side.',
+        "appears_grid": 'appears {n} times in the birth grid',
+        "active_period_neg": 'active in affliction during current period',
+        "mantras_practices": 'Mantras and practices',
+        "service_seva": 'Service (seva)',
+        "donations": 'Donations',
+        "colours": 'Colours',
+        "fasting": 'Fasting',
+        "supporting_crystals": 'Supporting crystals',
+        "prepared_by": 'Prepared by',
+        "disclaimer": 'Numerology offers guidance and reflection, not certainty. It is not medical, legal or financial advice.'
+    },
+    "pa": {
+        "report_kicker": 'Vedic Numerology ·',
+        "report_title": 'Personal Analysis Report',
+        "caution_banner": 'This report should be read in consultation with an experienced numerologist.',
+        "prepared_for": 'Prepared for',
+        "born": 'Born',
+        "as_on": 'As on',
+        "basic_number": 'Basic Number',
+        "destiny_number": 'Destiny Number',
+        "mahadasha": 'Mahadasha',
+        "antardasha": 'Antardasha',
+        "pratyantar": 'Pratyantar',
+        "pratyantar_dasha": 'Pratyantar Dasha',
+        "birth_grid": 'Birth grid',
+        "nums_in_grid": 'Numbers in the grid:',
+        "missing_nums": 'Missing numbers:',
+        "pos_and_neg": 'Positive and negative:',
+        "personality": 'Personality',
+        "year_grids": 'Year grids',
+        "year_grids_sub": "Birth grid with each year's Mahadasha and Antardasha. The running year is in the centre.",
+        "running": 'Running',
+        "birth": 'Birth',
+        "age": 'Age',
+        "age_lower": 'age',
+        "cycle": 'Cycle',
+        "md": 'MD',
+        "ad": 'AD',
+        "pd": 'PD',
+        "start": 'Start',
+        "end": 'End',
+        "from": 'From',
+        "to": 'To',
+        "planet": 'Planet',
+        "days": 'Days',
+        "now": 'now',
+        "adjustment": 'adjustment',
+        "ad_formula": "From each birthday: day + month + last two digits of the year + the day's planet number.",
+        "pd_formula": 'Within Antardasha {ad}, {start} to {end}. Each period lasts its number × 8 days.',
+        "pd_adj_note": 'The last period is shorter: it adjusts to the end of the Antardasha year.',
+        "prof_report": 'Professional report',
+        "life_path": 'Life Path',
+        "basic_pct": 'Basic 30%',
+        "destiny_pct": 'Destiny 40%',
+        "other_pct": 'Other numbers 30%',
+        "life_path_dn": 'Life Path · Destiny Number · Bhagyank',
+        "personality_bn": 'Personality · Basic Number · Moolank',
+        "friendly": 'Friendly',
+        "neutral": 'ਨਿਰਪੱਖ',
+        "enemy": 'Enemy',
+        "compat_friendly": 'Personality and life path reinforce each other naturally, creating smooth momentum and confidence.',
+        "compat_neutral": 'Personality and life path neither help nor hinder each other. Progress follows effort and awareness.',
+        "compat_enemy": 'Personality and life path pull in different directions, creating inner tension that rewards conscious balance.',
+        "other_together": 'Other numbers together (30%):',
+        "lucky_dates": 'Lucky dates',
+        "fav_days": 'Favourable days',
+        "lucky_colors": 'Lucky colours',
+        "gemstone": 'Gemstone',
+        "professions_title": 'Professions suited to Basic Number {bn}',
+        "grid_analysis": 'Grid analysis',
+        "once": 'once',
+        "times": 'times',
+        "yogas_title": 'Yogas in the birth grid',
+        "predictions": 'Predictions',
+        "from_birth_grid": 'From the birth grid',
+        "this_year": 'This year',
+        "nine_year_outlook": 'Nine-year outlook',
+        "year": 'Year',
+        "money": 'Money',
+        "assets": 'Assets',
+        "travel": 'Travel',
+        "disputes": 'Disputes',
+        "health": 'Health',
+        "remedies": 'Remedies',
+        "remedies_intro": 'A number that appears two or more times is in affliction — its energy is too strong. Remedies balance it, reduce its negative expression and strengthen its positive side.',
+        "appears_grid": 'appears {n} times in the birth grid',
+        "active_period_neg": 'active in affliction during current period',
+        "mantras_practices": 'Mantras and practices',
+        "service_seva": 'Service (seva)',
+        "donations": 'Donations',
+        "colours": 'Colours',
+        "fasting": 'Fasting',
+        "supporting_crystals": 'Supporting crystals',
+        "prepared_by": 'Prepared by',
+        "disclaimer": 'Numerology offers guidance and reflection, not certainty. It is not medical, legal or financial advice.'
     }
 
 }
@@ -1047,7 +1472,7 @@ ARCHETYPES_GU = {
 
 
 
-ARCHETYPES_BY_LANG = {"en": ARCHETYPES_EN, "hi": ARCHETYPES_HI, "gu": ARCHETYPES_GU, "kn": ARCHETYPES_EN, "mr": ARCHETYPES_EN}
+ARCHETYPES_BY_LANG = {"en": ARCHETYPES_EN, "hi": ARCHETYPES_HI, "gu": ARCHETYPES_GU, "kn": ARCHETYPES_EN, "mr": ARCHETYPES_EN, "ta": ARCHETYPES_EN, "te": ARCHETYPES_EN, "bn": ARCHETYPES_EN, "ml": ARCHETYPES_EN, "pa": ARCHETYPES_EN}
 
 
 
@@ -1207,7 +1632,7 @@ PROFESSIONS_BY_BN_GU = {
 
 
 
-PROFESSIONS_BY_LANG = {"en": PROFESSIONS_BY_BN, "hi": PROFESSIONS_BY_BN_HI, "gu": PROFESSIONS_BY_BN_GU, "kn": PROFESSIONS_BY_BN, "mr": PROFESSIONS_BY_BN}
+PROFESSIONS_BY_LANG = {"en": PROFESSIONS_BY_BN, "hi": PROFESSIONS_BY_BN_HI, "gu": PROFESSIONS_BY_BN_GU, "kn": PROFESSIONS_BY_BN, "mr": PROFESSIONS_BY_BN, "ta": PROFESSIONS_BY_BN, "te": PROFESSIONS_BY_BN, "bn": PROFESSIONS_BY_BN, "ml": PROFESSIONS_BY_BN, "pa": PROFESSIONS_BY_BN}
 
 
 
@@ -1247,7 +1672,7 @@ SUPPORTING_CRYSTALS_GU = [
 
 
 
-SUPPORTING_CRYSTALS_BY_LANG = {"en": SUPPORTING_CRYSTALS, "hi": SUPPORTING_CRYSTALS_HI, "gu": SUPPORTING_CRYSTALS_GU, "kn": SUPPORTING_CRYSTALS, "mr": SUPPORTING_CRYSTALS}
+SUPPORTING_CRYSTALS_BY_LANG = {"en": SUPPORTING_CRYSTALS, "hi": SUPPORTING_CRYSTALS_HI, "gu": SUPPORTING_CRYSTALS_GU, "kn": SUPPORTING_CRYSTALS, "mr": SUPPORTING_CRYSTALS, "ta": SUPPORTING_CRYSTALS, "te": SUPPORTING_CRYSTALS, "bn": SUPPORTING_CRYSTALS, "ml": SUPPORTING_CRYSTALS, "pa": SUPPORTING_CRYSTALS}
 
 
 
@@ -1392,6 +1817,26 @@ def build_report_html(data: Dict[str, Any]) -> str:
         serif_font = "'Libre Baskerville', 'Noto Serif Kannada', 'Noto Sans Kannada', serif"
 
         google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Kannada:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    elif lang == "ta":
+        body_font = "'Source Sans 3', 'Noto Sans Tamil', sans-serif"
+        serif_font = "'Libre Baskerville', 'Noto Sans Tamil', serif"
+        google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Tamil:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    elif lang == "te":
+        body_font = "'Source Sans 3', 'Noto Sans Telugu', sans-serif"
+        serif_font = "'Libre Baskerville', 'Noto Sans Telugu', serif"
+        google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Telugu:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    elif lang == "bn":
+        body_font = "'Source Sans 3', 'Noto Sans Bengali', sans-serif"
+        serif_font = "'Libre Baskerville', 'Noto Sans Bengali', serif"
+        google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Bengali:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    elif lang == "ml":
+        body_font = "'Source Sans 3', 'Noto Sans Malayalam', sans-serif"
+        serif_font = "'Libre Baskerville', 'Noto Sans Malayalam', serif"
+        google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Malayalam:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    elif lang == "pa":
+        body_font = "'Source Sans 3', 'Noto Sans Gurmukhi', sans-serif"
+        serif_font = "'Libre Baskerville', 'Noto Sans Gurmukhi', serif"
+        google_fonts = "https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Noto+Sans+Gurmukhi:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
 
     else:
 
@@ -3897,7 +4342,7 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
 
     lang = m.get("lang", "en")
 
-    if lang not in ("en", "hi", "gu", "kn", "mr"):
+    if lang not in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa"):
 
         lang = "en"
 
@@ -4551,6 +4996,366 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
         "next_3": 'प्रत्येक जोडीदारासाठी स्पष्टपणे चिन्हांकित केलेले विवाह-बचत उपाय (3, 7, 8) अनुसरण करा आणि खालील सपोर्टिंग क्रिस्टल्स वापरा.',
         "crystals_title": 'जोडप्याच्या सुसंवादासाठी सहाय्यक क्रिस्टल्स',
         "disclaimer": 'अस्वीकरण: मार्गदर्शनासाठी वैदिक अंकशास्त्र वापरून तयार. रोजी अहवाल तयार केला'
+    },
+        "ta": {
+        "report_sub": 'Match Making Report',
+        "kicker_top": 'Vedic Numerology',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "sub_pillars": 'Five pillars of 20 points each · Vedic Compatibility Method',
+        "the_two_grids": 'The two grids',
+        "boy_role": 'Boy · Groom',
+        "girl_role": 'Girl · Bride',
+        "born": 'Born',
+        "age": 'age',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "yogas_lbl": 'Yogas:',
+        "none": 'None',
+        "five_pillars": 'The five pillars',
+        "rules_title": 'Basic matching & rejection rules',
+        "matching_rules_title": 'Basic Matching Rules (Compatibility & Support)',
+        "rejection_rules_title": 'Basic Rejection Rules & Red-Flag Checks',
+        "why_important_lbl": 'Why Important:',
+        "couple_effect_lbl": 'Effect on Couple:',
+        "status_ok": 'Matched',
+        "status_warn": 'எச்சரிக்கை',
+        "status_reject": 'Rejected',
+        "lit_title": '5-Year Litigation Check:',
+        "lit_ok": 'No 2+ year litigation activation detected in the next 5 years for either grid.',
+        "lit_warn_pre": 'Litigation trigger active — ',
+        "lit_warn_post": '. Consult carefully before proceeding.',
+        "running": 'Running',
+        "grids_title": '9-Year Forward Transit Grids (Current to Next 8 Years)',
+        "grids_sub": "Birth grid overlaid with each upcoming year's Mahadasha (MD) and Antardasha (AD), starting from the current running year.",
+        "dasha_title": 'Mahadasha & Active Periods',
+        "cycle": 'Cycle',
+        "birth": 'Birth',
+        "age45": 'Age 45',
+        "age90": 'Age 90',
+        "analysis_title": 'Grid Analysis & Yogas',
+        "active_yogas": 'Active Yogas in Birth Grid (Positive / Negative & Impact)',
+        "yoga_pos": 'Positive · Auspicious',
+        "yoga_neg": 'Negative · Challenging',
+        "yoga_mix": 'Mixed Energy',
+        "no_yogas": 'No major yogas triggered.',
+        "outlook_kicker": 'Joint Timeline Comparison (Current to Next 8 Years)',
+        "outlook_title": '9-Year Couple Outlook (Year-by-Year)',
+        "outlook_sub": 'Side-by-side comparison of Mahadasha, Antardasha, financial flow, and dispute/litigation windows for both partners.',
+        "outlook_detail_title": 'Detailed Year-by-Year Couple Guidance',
+        "outlook_detail_sub": 'Clear plain-language guidance for finance, relationship harmony, and health for each upcoming year.',
+        "year": 'Year',
+        "money": 'Money',
+        "disputes": 'சர்ச்சைகள்',
+        "rem_kicker": 'Marriage-Saving Number Remedies (3 · 7 · 8)',
+        "rem_title": 'Focused Marriage-Saving Remedies',
+        "rem_intro": "In match making, remedies focus strictly on missing or afflicted marriage-saving numbers (3, 7, and 8). General individual number remedies belong in each person's standalone birthdate report.",
+        "who_do": 'Who Should Perform This Remedy:',
+        "both_partners": 'Both {boy} & {girl}',
+        "only_partner": '{name} Only',
+        "reason_lbl": 'Reason:',
+        "neg_lbl": 'Negative (-{n})',
+        "miss_lbl": 'Missing ({n})',
+        "rem_none": 'All marriage-saving numbers (3, 7, 8) are positively balanced in both natal grids — no targeted marriage-saving remedies are required.',
+        "mantras": 'Mantras & Practices',
+        "seva": 'Service (Seva)',
+        "donations": 'Donations',
+        "colours_fasting": 'Colours, Fasting & Crystal',
+        "final_title": 'Final recommendation & Supporting Crystals',
+        "what_next": 'What to do next',
+        "next_1": "Review both partners' forward 9-year transit grids, Mahadasha cycles, and detailed couple outlook included in this report.",
+        "next_2": 'Discuss any weaker pillars or red/amber matching rules openly before finalizing the match.',
+        "next_3": 'Follow the assigned marriage-saving remedies (3, 7, 8) clearly marked for each partner and use the supporting crystals below.',
+        "crystals_title": 'Supporting Crystals for Couple Harmony',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance. Report generated on'
+    },
+        "te": {
+        "report_sub": 'Match Making Report',
+        "kicker_top": 'Vedic Numerology',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "sub_pillars": 'Five pillars of 20 points each · Vedic Compatibility Method',
+        "the_two_grids": 'The two grids',
+        "boy_role": 'Boy · Groom',
+        "girl_role": 'Girl · Bride',
+        "born": 'Born',
+        "age": 'age',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "yogas_lbl": 'Yogas:',
+        "none": 'None',
+        "five_pillars": 'The five pillars',
+        "rules_title": 'Basic matching & rejection rules',
+        "matching_rules_title": 'Basic Matching Rules (Compatibility & Support)',
+        "rejection_rules_title": 'Basic Rejection Rules & Red-Flag Checks',
+        "why_important_lbl": 'Why Important:',
+        "couple_effect_lbl": 'Effect on Couple:',
+        "status_ok": 'Matched',
+        "status_warn": 'జాగ్రత్త',
+        "status_reject": 'Rejected',
+        "lit_title": '5-Year Litigation Check:',
+        "lit_ok": 'No 2+ year litigation activation detected in the next 5 years for either grid.',
+        "lit_warn_pre": 'Litigation trigger active — ',
+        "lit_warn_post": '. Consult carefully before proceeding.',
+        "running": 'Running',
+        "grids_title": '9-Year Forward Transit Grids (Current to Next 8 Years)',
+        "grids_sub": "Birth grid overlaid with each upcoming year's Mahadasha (MD) and Antardasha (AD), starting from the current running year.",
+        "dasha_title": 'Mahadasha & Active Periods',
+        "cycle": 'Cycle',
+        "birth": 'Birth',
+        "age45": 'Age 45',
+        "age90": 'Age 90',
+        "analysis_title": 'Grid Analysis & Yogas',
+        "active_yogas": 'Active Yogas in Birth Grid (Positive / Negative & Impact)',
+        "yoga_pos": 'Positive · Auspicious',
+        "yoga_neg": 'Negative · Challenging',
+        "yoga_mix": 'Mixed Energy',
+        "no_yogas": 'No major yogas triggered.',
+        "outlook_kicker": 'Joint Timeline Comparison (Current to Next 8 Years)',
+        "outlook_title": '9-Year Couple Outlook (Year-by-Year)',
+        "outlook_sub": 'Side-by-side comparison of Mahadasha, Antardasha, financial flow, and dispute/litigation windows for both partners.',
+        "outlook_detail_title": 'Detailed Year-by-Year Couple Guidance',
+        "outlook_detail_sub": 'Clear plain-language guidance for finance, relationship harmony, and health for each upcoming year.',
+        "year": 'Year',
+        "money": 'Money',
+        "disputes": 'వివాదాలు',
+        "rem_kicker": 'Marriage-Saving Number Remedies (3 · 7 · 8)',
+        "rem_title": 'Focused Marriage-Saving Remedies',
+        "rem_intro": "In match making, remedies focus strictly on missing or afflicted marriage-saving numbers (3, 7, and 8). General individual number remedies belong in each person's standalone birthdate report.",
+        "who_do": 'Who Should Perform This Remedy:',
+        "both_partners": 'Both {boy} & {girl}',
+        "only_partner": '{name} Only',
+        "reason_lbl": 'Reason:',
+        "neg_lbl": 'Negative (-{n})',
+        "miss_lbl": 'Missing ({n})',
+        "rem_none": 'All marriage-saving numbers (3, 7, 8) are positively balanced in both natal grids — no targeted marriage-saving remedies are required.',
+        "mantras": 'Mantras & Practices',
+        "seva": 'Service (Seva)',
+        "donations": 'Donations',
+        "colours_fasting": 'Colours, Fasting & Crystal',
+        "final_title": 'Final recommendation & Supporting Crystals',
+        "what_next": 'What to do next',
+        "next_1": "Review both partners' forward 9-year transit grids, Mahadasha cycles, and detailed couple outlook included in this report.",
+        "next_2": 'Discuss any weaker pillars or red/amber matching rules openly before finalizing the match.',
+        "next_3": 'Follow the assigned marriage-saving remedies (3, 7, 8) clearly marked for each partner and use the supporting crystals below.',
+        "crystals_title": 'Supporting Crystals for Couple Harmony',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance. Report generated on'
+    },
+        "bn": {
+        "report_sub": 'Match Making Report',
+        "kicker_top": 'Vedic Numerology',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "sub_pillars": 'Five pillars of 20 points each · Vedic Compatibility Method',
+        "the_two_grids": 'The two grids',
+        "boy_role": 'Boy · Groom',
+        "girl_role": 'Girl · Bride',
+        "born": 'Born',
+        "age": 'age',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "yogas_lbl": 'Yogas:',
+        "none": 'None',
+        "five_pillars": 'The five pillars',
+        "rules_title": 'Basic matching & rejection rules',
+        "matching_rules_title": 'Basic Matching Rules (Compatibility & Support)',
+        "rejection_rules_title": 'Basic Rejection Rules & Red-Flag Checks',
+        "why_important_lbl": 'Why Important:',
+        "couple_effect_lbl": 'Effect on Couple:',
+        "status_ok": 'Matched',
+        "status_warn": 'Caution',
+        "status_reject": 'Rejected',
+        "lit_title": '5-Year Litigation Check:',
+        "lit_ok": 'No 2+ year litigation activation detected in the next 5 years for either grid.',
+        "lit_warn_pre": 'Litigation trigger active — ',
+        "lit_warn_post": '. Consult carefully before proceeding.',
+        "running": 'Running',
+        "grids_title": '9-Year Forward Transit Grids (Current to Next 8 Years)',
+        "grids_sub": "Birth grid overlaid with each upcoming year's Mahadasha (MD) and Antardasha (AD), starting from the current running year.",
+        "dasha_title": 'Mahadasha & Active Periods',
+        "cycle": 'Cycle',
+        "birth": 'Birth',
+        "age45": 'Age 45',
+        "age90": 'Age 90',
+        "analysis_title": 'Grid Analysis & Yogas',
+        "active_yogas": 'Active Yogas in Birth Grid (Positive / Negative & Impact)',
+        "yoga_pos": 'Positive · Auspicious',
+        "yoga_neg": 'Negative · Challenging',
+        "yoga_mix": 'Mixed Energy',
+        "no_yogas": 'No major yogas triggered.',
+        "outlook_kicker": 'Joint Timeline Comparison (Current to Next 8 Years)',
+        "outlook_title": '9-Year Couple Outlook (Year-by-Year)',
+        "outlook_sub": 'Side-by-side comparison of Mahadasha, Antardasha, financial flow, and dispute/litigation windows for both partners.',
+        "outlook_detail_title": 'Detailed Year-by-Year Couple Guidance',
+        "outlook_detail_sub": 'Clear plain-language guidance for finance, relationship harmony, and health for each upcoming year.',
+        "year": 'Year',
+        "money": 'Money',
+        "disputes": 'Disputes',
+        "rem_kicker": 'Marriage-Saving Number Remedies (3 · 7 · 8)',
+        "rem_title": 'Focused Marriage-Saving Remedies',
+        "rem_intro": "In match making, remedies focus strictly on missing or afflicted marriage-saving numbers (3, 7, and 8). General individual number remedies belong in each person's standalone birthdate report.",
+        "who_do": 'Who Should Perform This Remedy:',
+        "both_partners": 'Both {boy} & {girl}',
+        "only_partner": '{name} Only',
+        "reason_lbl": 'Reason:',
+        "neg_lbl": 'Negative (-{n})',
+        "miss_lbl": 'Missing ({n})',
+        "rem_none": 'All marriage-saving numbers (3, 7, 8) are positively balanced in both natal grids — no targeted marriage-saving remedies are required.',
+        "mantras": 'Mantras & Practices',
+        "seva": 'Service (Seva)',
+        "donations": 'Donations',
+        "colours_fasting": 'Colours, Fasting & Crystal',
+        "final_title": 'Final recommendation & Supporting Crystals',
+        "what_next": 'What to do next',
+        "next_1": "Review both partners' forward 9-year transit grids, Mahadasha cycles, and detailed couple outlook included in this report.",
+        "next_2": 'Discuss any weaker pillars or red/amber matching rules openly before finalizing the match.',
+        "next_3": 'Follow the assigned marriage-saving remedies (3, 7, 8) clearly marked for each partner and use the supporting crystals below.',
+        "crystals_title": 'Supporting Crystals for Couple Harmony',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance. Report generated on'
+    },
+        "ml": {
+        "report_sub": 'Match Making Report',
+        "kicker_top": 'Vedic Numerology',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "sub_pillars": 'Five pillars of 20 points each · Vedic Compatibility Method',
+        "the_two_grids": 'The two grids',
+        "boy_role": 'Boy · Groom',
+        "girl_role": 'Girl · Bride',
+        "born": 'Born',
+        "age": 'age',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "yogas_lbl": 'Yogas:',
+        "none": 'None',
+        "five_pillars": 'The five pillars',
+        "rules_title": 'Basic matching & rejection rules',
+        "matching_rules_title": 'Basic Matching Rules (Compatibility & Support)',
+        "rejection_rules_title": 'Basic Rejection Rules & Red-Flag Checks',
+        "why_important_lbl": 'Why Important:',
+        "couple_effect_lbl": 'Effect on Couple:',
+        "status_ok": 'Matched',
+        "status_warn": 'Caution',
+        "status_reject": 'Rejected',
+        "lit_title": '5-Year Litigation Check:',
+        "lit_ok": 'No 2+ year litigation activation detected in the next 5 years for either grid.',
+        "lit_warn_pre": 'Litigation trigger active — ',
+        "lit_warn_post": '. Consult carefully before proceeding.',
+        "running": 'Running',
+        "grids_title": '9-Year Forward Transit Grids (Current to Next 8 Years)',
+        "grids_sub": "Birth grid overlaid with each upcoming year's Mahadasha (MD) and Antardasha (AD), starting from the current running year.",
+        "dasha_title": 'Mahadasha & Active Periods',
+        "cycle": 'Cycle',
+        "birth": 'Birth',
+        "age45": 'Age 45',
+        "age90": 'Age 90',
+        "analysis_title": 'Grid Analysis & Yogas',
+        "active_yogas": 'Active Yogas in Birth Grid (Positive / Negative & Impact)',
+        "yoga_pos": 'Positive · Auspicious',
+        "yoga_neg": 'Negative · Challenging',
+        "yoga_mix": 'Mixed Energy',
+        "no_yogas": 'No major yogas triggered.',
+        "outlook_kicker": 'Joint Timeline Comparison (Current to Next 8 Years)',
+        "outlook_title": '9-Year Couple Outlook (Year-by-Year)',
+        "outlook_sub": 'Side-by-side comparison of Mahadasha, Antardasha, financial flow, and dispute/litigation windows for both partners.',
+        "outlook_detail_title": 'Detailed Year-by-Year Couple Guidance',
+        "outlook_detail_sub": 'Clear plain-language guidance for finance, relationship harmony, and health for each upcoming year.',
+        "year": 'Year',
+        "money": 'Money',
+        "disputes": 'Disputes',
+        "rem_kicker": 'Marriage-Saving Number Remedies (3 · 7 · 8)',
+        "rem_title": 'Focused Marriage-Saving Remedies',
+        "rem_intro": "In match making, remedies focus strictly on missing or afflicted marriage-saving numbers (3, 7, and 8). General individual number remedies belong in each person's standalone birthdate report.",
+        "who_do": 'Who Should Perform This Remedy:',
+        "both_partners": 'Both {boy} & {girl}',
+        "only_partner": '{name} Only',
+        "reason_lbl": 'Reason:',
+        "neg_lbl": 'Negative (-{n})',
+        "miss_lbl": 'Missing ({n})',
+        "rem_none": 'All marriage-saving numbers (3, 7, 8) are positively balanced in both natal grids — no targeted marriage-saving remedies are required.',
+        "mantras": 'Mantras & Practices',
+        "seva": 'Service (Seva)',
+        "donations": 'Donations',
+        "colours_fasting": 'Colours, Fasting & Crystal',
+        "final_title": 'Final recommendation & Supporting Crystals',
+        "what_next": 'What to do next',
+        "next_1": "Review both partners' forward 9-year transit grids, Mahadasha cycles, and detailed couple outlook included in this report.",
+        "next_2": 'Discuss any weaker pillars or red/amber matching rules openly before finalizing the match.',
+        "next_3": 'Follow the assigned marriage-saving remedies (3, 7, 8) clearly marked for each partner and use the supporting crystals below.',
+        "crystals_title": 'Supporting Crystals for Couple Harmony',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance. Report generated on'
+    },
+        "pa": {
+        "report_sub": 'Match Making Report',
+        "kicker_top": 'Vedic Numerology',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "sub_pillars": 'Five pillars of 20 points each · Vedic Compatibility Method',
+        "the_two_grids": 'The two grids',
+        "boy_role": 'Boy · Groom',
+        "girl_role": 'Girl · Bride',
+        "born": 'Born',
+        "age": 'age',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "yogas_lbl": 'Yogas:',
+        "none": 'None',
+        "five_pillars": 'The five pillars',
+        "rules_title": 'Basic matching & rejection rules',
+        "matching_rules_title": 'Basic Matching Rules (Compatibility & Support)',
+        "rejection_rules_title": 'Basic Rejection Rules & Red-Flag Checks',
+        "why_important_lbl": 'Why Important:',
+        "couple_effect_lbl": 'Effect on Couple:',
+        "status_ok": 'Matched',
+        "status_warn": 'Caution',
+        "status_reject": 'Rejected',
+        "lit_title": '5-Year Litigation Check:',
+        "lit_ok": 'No 2+ year litigation activation detected in the next 5 years for either grid.',
+        "lit_warn_pre": 'Litigation trigger active — ',
+        "lit_warn_post": '. Consult carefully before proceeding.',
+        "running": 'Running',
+        "grids_title": '9-Year Forward Transit Grids (Current to Next 8 Years)',
+        "grids_sub": "Birth grid overlaid with each upcoming year's Mahadasha (MD) and Antardasha (AD), starting from the current running year.",
+        "dasha_title": 'Mahadasha & Active Periods',
+        "cycle": 'Cycle',
+        "birth": 'Birth',
+        "age45": 'Age 45',
+        "age90": 'Age 90',
+        "analysis_title": 'Grid Analysis & Yogas',
+        "active_yogas": 'Active Yogas in Birth Grid (Positive / Negative & Impact)',
+        "yoga_pos": 'Positive · Auspicious',
+        "yoga_neg": 'Negative · Challenging',
+        "yoga_mix": 'Mixed Energy',
+        "no_yogas": 'No major yogas triggered.',
+        "outlook_kicker": 'Joint Timeline Comparison (Current to Next 8 Years)',
+        "outlook_title": '9-Year Couple Outlook (Year-by-Year)',
+        "outlook_sub": 'Side-by-side comparison of Mahadasha, Antardasha, financial flow, and dispute/litigation windows for both partners.',
+        "outlook_detail_title": 'Detailed Year-by-Year Couple Guidance',
+        "outlook_detail_sub": 'Clear plain-language guidance for finance, relationship harmony, and health for each upcoming year.',
+        "year": 'Year',
+        "money": 'Money',
+        "disputes": 'Disputes',
+        "rem_kicker": 'Marriage-Saving Number Remedies (3 · 7 · 8)',
+        "rem_title": 'Focused Marriage-Saving Remedies',
+        "rem_intro": "In match making, remedies focus strictly on missing or afflicted marriage-saving numbers (3, 7, and 8). General individual number remedies belong in each person's standalone birthdate report.",
+        "who_do": 'Who Should Perform This Remedy:',
+        "both_partners": 'Both {boy} & {girl}',
+        "only_partner": '{name} Only',
+        "reason_lbl": 'Reason:',
+        "neg_lbl": 'Negative (-{n})',
+        "miss_lbl": 'Missing ({n})',
+        "rem_none": 'All marriage-saving numbers (3, 7, 8) are positively balanced in both natal grids — no targeted marriage-saving remedies are required.',
+        "mantras": 'Mantras & Practices',
+        "seva": 'Service (Seva)',
+        "donations": 'Donations',
+        "colours_fasting": 'Colours, Fasting & Crystal',
+        "final_title": 'Final recommendation & Supporting Crystals',
+        "what_next": 'What to do next',
+        "next_1": "Review both partners' forward 9-year transit grids, Mahadasha cycles, and detailed couple outlook included in this report.",
+        "next_2": 'Discuss any weaker pillars or red/amber matching rules openly before finalizing the match.',
+        "next_3": 'Follow the assigned marriage-saving remedies (3, 7, 8) clearly marked for each partner and use the supporting crystals below.',
+        "crystals_title": 'Supporting Crystals for Couple Harmony',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance. Report generated on'
     }
 
     }
@@ -4584,6 +5389,26 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
         body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
 
         serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
+    elif lang == "ta":
+        google_fonts += "&family=Noto+Sans+Tamil:wght@400;600;700"
+        body_font = "'Noto Sans Tamil', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Tamil', 'Libre Baskerville', serif"
+    elif lang == "te":
+        google_fonts += "&family=Noto+Sans+Telugu:wght@400;600;700"
+        body_font = "'Noto Sans Telugu', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Telugu', 'Libre Baskerville', serif"
+    elif lang == "bn":
+        google_fonts += "&family=Noto+Sans+Bengali:wght@400;600;700"
+        body_font = "'Noto Sans Bengali', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Bengali', 'Libre Baskerville', serif"
+    elif lang == "ml":
+        google_fonts += "&family=Noto+Sans+Malayalam:wght@400;600;700"
+        body_font = "'Noto Sans Malayalam', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Malayalam', 'Libre Baskerville', serif"
+    elif lang == "pa":
+        google_fonts += "&family=Noto+Sans+Gurmukhi:wght@400;600;700"
+        body_font = "'Noto Sans Gurmukhi', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Gurmukhi', 'Libre Baskerville', serif"
 
     else:
 
@@ -5320,6 +6145,31 @@ def build_matchmaking_html(m: Dict[str, Any]) -> str:
         3: 'संवाद सुसंवाद, शहाणपण आणि कौटुंबिक शांतता',
         7: 'आध्यात्मिक बंधन, विश्वास आणि भावनिक खोली',
         8: 'शिस्त, संयम आणि दीर्घकालीन वचनबद्धता'
+    },
+            "ta": {
+        3: 'Communication Harmony, Wisdom & Family Peace',
+        7: 'Spiritual Bonding, Trust & Emotional Depth',
+        8: 'Discipline, Patience & Long-Term Commitment'
+    },
+            "te": {
+        3: 'Communication Harmony, Wisdom & Family Peace',
+        7: 'Spiritual Bonding, Trust & Emotional Depth',
+        8: 'Discipline, Patience & Long-Term Commitment'
+    },
+            "bn": {
+        3: 'Communication Harmony, Wisdom & Family Peace',
+        7: 'Spiritual Bonding, Trust & Emotional Depth',
+        8: 'Discipline, Patience & Long-Term Commitment'
+    },
+            "ml": {
+        3: 'Communication Harmony, Wisdom & Family Peace',
+        7: 'Spiritual Bonding, Trust & Emotional Depth',
+        8: 'Discipline, Patience & Long-Term Commitment'
+    },
+            "pa": {
+        3: 'Communication Harmony, Wisdom & Family Peace',
+        7: 'Spiritual Bonding, Trust & Emotional Depth',
+        8: 'Discipline, Patience & Long-Term Commitment'
     }
 
         }[lang]
@@ -5924,7 +6774,7 @@ def build_business_partnership_html(b: Dict[str, Any]) -> str:
 
     lang = b.get("lang", "en")
 
-    if lang not in ("en", "hi", "gu", "kn", "mr"):
+    if lang not in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa"):
 
         lang = "en"
 
@@ -6281,6 +7131,201 @@ def build_business_partnership_html(b: Dict[str, Any]) -> str:
         "rem_none": 'तुमची एकत्रित टीम सर्व मुख्य व्यवसाय क्रमांक (1, 3, 5, 6, 8) कव्हर करते — कोणत्याही सामायिक व्यवसाय-क्रमांक उपायांची आवश्यकता नाही.',
         "crystals": 'व्यवसायाच्या समृद्धीसाठी सहाय्यक क्रिस्टल्स',
         "disclaimer": 'अस्वीकरण: व्यवसाय मार्गदर्शनासाठी वैदिक अंकशास्त्र वापरून तयार. रोजी अहवाल तयार केला'
+    },
+        "ta": {
+        "kicker_top": 'Vedic Business Numerology',
+        "report_sub": 'Business Partnership Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "partners_lbl": 'Partners Evaluated:',
+        "anchor_title": 'Strongest Anchor Partner & Business Leadership Recommendation',
+        "team_cov": 'Collective Team Grid Coverage',
+        "covered": 'Present Positive Numbers:',
+        "missing": 'Shared Missing Numbers (Blind Spots):',
+        "none": 'None',
+        "partner_cards": 'Partner Charts, Dashas & Assigned Business Roles',
+        "born": 'Born',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "strength": 'Business Strength',
+        "role": 'Recommended Role:',
+        "dasha": 'Active Dasha:',
+        "yogas": 'Active Yogas:',
+        "pairwise_title": 'Pairwise Partner Compatibility Matrix',
+        "pair_strong": 'Strong Synergy',
+        "pair_mod": 'Balanced / Role Split',
+        "pair_fric": 'Requires Structure',
+        "biz_title": 'Common Recommended Businesses & Professions Together',
+        "biz_sub": 'Industries where your combined planetary strengths, Yogas, and active Dashas generate the highest growth together.',
+        "backed_by": 'Supported by:',
+        "namank_title": 'Best Business Name Numbers (Namank) & Firm Audit',
+        "best_namank": 'Most Auspicious Business Name Numbers:',
+        "firm_audit": 'Evaluated Business Name:',
+        "ausp": 'Auspicious for Team',
+        "adj": 'Consider Spelling Adjustment',
+        "outlook_title": '5-Year Joint Business & Dasha Outlook (Current to +4 Years)',
+        "year": 'Year',
+        "running": 'Running',
+        "rem_title": 'Focused Business Growth Remedies (For Shared Blind Spots)',
+        "rem_none": 'Your combined team covers all core business numbers (1, 3, 5, 6, 8) — no shared business-number remedies needed.',
+        "crystals": 'Supporting Crystals for Business Prosperity',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for business guidance. Report generated on'
+    },
+        "te": {
+        "kicker_top": 'Vedic Business Numerology',
+        "report_sub": 'Business Partnership Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "partners_lbl": 'Partners Evaluated:',
+        "anchor_title": 'Strongest Anchor Partner & Business Leadership Recommendation',
+        "team_cov": 'Collective Team Grid Coverage',
+        "covered": 'Present Positive Numbers:',
+        "missing": 'Shared Missing Numbers (Blind Spots):',
+        "none": 'None',
+        "partner_cards": 'Partner Charts, Dashas & Assigned Business Roles',
+        "born": 'Born',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "strength": 'Business Strength',
+        "role": 'Recommended Role:',
+        "dasha": 'Active Dasha:',
+        "yogas": 'Active Yogas:',
+        "pairwise_title": 'Pairwise Partner Compatibility Matrix',
+        "pair_strong": 'Strong Synergy',
+        "pair_mod": 'Balanced / Role Split',
+        "pair_fric": 'Requires Structure',
+        "biz_title": 'Common Recommended Businesses & Professions Together',
+        "biz_sub": 'Industries where your combined planetary strengths, Yogas, and active Dashas generate the highest growth together.',
+        "backed_by": 'Supported by:',
+        "namank_title": 'Best Business Name Numbers (Namank) & Firm Audit',
+        "best_namank": 'Most Auspicious Business Name Numbers:',
+        "firm_audit": 'Evaluated Business Name:',
+        "ausp": 'Auspicious for Team',
+        "adj": 'Consider Spelling Adjustment',
+        "outlook_title": '5-Year Joint Business & Dasha Outlook (Current to +4 Years)',
+        "year": 'Year',
+        "running": 'Running',
+        "rem_title": 'Focused Business Growth Remedies (For Shared Blind Spots)',
+        "rem_none": 'Your combined team covers all core business numbers (1, 3, 5, 6, 8) — no shared business-number remedies needed.',
+        "crystals": 'Supporting Crystals for Business Prosperity',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for business guidance. Report generated on'
+    },
+        "bn": {
+        "kicker_top": 'Vedic Business Numerology',
+        "report_sub": 'Business Partnership Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "partners_lbl": 'Partners Evaluated:',
+        "anchor_title": 'Strongest Anchor Partner & Business Leadership Recommendation',
+        "team_cov": 'Collective Team Grid Coverage',
+        "covered": 'Present Positive Numbers:',
+        "missing": 'Shared Missing Numbers (Blind Spots):',
+        "none": 'None',
+        "partner_cards": 'Partner Charts, Dashas & Assigned Business Roles',
+        "born": 'Born',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "strength": 'Business Strength',
+        "role": 'Recommended Role:',
+        "dasha": 'Active Dasha:',
+        "yogas": 'Active Yogas:',
+        "pairwise_title": 'Pairwise Partner Compatibility Matrix',
+        "pair_strong": 'Strong Synergy',
+        "pair_mod": 'Balanced / Role Split',
+        "pair_fric": 'Requires Structure',
+        "biz_title": 'Common Recommended Businesses & Professions Together',
+        "biz_sub": 'Industries where your combined planetary strengths, Yogas, and active Dashas generate the highest growth together.',
+        "backed_by": 'Supported by:',
+        "namank_title": 'Best Business Name Numbers (Namank) & Firm Audit',
+        "best_namank": 'Most Auspicious Business Name Numbers:',
+        "firm_audit": 'Evaluated Business Name:',
+        "ausp": 'Auspicious for Team',
+        "adj": 'Consider Spelling Adjustment',
+        "outlook_title": '5-Year Joint Business & Dasha Outlook (Current to +4 Years)',
+        "year": 'Year',
+        "running": 'Running',
+        "rem_title": 'Focused Business Growth Remedies (For Shared Blind Spots)',
+        "rem_none": 'Your combined team covers all core business numbers (1, 3, 5, 6, 8) — no shared business-number remedies needed.',
+        "crystals": 'Supporting Crystals for Business Prosperity',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for business guidance. Report generated on'
+    },
+        "ml": {
+        "kicker_top": 'Vedic Business Numerology',
+        "report_sub": 'Business Partnership Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "partners_lbl": 'Partners Evaluated:',
+        "anchor_title": 'Strongest Anchor Partner & Business Leadership Recommendation',
+        "team_cov": 'Collective Team Grid Coverage',
+        "covered": 'Present Positive Numbers:',
+        "missing": 'Shared Missing Numbers (Blind Spots):',
+        "none": 'None',
+        "partner_cards": 'Partner Charts, Dashas & Assigned Business Roles',
+        "born": 'Born',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "strength": 'Business Strength',
+        "role": 'Recommended Role:',
+        "dasha": 'Active Dasha:',
+        "yogas": 'Active Yogas:',
+        "pairwise_title": 'Pairwise Partner Compatibility Matrix',
+        "pair_strong": 'Strong Synergy',
+        "pair_mod": 'Balanced / Role Split',
+        "pair_fric": 'Requires Structure',
+        "biz_title": 'Common Recommended Businesses & Professions Together',
+        "biz_sub": 'Industries where your combined planetary strengths, Yogas, and active Dashas generate the highest growth together.',
+        "backed_by": 'Supported by:',
+        "namank_title": 'Best Business Name Numbers (Namank) & Firm Audit',
+        "best_namank": 'Most Auspicious Business Name Numbers:',
+        "firm_audit": 'Evaluated Business Name:',
+        "ausp": 'Auspicious for Team',
+        "adj": 'Consider Spelling Adjustment',
+        "outlook_title": '5-Year Joint Business & Dasha Outlook (Current to +4 Years)',
+        "year": 'Year',
+        "running": 'Running',
+        "rem_title": 'Focused Business Growth Remedies (For Shared Blind Spots)',
+        "rem_none": 'Your combined team covers all core business numbers (1, 3, 5, 6, 8) — no shared business-number remedies needed.',
+        "crystals": 'Supporting Crystals for Business Prosperity',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for business guidance. Report generated on'
+    },
+        "pa": {
+        "kicker_top": 'Vedic Business Numerology',
+        "report_sub": 'Business Partnership Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "partners_lbl": 'Partners Evaluated:',
+        "anchor_title": 'Strongest Anchor Partner & Business Leadership Recommendation',
+        "team_cov": 'Collective Team Grid Coverage',
+        "covered": 'Present Positive Numbers:',
+        "missing": 'Shared Missing Numbers (Blind Spots):',
+        "none": 'None',
+        "partner_cards": 'Partner Charts, Dashas & Assigned Business Roles',
+        "born": 'Born',
+        "basic": 'Basic',
+        "destiny": 'Destiny',
+        "strength": 'Business Strength',
+        "role": 'Recommended Role:',
+        "dasha": 'Active Dasha:',
+        "yogas": 'Active Yogas:',
+        "pairwise_title": 'Pairwise Partner Compatibility Matrix',
+        "pair_strong": 'Strong Synergy',
+        "pair_mod": 'Balanced / Role Split',
+        "pair_fric": 'Requires Structure',
+        "biz_title": 'Common Recommended Businesses & Professions Together',
+        "biz_sub": 'Industries where your combined planetary strengths, Yogas, and active Dashas generate the highest growth together.',
+        "backed_by": 'Supported by:',
+        "namank_title": 'Best Business Name Numbers (Namank) & Firm Audit',
+        "best_namank": 'Most Auspicious Business Name Numbers:',
+        "firm_audit": 'Evaluated Business Name:',
+        "ausp": 'Auspicious for Team',
+        "adj": 'Consider Spelling Adjustment',
+        "outlook_title": '5-Year Joint Business & Dasha Outlook (Current to +4 Years)',
+        "year": 'Year',
+        "running": 'Running',
+        "rem_title": 'Focused Business Growth Remedies (For Shared Blind Spots)',
+        "rem_none": 'Your combined team covers all core business numbers (1, 3, 5, 6, 8) — no shared business-number remedies needed.',
+        "crystals": 'Supporting Crystals for Business Prosperity',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for business guidance. Report generated on'
     }
 
     }[lang]
@@ -6312,6 +7357,26 @@ def build_business_partnership_html(b: Dict[str, Any]) -> str:
         body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
 
         serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
+    elif lang == "ta":
+        google_fonts += "&family=Noto+Sans+Tamil:wght@400;600;700"
+        body_font = "'Noto Sans Tamil', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Tamil', 'Libre Baskerville', serif"
+    elif lang == "te":
+        google_fonts += "&family=Noto+Sans+Telugu:wght@400;600;700"
+        body_font = "'Noto Sans Telugu', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Telugu', 'Libre Baskerville', serif"
+    elif lang == "bn":
+        google_fonts += "&family=Noto+Sans+Bengali:wght@400;600;700"
+        body_font = "'Noto Sans Bengali', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Bengali', 'Libre Baskerville', serif"
+    elif lang == "ml":
+        google_fonts += "&family=Noto+Sans+Malayalam:wght@400;600;700"
+        body_font = "'Noto Sans Malayalam', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Malayalam', 'Libre Baskerville', serif"
+    elif lang == "pa":
+        google_fonts += "&family=Noto+Sans+Gurmukhi:wght@400;600;700"
+        body_font = "'Noto Sans Gurmukhi', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Gurmukhi', 'Libre Baskerville', serif"
 
     else:
 
@@ -6783,7 +7848,7 @@ def build_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
 
     """
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
     NL = {
 
@@ -7019,6 +8084,136 @@ def build_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         "alpha_title": 'लिंग-जुळलेल्या वर्णमाला नाव सूचना',
         "alpha_none": 'प्रविष्ट केलेल्या वर्णमालासाठी कोणतीही क्युरेट केलेली नावे आढळली नाहीत.',
         "disclaimer": 'अस्वीकरण: मार्गदर्शनासाठी वैदिक आणि कॅल्डियन अंकशास्त्र वापरून तयार.'
+    },
+        "ta": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Name Correction & Suggestion Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "dob": 'DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Target Namanks',
+        "cur_title": 'Current Name Vibration Audit',
+        "compound": 'Compound Total',
+        "namank": 'Namank',
+        "spell_title": 'Recommended Spelling Corrections (Without Changing Meaning)',
+        "spell_sub": 'Minor letter adjustments that align your name frequency with your Birth & Destiny numbers.',
+        "col_name": 'Suggested Spelling',
+        "col_num": 'Total → Namank',
+        "col_note": 'Adjustment',
+        "col_status": 'Rating',
+        "best": 'Best Match',
+        "harm": 'Harmonious',
+        "none_spell": 'Your existing spelling is already well-aligned or no minor tweaks needed.',
+        "alpha_title": 'Gender-Matched Alphabet Name Suggestions',
+        "alpha_none": 'No curated names found for the entered alphabet.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "te": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Name Correction & Suggestion Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "dob": 'DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Target Namanks',
+        "cur_title": 'Current Name Vibration Audit',
+        "compound": 'Compound Total',
+        "namank": 'Namank',
+        "spell_title": 'Recommended Spelling Corrections (Without Changing Meaning)',
+        "spell_sub": 'Minor letter adjustments that align your name frequency with your Birth & Destiny numbers.',
+        "col_name": 'Suggested Spelling',
+        "col_num": 'Total → Namank',
+        "col_note": 'Adjustment',
+        "col_status": 'Rating',
+        "best": 'Best Match',
+        "harm": 'Harmonious',
+        "none_spell": 'Your existing spelling is already well-aligned or no minor tweaks needed.',
+        "alpha_title": 'Gender-Matched Alphabet Name Suggestions',
+        "alpha_none": 'No curated names found for the entered alphabet.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "bn": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Name Correction & Suggestion Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "dob": 'DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Target Namanks',
+        "cur_title": 'Current Name Vibration Audit',
+        "compound": 'Compound Total',
+        "namank": 'Namank',
+        "spell_title": 'Recommended Spelling Corrections (Without Changing Meaning)',
+        "spell_sub": 'Minor letter adjustments that align your name frequency with your Birth & Destiny numbers.',
+        "col_name": 'Suggested Spelling',
+        "col_num": 'Total → Namank',
+        "col_note": 'Adjustment',
+        "col_status": 'Rating',
+        "best": 'Best Match',
+        "harm": 'Harmonious',
+        "none_spell": 'Your existing spelling is already well-aligned or no minor tweaks needed.',
+        "alpha_title": 'Gender-Matched Alphabet Name Suggestions',
+        "alpha_none": 'No curated names found for the entered alphabet.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "ml": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Name Correction & Suggestion Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "dob": 'DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Target Namanks',
+        "cur_title": 'Current Name Vibration Audit',
+        "compound": 'Compound Total',
+        "namank": 'Namank',
+        "spell_title": 'Recommended Spelling Corrections (Without Changing Meaning)',
+        "spell_sub": 'Minor letter adjustments that align your name frequency with your Birth & Destiny numbers.',
+        "col_name": 'Suggested Spelling',
+        "col_num": 'Total → Namank',
+        "col_note": 'Adjustment',
+        "col_status": 'Rating',
+        "best": 'Best Match',
+        "harm": 'Harmonious',
+        "none_spell": 'Your existing spelling is already well-aligned or no minor tweaks needed.',
+        "alpha_title": 'Gender-Matched Alphabet Name Suggestions',
+        "alpha_none": 'No curated names found for the entered alphabet.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "pa": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Name Correction & Suggestion Report',
+        "prepared_by": 'Prepared by',
+        "prepared_for": 'Prepared for',
+        "dob": 'DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Target Namanks',
+        "cur_title": 'Current Name Vibration Audit',
+        "compound": 'Compound Total',
+        "namank": 'Namank',
+        "spell_title": 'Recommended Spelling Corrections (Without Changing Meaning)',
+        "spell_sub": 'Minor letter adjustments that align your name frequency with your Birth & Destiny numbers.',
+        "col_name": 'Suggested Spelling',
+        "col_num": 'Total → Namank',
+        "col_note": 'Adjustment',
+        "col_status": 'Rating',
+        "best": 'Best Match',
+        "harm": 'Harmonious',
+        "none_spell": 'Your existing spelling is already well-aligned or no minor tweaks needed.',
+        "alpha_title": 'Gender-Matched Alphabet Name Suggestions',
+        "alpha_none": 'No curated names found for the entered alphabet.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
     }
 
     }[lang]
@@ -7050,6 +8245,26 @@ def build_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
 
         serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
+    elif lang == "ta":
+        google_fonts += "&family=Noto+Sans+Tamil:wght@400;600;700"
+        body_font = "'Noto Sans Tamil', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Tamil', 'Libre Baskerville', serif"
+    elif lang == "te":
+        google_fonts += "&family=Noto+Sans+Telugu:wght@400;600;700"
+        body_font = "'Noto Sans Telugu', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Telugu', 'Libre Baskerville', serif"
+    elif lang == "bn":
+        google_fonts += "&family=Noto+Sans+Bengali:wght@400;600;700"
+        body_font = "'Noto Sans Bengali', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Bengali', 'Libre Baskerville', serif"
+    elif lang == "ml":
+        google_fonts += "&family=Noto+Sans+Malayalam:wght@400;600;700"
+        body_font = "'Noto Sans Malayalam', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Malayalam', 'Libre Baskerville', serif"
+    elif lang == "pa":
+        google_fonts += "&family=Noto+Sans+Gurmukhi:wght@400;600;700"
+        body_font = "'Noto Sans Gurmukhi', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Gurmukhi', 'Libre Baskerville', serif"
 
     else:
 
@@ -7255,7 +8470,7 @@ def build_mobile_report_html(d: Dict[str, Any], lang: str = "en") -> str:
 
     """
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
     ML = {
 
@@ -7455,6 +8670,116 @@ def build_mobile_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         "none": 'काहीही नाही',
         "verdict": 'तुलनात्मक निर्णय:',
         "disclaimer": 'अस्वीकरण: मार्गदर्शनासाठी वैदिक अंकशास्त्र वापरून तयार.'
+    },
+        "ta": {
+        "kicker": 'Vedic Numerology',
+        "title": 'Mobile Number & Birthdate Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Mobile Roots',
+        "existing": 'Existing Mobile Number',
+        "candidate": 'Candidate / New Mobile Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "lucky_pairs": 'Lucky Pairs:',
+        "fills_missing": 'Fills Missing Grid Numbers:',
+        "bad_pairs": 'Harmful Pairs (28/48/49/etc.):',
+        "ends_well": 'Ends on Lucky Digit (1,3,5,6,9):',
+        "yes": 'Yes ✓',
+        "no": 'No (avoid ending in 4/8)',
+        "none": 'None',
+        "verdict": 'Comparison Verdict:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "te": {
+        "kicker": 'Vedic Numerology',
+        "title": 'Mobile Number & Birthdate Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Mobile Roots',
+        "existing": 'Existing Mobile Number',
+        "candidate": 'Candidate / New Mobile Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "lucky_pairs": 'Lucky Pairs:',
+        "fills_missing": 'Fills Missing Grid Numbers:',
+        "bad_pairs": 'Harmful Pairs (28/48/49/etc.):',
+        "ends_well": 'Ends on Lucky Digit (1,3,5,6,9):',
+        "yes": 'Yes ✓',
+        "no": 'No (avoid ending in 4/8)',
+        "none": 'None',
+        "verdict": 'Comparison Verdict:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "bn": {
+        "kicker": 'Vedic Numerology',
+        "title": 'Mobile Number & Birthdate Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Mobile Roots',
+        "existing": 'Existing Mobile Number',
+        "candidate": 'Candidate / New Mobile Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "lucky_pairs": 'Lucky Pairs:',
+        "fills_missing": 'Fills Missing Grid Numbers:',
+        "bad_pairs": 'Harmful Pairs (28/48/49/etc.):',
+        "ends_well": 'Ends on Lucky Digit (1,3,5,6,9):',
+        "yes": 'Yes ✓',
+        "no": 'No (avoid ending in 4/8)',
+        "none": 'None',
+        "verdict": 'Comparison Verdict:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "ml": {
+        "kicker": 'Vedic Numerology',
+        "title": 'Mobile Number & Birthdate Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Mobile Roots',
+        "existing": 'Existing Mobile Number',
+        "candidate": 'Candidate / New Mobile Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "lucky_pairs": 'Lucky Pairs:',
+        "fills_missing": 'Fills Missing Grid Numbers:',
+        "bad_pairs": 'Harmful Pairs (28/48/49/etc.):',
+        "ends_well": 'Ends on Lucky Digit (1,3,5,6,9):',
+        "yes": 'Yes ✓',
+        "no": 'No (avoid ending in 4/8)',
+        "none": 'None',
+        "verdict": 'Comparison Verdict:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "pa": {
+        "kicker": 'Vedic Numerology',
+        "title": 'Mobile Number & Birthdate Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Mobile Roots',
+        "existing": 'Existing Mobile Number',
+        "candidate": 'Candidate / New Mobile Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "lucky_pairs": 'Lucky Pairs:',
+        "fills_missing": 'Fills Missing Grid Numbers:',
+        "bad_pairs": 'Harmful Pairs (28/48/49/etc.):',
+        "ends_well": 'Ends on Lucky Digit (1,3,5,6,9):',
+        "yes": 'Yes ✓',
+        "no": 'No (avoid ending in 4/8)',
+        "none": 'None',
+        "verdict": 'Comparison Verdict:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
     }
 
     }[lang]
@@ -7486,6 +8811,26 @@ def build_mobile_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
 
         serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
+    elif lang == "ta":
+        google_fonts += "&family=Noto+Sans+Tamil:wght@400;600;700"
+        body_font = "'Noto Sans Tamil', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Tamil', 'Libre Baskerville', serif"
+    elif lang == "te":
+        google_fonts += "&family=Noto+Sans+Telugu:wght@400;600;700"
+        body_font = "'Noto Sans Telugu', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Telugu', 'Libre Baskerville', serif"
+    elif lang == "bn":
+        google_fonts += "&family=Noto+Sans+Bengali:wght@400;600;700"
+        body_font = "'Noto Sans Bengali', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Bengali', 'Libre Baskerville', serif"
+    elif lang == "ml":
+        google_fonts += "&family=Noto+Sans+Malayalam:wght@400;600;700"
+        body_font = "'Noto Sans Malayalam', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Malayalam', 'Libre Baskerville', serif"
+    elif lang == "pa":
+        google_fonts += "&family=Noto+Sans+Gurmukhi:wght@400;600;700"
+        body_font = "'Noto Sans Gurmukhi', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Gurmukhi', 'Libre Baskerville', serif"
 
     else:
 
@@ -7679,7 +9024,7 @@ def build_baby_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
 
     """Generates a clean trilingual (EN/HI/GU) Baby Name Numerology Report."""
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
     BL = {
 
@@ -7807,6 +9152,76 @@ def build_baby_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         "sub": 'मुलाच्या मूलभूत आणि भाग्य क्रमांकांसह संरेखित लिंग-जुळणारी शुभ नावे.',
         "none": 'निवडलेल्या फिल्टरसाठी जुळणारी क्युरेट केलेली नावे आढळली नाहीत.',
         "disclaimer": 'अस्वीकरण: मार्गदर्शनासाठी वैदिक आणि कॅल्डियन अंकशास्त्र वापरून तयार.'
+    },
+        "ta": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Baby Name Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Baby DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Lucky Namanks',
+        "alpha": 'Alphabet Filter:',
+        "sub": "Gender-matched auspicious baby names aligned with the child's Basic & Destiny numbers.",
+        "none": 'No matching curated names found for the selected filter.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "te": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Baby Name Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Baby DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Lucky Namanks',
+        "alpha": 'Alphabet Filter:',
+        "sub": "Gender-matched auspicious baby names aligned with the child's Basic & Destiny numbers.",
+        "none": 'No matching curated names found for the selected filter.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "bn": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Baby Name Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Baby DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Lucky Namanks',
+        "alpha": 'Alphabet Filter:',
+        "sub": "Gender-matched auspicious baby names aligned with the child's Basic & Destiny numbers.",
+        "none": 'No matching curated names found for the selected filter.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "ml": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Baby Name Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Baby DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Lucky Namanks',
+        "alpha": 'Alphabet Filter:',
+        "sub": "Gender-matched auspicious baby names aligned with the child's Basic & Destiny numbers.",
+        "none": 'No matching curated names found for the selected filter.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
+    },
+        "pa": {
+        "kicker": 'Vedic & Chaldean Numerology',
+        "title": 'Baby Name Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Baby DOB:',
+        "gender": 'Gender:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "targets": 'Best Lucky Namanks',
+        "alpha": 'Alphabet Filter:',
+        "sub": "Gender-matched auspicious baby names aligned with the child's Basic & Destiny numbers.",
+        "none": 'No matching curated names found for the selected filter.',
+        "disclaimer": 'Disclaimer: Prepared using Vedic & Chaldean numerology for guidance.'
     }
 
     }[lang]
@@ -7838,6 +9253,26 @@ def build_baby_name_report_html(d: Dict[str, Any], lang: str = "en") -> str:
         body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
 
         serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
+    elif lang == "ta":
+        google_fonts += "&family=Noto+Sans+Tamil:wght@400;600;700"
+        body_font = "'Noto Sans Tamil', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Tamil', 'Libre Baskerville', serif"
+    elif lang == "te":
+        google_fonts += "&family=Noto+Sans+Telugu:wght@400;600;700"
+        body_font = "'Noto Sans Telugu', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Telugu', 'Libre Baskerville', serif"
+    elif lang == "bn":
+        google_fonts += "&family=Noto+Sans+Bengali:wght@400;600;700"
+        body_font = "'Noto Sans Bengali', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Bengali', 'Libre Baskerville', serif"
+    elif lang == "ml":
+        google_fonts += "&family=Noto+Sans+Malayalam:wght@400;600;700"
+        body_font = "'Noto Sans Malayalam', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Malayalam', 'Libre Baskerville', serif"
+    elif lang == "pa":
+        google_fonts += "&family=Noto+Sans+Gurmukhi:wght@400;600;700"
+        body_font = "'Noto Sans Gurmukhi', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Gurmukhi', 'Libre Baskerville', serif"
 
     else:
 
@@ -7973,7 +9408,7 @@ def build_property_vehicle_report_html(d: Dict[str, Any], lang: str = "en") -> s
 
     """Generates a clean trilingual (EN/HI/GU) House/Shop & Vehicle Numerology Report."""
 
-    lang = lang if lang in ("en", "hi", "gu", "kn", "mr") else "en"
+    lang = lang if lang in ("en", "hi", "gu", "kn", "mr", "ta", "te", "bn", "ml", "pa") else "en"
 
     PL = {
 
@@ -8119,6 +9554,86 @@ def build_property_vehicle_report_html(d: Dict[str, Any], lang: str = "en") -> s
         "meaning": 'ऊर्जा आणि वास्तुचा अर्थ:',
         "remedy": 'व्यावहारिक उपाय / टीप:',
         "disclaimer": 'अस्वीकरण: मार्गदर्शनासाठी वैदिक अंकशास्त्र वापरून तयार.'
+    },
+        "ta": {
+        "kicker": 'Vedic & Vastu Numerology',
+        "title": 'House / Shop & Vehicle Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Owner DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "best": 'Best Lucky Numbers',
+        "house_lbl": 'Property / House / Shop Number',
+        "veh_lbl": 'Vehicle Registration Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "meaning": 'Energy & Vastu Meaning:',
+        "remedy": 'Practical Remedy / Tip:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "te": {
+        "kicker": 'Vedic & Vastu Numerology',
+        "title": 'House / Shop & Vehicle Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Owner DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "best": 'Best Lucky Numbers',
+        "house_lbl": 'Property / House / Shop Number',
+        "veh_lbl": 'Vehicle Registration Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "meaning": 'Energy & Vastu Meaning:',
+        "remedy": 'Practical Remedy / Tip:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "bn": {
+        "kicker": 'Vedic & Vastu Numerology',
+        "title": 'House / Shop & Vehicle Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Owner DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "best": 'Best Lucky Numbers',
+        "house_lbl": 'Property / House / Shop Number',
+        "veh_lbl": 'Vehicle Registration Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "meaning": 'Energy & Vastu Meaning:',
+        "remedy": 'Practical Remedy / Tip:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "ml": {
+        "kicker": 'Vedic & Vastu Numerology',
+        "title": 'House / Shop & Vehicle Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Owner DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "best": 'Best Lucky Numbers',
+        "house_lbl": 'Property / House / Shop Number',
+        "veh_lbl": 'Vehicle Registration Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "meaning": 'Energy & Vastu Meaning:',
+        "remedy": 'Practical Remedy / Tip:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
+    },
+        "pa": {
+        "kicker": 'Vedic & Vastu Numerology',
+        "title": 'House / Shop & Vehicle Numerology Report',
+        "prepared_by": 'Prepared by',
+        "dob": 'Owner DOB:',
+        "bn": 'Basic Number',
+        "dn": 'Destiny Number',
+        "best": 'Best Lucky Numbers',
+        "house_lbl": 'Property / House / Shop Number',
+        "veh_lbl": 'Vehicle Registration Number',
+        "sum": 'Total Sum',
+        "root": 'Root',
+        "meaning": 'Energy & Vastu Meaning:',
+        "remedy": 'Practical Remedy / Tip:',
+        "disclaimer": 'Disclaimer: Prepared using Vedic numerology for guidance.'
     }
 
     }[lang]
@@ -8150,6 +9665,26 @@ def build_property_vehicle_report_html(d: Dict[str, Any], lang: str = "en") -> s
         body_font = "'Noto Sans Kannada', 'Source Sans 3', sans-serif"
 
         serif_font = "'Noto Sans Kannada', 'Libre Baskerville', serif"
+    elif lang == "ta":
+        google_fonts += "&family=Noto+Sans+Tamil:wght@400;600;700"
+        body_font = "'Noto Sans Tamil', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Tamil', 'Libre Baskerville', serif"
+    elif lang == "te":
+        google_fonts += "&family=Noto+Sans+Telugu:wght@400;600;700"
+        body_font = "'Noto Sans Telugu', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Telugu', 'Libre Baskerville', serif"
+    elif lang == "bn":
+        google_fonts += "&family=Noto+Sans+Bengali:wght@400;600;700"
+        body_font = "'Noto Sans Bengali', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Bengali', 'Libre Baskerville', serif"
+    elif lang == "ml":
+        google_fonts += "&family=Noto+Sans+Malayalam:wght@400;600;700"
+        body_font = "'Noto Sans Malayalam', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Malayalam', 'Libre Baskerville', serif"
+    elif lang == "pa":
+        google_fonts += "&family=Noto+Sans+Gurmukhi:wght@400;600;700"
+        body_font = "'Noto Sans Gurmukhi', 'Source Sans 3', sans-serif"
+        serif_font = "'Noto Sans Gurmukhi', 'Libre Baskerville', serif"
 
     else:
 

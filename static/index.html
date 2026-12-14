@@ -10,7 +10,7 @@
     <title>Jigar Thakkar - Vedic Numerology Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+Gurmukhi:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -25,7 +25,7 @@
                 </div>
             </div>
             <div class="header-controls">
-                <a href="/order" target="_blank" class="funnel-badge-btn" style="background: linear-gradient(135deg, #d4af37, #f59e0b); color: #000000; font-weight: 800; font-size: 11px; padding: 4px 10px; border-radius: 20px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(212,175,55,0.4); white-space: nowrap;">⚡ Instagram Funnel (₹499) ↗</a>
+                <a href="/order" target="_blank" class="funnel-badge-btn" style="background: linear-gradient(135deg, #d4af37, #f59e0b); color: #000000; font-weight: 800; font-size: 11px; padding: 4px 10px; border-radius: 20px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(212,175,55,0.4); white-space: nowrap;">⚡ Instagram Funnel (₹299) ↗</a>
                 <a href="/admin" target="_blank" class="master-only-btn" style="background: rgba(139,92,246,0.25); border: 1px solid rgba(139,92,246,0.6); color: #e9d5ff; font-weight: 700; font-size: 11px; padding: 4px 10px; border-radius: 20px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap;">👑 SaaS Admin ↗</a>
                 <div class="consultant-contact-pill">
                     <a href="tel:+919377614772" class="contact-link">📞 +91 9377614772</a>
@@ -38,6 +38,11 @@
                     <button class="lang-pill" data-lang="gu">ગુજરાતી</button>
                     <button class="lang-pill" data-lang="kn">ಕನ್ನಡ</button>
                     <button class="lang-pill" data-lang="mr">मराठी</button>
+                    <button class="lang-pill" data-lang="ta">தமிழ்</button>
+                    <button class="lang-pill" data-lang="te">తెలుగు</button>
+                    <button class="lang-pill" data-lang="bn">বাংলা</button>
+                    <button class="lang-pill" data-lang="ml">മലയാളം</button>
+                    <button class="lang-pill" data-lang="pa">ਪੰਜਾਬੀ</button>
                 </div>
             </div>
         </div>
@@ -135,9 +140,24 @@
                                 <button type="button" id="btn-pdf-mr" class="btn btn-gold btn-touch" data-pdflang="mr">
                                     <span class="b-icon">📄</span> <span>मराठी PDF</span>
                                 </button>
+                                <button type="button" id="btn-pdf-ta" class="btn btn-gold btn-touch" data-pdflang="ta">
+                                    <span class="b-icon">📄</span> <span>தமிழ் PDF</span>
+                                </button>
+                                <button type="button" id="btn-pdf-te" class="btn btn-gold btn-touch" data-pdflang="te">
+                                    <span class="b-icon">📄</span> <span>తెలుగు PDF</span>
+                                </button>
+                                <button type="button" id="btn-pdf-bn" class="btn btn-gold btn-touch" data-pdflang="bn">
+                                    <span class="b-icon">📄</span> <span>বাংলা PDF</span>
+                                </button>
+                                <button type="button" id="btn-pdf-ml" class="btn btn-gold btn-touch" data-pdflang="ml">
+                                    <span class="b-icon">📄</span> <span>മലയാളം PDF</span>
+                                </button>
+                                <button type="button" id="btn-pdf-pa" class="btn btn-gold btn-touch" data-pdflang="pa">
+                                    <span class="b-icon">📄</span> <span>ਪੰਜਾਬੀ PDF</span>
+                                </button>
                             </div>
                             <button type="button" id="btn-pdf-all" class="btn btn-accent btn-touch" style="width:100%;justify-content:center;">
-                                <span class="btn-icon">📦</span> Generate All 5 Languages
+                                <span class="btn-icon">📦</span> Generate All 10 Languages
                             </button>
                             <button type="button" id="btn-send-whatsapp" class="btn btn-touch" style="width:100%;justify-content:center;background: linear-gradient(135deg, #16a34a, #22c55e); color: #ffffff; font-weight: 800; box-shadow: 0 4px 12px rgba(34,197,94,0.3);">
                                 <span class="btn-icon">📲</span> Send Report on WhatsApp
@@ -703,6 +723,11 @@
                             <button type="button" class="btn-secondary mm-pdf-btn" data-lang="gu" style="padding: 10px 14px; white-space: nowrap;">📄 ગુજરાતી PDF</button>
                             <button type="button" class="btn-secondary mm-pdf-btn" data-lang="kn" style="padding: 10px 14px; white-space: nowrap;">📄 ಕನ್ನಡ PDF</button>
                             <button type="button" class="btn-secondary mm-pdf-btn" data-lang="mr" style="padding: 10px 14px; white-space: nowrap;">📄 मराठी PDF</button>
+                            <button type="button" class="btn-secondary mm-pdf-btn" data-lang="ta" style="padding: 10px 14px; white-space: nowrap;">📄 தமிழ் PDF</button>
+                            <button type="button" class="btn-secondary mm-pdf-btn" data-lang="te" style="padding: 10px 14px; white-space: nowrap;">📄 తెలుగు PDF</button>
+                            <button type="button" class="btn-secondary mm-pdf-btn" data-lang="bn" style="padding: 10px 14px; white-space: nowrap;">📄 বাংলা PDF</button>
+                            <button type="button" class="btn-secondary mm-pdf-btn" data-lang="ml" style="padding: 10px 14px; white-space: nowrap;">📄 മലയാളം PDF</button>
+                            <button type="button" class="btn-secondary mm-pdf-btn" data-lang="pa" style="padding: 10px 14px; white-space: nowrap;">📄 ਪੰਜਾਬੀ PDF</button>
                         </div>
 
                         <div id="mm-results-container"></div>
@@ -739,6 +764,11 @@
                             <button type="button" class="btn-secondary biz-pdf-btn" data-lang="gu" style="padding: 10px 14px; white-space: nowrap;">📄 ગુજરાતી PDF</button>
                             <button type="button" class="btn-secondary biz-pdf-btn" data-lang="kn" style="padding: 10px 14px; white-space: nowrap;">📄 ಕನ್ನಡ PDF</button>
                             <button type="button" class="btn-secondary biz-pdf-btn" data-lang="mr" style="padding: 10px 14px; white-space: nowrap;">📄 मराठी PDF</button>
+                            <button type="button" class="btn-secondary biz-pdf-btn" data-lang="ta" style="padding: 10px 14px; white-space: nowrap;">📄 தமிழ் PDF</button>
+                            <button type="button" class="btn-secondary biz-pdf-btn" data-lang="te" style="padding: 10px 14px; white-space: nowrap;">📄 తెలుగు PDF</button>
+                            <button type="button" class="btn-secondary biz-pdf-btn" data-lang="bn" style="padding: 10px 14px; white-space: nowrap;">📄 বাংলা PDF</button>
+                            <button type="button" class="btn-secondary biz-pdf-btn" data-lang="ml" style="padding: 10px 14px; white-space: nowrap;">📄 മലയാളം PDF</button>
+                            <button type="button" class="btn-secondary biz-pdf-btn" data-lang="pa" style="padding: 10px 14px; white-space: nowrap;">📄 ਪੰਜਾਬੀ PDF</button>
                         </div>
 
                         <div id="biz-results-container"></div>
@@ -782,6 +812,11 @@
                             <button type="button" class="btn-secondary nm-pdf-btn" data-lang="gu" style="padding: 10px 14px; white-space: nowrap;">📄 ગુજરાતી PDF</button>
                             <button type="button" class="btn-secondary nm-pdf-btn" data-lang="kn" style="padding: 10px 14px; white-space: nowrap;">📄 ಕನ್ನಡ PDF</button>
                             <button type="button" class="btn-secondary nm-pdf-btn" data-lang="mr" style="padding: 10px 14px; white-space: nowrap;">📄 मराठी PDF</button>
+                            <button type="button" class="btn-secondary nm-pdf-btn" data-lang="ta" style="padding: 10px 14px; white-space: nowrap;">📄 தமிழ் PDF</button>
+                            <button type="button" class="btn-secondary nm-pdf-btn" data-lang="te" style="padding: 10px 14px; white-space: nowrap;">📄 తెలుగు PDF</button>
+                            <button type="button" class="btn-secondary nm-pdf-btn" data-lang="bn" style="padding: 10px 14px; white-space: nowrap;">📄 বাংলা PDF</button>
+                            <button type="button" class="btn-secondary nm-pdf-btn" data-lang="ml" style="padding: 10px 14px; white-space: nowrap;">📄 മലയാളം PDF</button>
+                            <button type="button" class="btn-secondary nm-pdf-btn" data-lang="pa" style="padding: 10px 14px; white-space: nowrap;">📄 ਪੰਜਾਬੀ PDF</button>
                         </div>
                         <div id="nm-results-container"></div>
                     </div>
@@ -817,6 +852,11 @@
                             <button type="button" class="btn-secondary mob-pdf-btn" data-lang="gu" style="padding: 10px 14px; white-space: nowrap;">📄 ગુજરાતી PDF</button>
                             <button type="button" class="btn-secondary mob-pdf-btn" data-lang="kn" style="padding: 10px 14px; white-space: nowrap;">📄 ಕನ್ನಡ PDF</button>
                             <button type="button" class="btn-secondary mob-pdf-btn" data-lang="mr" style="padding: 10px 14px; white-space: nowrap;">📄 मराठी PDF</button>
+                            <button type="button" class="btn-secondary mob-pdf-btn" data-lang="ta" style="padding: 10px 14px; white-space: nowrap;">📄 தமிழ் PDF</button>
+                            <button type="button" class="btn-secondary mob-pdf-btn" data-lang="te" style="padding: 10px 14px; white-space: nowrap;">📄 తెలుగు PDF</button>
+                            <button type="button" class="btn-secondary mob-pdf-btn" data-lang="bn" style="padding: 10px 14px; white-space: nowrap;">📄 বাংলা PDF</button>
+                            <button type="button" class="btn-secondary mob-pdf-btn" data-lang="ml" style="padding: 10px 14px; white-space: nowrap;">📄 മലയാളം PDF</button>
+                            <button type="button" class="btn-secondary mob-pdf-btn" data-lang="pa" style="padding: 10px 14px; white-space: nowrap;">📄 ਪੰਜਾਬੀ PDF</button>
                         </div>
                         <div id="mob-results-container"></div>
                     </div>
@@ -858,6 +898,11 @@
                             <button type="button" class="btn-secondary baby-pdf-btn" data-lang="gu" style="padding: 10px 14px; white-space: nowrap;">📄 ગુજરાતી PDF</button>
                             <button type="button" class="btn-secondary baby-pdf-btn" data-lang="kn" style="padding: 10px 14px; white-space: nowrap;">📄 ಕನ್ನಡ PDF</button>
                             <button type="button" class="btn-secondary baby-pdf-btn" data-lang="mr" style="padding: 10px 14px; white-space: nowrap;">📄 मराठी PDF</button>
+                            <button type="button" class="btn-secondary baby-pdf-btn" data-lang="ta" style="padding: 10px 14px; white-space: nowrap;">📄 தமிழ் PDF</button>
+                            <button type="button" class="btn-secondary baby-pdf-btn" data-lang="te" style="padding: 10px 14px; white-space: nowrap;">📄 తెలుగు PDF</button>
+                            <button type="button" class="btn-secondary baby-pdf-btn" data-lang="bn" style="padding: 10px 14px; white-space: nowrap;">📄 বাংলা PDF</button>
+                            <button type="button" class="btn-secondary baby-pdf-btn" data-lang="ml" style="padding: 10px 14px; white-space: nowrap;">📄 മലയാളം PDF</button>
+                            <button type="button" class="btn-secondary baby-pdf-btn" data-lang="pa" style="padding: 10px 14px; white-space: nowrap;">📄 ਪੰਜਾਬੀ PDF</button>
                         </div>
                         <div id="baby-results-container"></div>
                     </div>
@@ -899,6 +944,11 @@
                             <button type="button" class="btn-secondary pv-pdf-btn" data-lang="gu" style="padding: 10px 14px; white-space: nowrap;">📄 ગુજરાતી PDF</button>
                             <button type="button" class="btn-secondary pv-pdf-btn" data-lang="kn" style="padding: 10px 14px; white-space: nowrap;">📄 ಕನ್ನಡ PDF</button>
                             <button type="button" class="btn-secondary pv-pdf-btn" data-lang="mr" style="padding: 10px 14px; white-space: nowrap;">📄 मराठी PDF</button>
+                            <button type="button" class="btn-secondary pv-pdf-btn" data-lang="ta" style="padding: 10px 14px; white-space: nowrap;">📄 தமிழ் PDF</button>
+                            <button type="button" class="btn-secondary pv-pdf-btn" data-lang="te" style="padding: 10px 14px; white-space: nowrap;">📄 తెలుగు PDF</button>
+                            <button type="button" class="btn-secondary pv-pdf-btn" data-lang="bn" style="padding: 10px 14px; white-space: nowrap;">📄 বাংলা PDF</button>
+                            <button type="button" class="btn-secondary pv-pdf-btn" data-lang="ml" style="padding: 10px 14px; white-space: nowrap;">📄 മലയാളം PDF</button>
+                            <button type="button" class="btn-secondary pv-pdf-btn" data-lang="pa" style="padding: 10px 14px; white-space: nowrap;">📄 ਪੰਜਾਬੀ PDF</button>
                         </div>
                         <div id="pv-results-container"></div>
                     </div>
